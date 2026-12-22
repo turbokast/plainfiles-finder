@@ -61,6 +61,9 @@ export class CatalogueSearch {
     fired: ["dismissal"],
     bees: ["beekeeper"],
     bee: ["beekeeper"],
+    beekeeping: ["beekeeper"],
+    sack: ["dismissal"],
+    sacking: ["dismissal"],
     selfemployed: ["sole", "trader"],
     freelancer: ["sole", "trader"],
   };
@@ -214,7 +217,9 @@ export class CatalogueSearch {
       best_match_covers: covers,
       searched: this.items.length,
     };
-    if (covers < CatalogueSearch.MIN_COVERAGE) {
+    // One shared word out of two is not a match ("window cleaner" and an appeal "window").
+    const tooFew = counted.size > 1 && scored.length > 0 && scored[0].covered < 2;
+    if (covers < CatalogueSearch.MIN_COVERAGE || tooFew) {
       return {
         ...base,
         verdict: "nothing_fits",
@@ -312,7 +317,7 @@ export class CatalogueSearch {
 }
 
 /**
- * Picks the catalogue's own facts about the items a reply links to. The page shows them
+ * Picks the catalogue's own facts about the items a reply links to or names. The page shows them
  * under the reply, because a model can describe a real kit wrongly (seen on 22 Dec: a
  * "CCTV policy" in a kit that has none) and no check of prices or links catches that.
  */
@@ -323,18 +328,76 @@ export class CatalogueFacts {
    * :param catalogue: The parsed catalogue.json.
    */
   constructor(catalogue) {
-    this.byUrl = new Map((catalogue.items || []).map((item) => [LinkGuard.normal(item.url), item]));
+    this.items = catalogue.items || [];
+    this.byUrl = new Map(this.items.map((item) => [LinkGuard.normal(item.url), item]));
   }
 
   /**
-   * Find the items behind a reply's links.
+   * Reduce text to its lower-case words, so dashes, curly quotes and odd spaces do not
+   * hide a title.
+   *
+   * :param text: Any text.
+   * :return: The words, with one space around each.
+   */
+  static words(text) {
+    return ` ${String(text).toLowerCase().replace(/&/g, " and ").replace(/['\u2018\u2019]/g, "").split(/[^\p{L}\p{N}]+/u).filter(Boolean).join(" ")} `;
+  }
+
+  /**
+   * Shorten a product title the way people and models do: no "(England)", year, "for small
+   * employers" or part after a colon.
+   *
+   * :param title: A product's full title.
+   * :return: The short title, or the full one when little would be left.
+   */
+  static short(title) {
+    const cut = title.replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+20\d\d(-\d\d)?$/, "").replace(/(\b(?:kit|pack|bank|checklist|book))\b(?:\s+for\b|:).*$/i, "$1");
+    return CatalogueFacts.words(cut).trim().split(" ").length >= 3 ? cut : title;
+  }
+
+  /**
+   * Find the items a text names, by full title and then, for products, by short title. The
+   * longest title wins its words, so a kit named inside a guide's title does not count.
+   *
+   * :param text: The reply's text.
+   * :return: The items.
+   */
+  named(text) {
+    const names = new Map();
+    const add = (name, item) => names.set(name, [...(names.get(name) || []), item]);
+    for (const item of this.items) {
+      const full = CatalogueFacts.words(item.title);
+      const short = CatalogueFacts.words(CatalogueFacts.short(item.title));
+      add(full, item);
+      if (item.type !== "guide" && short !== full) {
+        add(short, item);
+      }
+    }
+    let words = CatalogueFacts.words(text);
+    const found = [];
+    for (const [name, items] of [...names].sort((left, right) => right[0].length - left[0].length)) {
+      if (words.includes(name)) {
+        words = words.replaceAll(name, " | ");
+        found.push(...items);
+      }
+    }
+    return found;
+  }
+
+  /**
+   * Find the items a reply is about: the ones it links to, then the ones it names. A model can name a real kit with a made-up link (seen on 22 Dec); the link goes,
+   * and the facts must still show.
    *
    * :param urls: The absolute URLs in the reply, in order.
+   * :param text: The reply's text.
    * :return: Up to three facts, each once: title, url, price, includes and not.
    */
-  forLinks(urls) {
-    const items = new Set(urls.map((url) => this.byUrl.get(LinkGuard.normal(url))).filter(Boolean));
-    return [...items].slice(0, 3).map((item) => ({
+  forReply(urls, text = "") {
+    const linked = urls.map((url) => this.byUrl.get(LinkGuard.normal(url))).filter(Boolean);
+    const items = [...new Set([...linked, ...this.named(text)])];
+    // Paid items first: their contents and limits are what a visitor needs before buying.
+    items.sort((left, right) => (right.price_gbp > 0) - (left.price_gbp > 0));
+    return items.slice(0, 3).map((item) => ({
       title: item.title,
       url: item.url,
       price: CatalogueSearch.price(item),
@@ -353,7 +416,7 @@ export class LinkGuard {
   /**
    * Addresses written as plain text: with http(s), or a bare Plainfiles or Amazon host.
    */
-  static WRITTEN = /https?:\/\/[^\s<>()"']+|(?:[\w-]+\.)*(?:plain-?files|amazon)\.[a-z.]+(?:\/[^\s<>()"']*)?/gi;
+  static WRITTEN = /https?:\/\/[^\s<>()"']+|(?:[\w-]+\.)*(?:plain-?files[\w-]*|amazon)\.[a-z.]+(?:\/[^\s<>()"']*)?/gi;
 
   static NOTE = "(link removed: that page is not in the Plainfiles catalogue)";
 
@@ -431,18 +494,22 @@ export class LinkGuard {
  * Checks the prices in an assistant reply against the catalogue, because a small model can
  * state a made-up price (seen on 8 Dec: "£25" and "£35" for a £19 kit). An amount stays
  * when the catalogue has it, as a price or in a description (such as a £65 government fee),
- * when it is far above any price here (such as "income over £30,000"), or when it is a
- * penalty, a threshold or the like: named so right after the amount, or in a sentence that
- * is not about selling. Anything else is replaced with a note.
+ * when it is far above any price here (such as "income over £30,000"), or when the words
+ * right beside it say it is a penalty, a threshold or the like ("a £200 penalty", "a fine
+ * of £200"). Anything else is replaced with a note.
  *
  * It cannot tell that a real price is attached to the wrong item.
  */
 export class PriceGuard {
-  static NOT_A_PRICE = /\b(penalt(y|ies)|thresholds?|income|turnover|fine[sd]?|allowance|profits?|salary|wages?|limit)\b/i;
+  static OTHER = "(?:penalt(?:y|ies)|thresholds?|income|turnover|fine[sd]?|allowance|profits?|salary|wages?|limit)";
 
-  static SELLING = /\b(price[sd]?|cost(s|ing)?|buy(ing)?|discount(ed)?|kit|pack|sells? for)\b/i;
+  // "£200 penalty", "£200 late filing penalty", "£900 of qualifying income".
+  static OTHER_AFTER = new RegExp(`^(?:\\s+(?:of|in))?(?:\\s+(?!to\\b|and\\b|with\\b|for\\b|a\\b|no\\b)[\\w-]+){0,2}\\s+${PriceGuard.OTHER}\\b`, "i");
 
-  static AMOUNT = /(?:£|\bGBP)\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?|\b(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?\s?(?:pounds\b|GBP\b)/gi;
+  // "a fine of £200", "income over £900", "the threshold is now £900".
+  static OTHER_BEFORE = new RegExp(`\\b${PriceGuard.OTHER}(?:\\s+(?:of|is|are|was|were|be|over|above|under|below|up|to|from|at|starts?|more|less|than|about|around|now|currently|an?|extra|another|further)){1,4}\\s*$`, "i");
+
+  static AMOUNT = /(?:[£$€]|\bGBP)\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?|\b(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?\s?(?:pounds\b|quid\b|GBP\b)/gi;
 
   static NOTE = "(price removed: check the kit page for the real price)";
 
@@ -484,15 +551,14 @@ export class PriceGuard {
    */
   clean(text, context = text) {
     let removed = 0;
-    const sentences = String(context).split(/(?<=[.!?])\s+/);
-    const other = (sentence, found) => {
-      const at = sentence.indexOf(found);
-      return at >= 0 && PriceGuard.NOT_A_PRICE.test(sentence)
-        && (!PriceGuard.SELLING.test(sentence) || PriceGuard.NOT_A_PRICE.test(sentence.slice(at + found.length, at + found.length + 16)));
+    const around = String(context);
+    const other = (found) => {
+      const at = around.indexOf(found);
+      return at >= 0 && (PriceGuard.OTHER_AFTER.test(around.slice(at + found.length)) || PriceGuard.OTHER_BEFORE.test(around.slice(0, at)));
     };
     const out = String(text).replace(PriceGuard.AMOUNT, (...args) => {
       const amount = PriceGuard.pence(args);
-      if (this.known.has(amount) || amount > this.ceiling || sentences.some((sentence) => other(sentence, args[0]))) {
+      if (this.known.has(amount) || amount > this.ceiling || other(args[0])) {
         return args[0];
       }
       removed += 1;

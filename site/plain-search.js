@@ -84,6 +84,12 @@ export class PlainSearch {
       none.textContent = "Nothing in the Plainfiles catalogue fits that. Try other words, or say who you are and where.";
       return none;
     }
+    const box = document.createElement("div");
+    if (result.best_match_covers < 0.7) {
+      const note = document.createElement("p");
+      note.textContent = "Nothing here covers all of your words. These are the closest, and may not fit:";
+      box.append(note);
+    }
     const list = document.createElement("ul");
     for (const match of result.matches) {
       const item = document.createElement("li");
@@ -97,7 +103,8 @@ export class PlainSearch {
       item.append(link, price, summary);
       list.append(item);
     }
-    return list;
+    box.append(list);
+    return box;
   }
 }
 

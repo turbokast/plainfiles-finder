@@ -145,7 +145,7 @@ class FinderTest {
     assert.equal(none.verdict, "nothing_fits");
     assert.equal(none.best_match_covers, 0);
     // A shared word such as "licence" is not a match for another subject.
-    for (const query of ["drone licence", "car insurance", "passport renewal", "TV licence", "fishing licence", "licence for a drone pilot"]) {
+    for (const query of ["drone licence", "car insurance", "passport renewal", "TV licence", "fishing licence", "licence for a drone pilot", "window cleaner", "food business registration"]) {
       assert.equal(search.search({ query }).verdict, "nothing_fits", query);
     }
     // Words that are also names on every JavaScript object are plain words here.
@@ -199,6 +199,8 @@ class FinderTest {
       names.push(entry.name);
       assert.equal(entry.effect, "read", `${entry.name} is not a read action`);
       assert.ok(!JSON.stringify([entry.description, entry.inputSchema]).includes("TODO"));
+      // Seen live: a model fills an optional field with "" or null and the call is refused.
+      assert.deepEqual(Object.keys(entry.inputSchema.properties).sort(), [...entry.inputSchema.required].sort());
     }
     assert.deepEqual(names.sort(), [...loaded.manifest.actions.agentTools].sort());
     assert.deepEqual(AssistantMount.DIALOGS, {}, "There is no irreversible action, so there should be no dialog.");
@@ -257,7 +259,7 @@ class FinderTest {
     const registry = await FinderTest.registry();
     const model = new ScriptedModel([
       { tool: "catalogue_matcher", arguments: { request: "Landlord in England who must register a rental property" } },
-      { tool: "website_search_catalogue", arguments: { query: "register rental property England", limit: 4 } },
+      { tool: "website_search_catalogue", arguments: { query: "register rental property England" } },
       { tool: "website_get_item", arguments: { id: "kit:landlord-register-prep-kit" } },
       { text: "Best match: kit:landlord-register-prep-kit, Landlord Register Prep Kit 2027 (England), £9." },
       { text: "Start with the free guide, then the Landlord Register Prep Kit (£9): https://plainfiles.co.uk/kits/landlord-register-prep-kit/" },
@@ -352,6 +354,13 @@ class FinderTest {
       assert.equal(guard.clean(part, whole).removed, 1, whole);
     }
     assert.equal(guard.clean("£120", "You pay a £120 penalty.").removed, 0);
+    // Ordinary sales wording does not shield a made-up price; "£" and the number may be apart.
+    for (const text of ["The kit is £25 with no limit on properties.", "The kit costs £25, a fine choice.", "It's only £25 to avoid a penalty.", "It is £25 and saves you a fine.", "Avoid the penalty: the kit costs £25.", "25 quid", "$25", "A £25 kit for income tax"]) {
+      assert.equal(guard.clean(text).removed, 1, text);
+    }
+    for (const text of ["a fine of £77", "a £77 late filing penalty", "income over £777", "the threshold is now £777", "£777 of qualifying income"]) {
+      assert.equal(guard.clean(text).removed, 0, text);
+    }
     // Nothing the catalogue itself says is ever removed.
     for (const item of catalogue.items) {
       for (const text of [item.title, item.summary, item.description, ...(item.includes || []), ...(item.not || [])].filter(Boolean)) {
@@ -361,17 +370,32 @@ class FinderTest {
   }
 
   /**
-   * The facts under a reply are the catalogue's own words for the linked items, each once.
+   * The facts under a reply are the catalogue's own words for the items it links to or names, each once.
    */
   static async testFactsComeFromTheCatalogue() {
     const facts = new CatalogueFacts(catalogue);
     const kit = catalogue.items.find((item) => item.id === "kit:martyns-law-standard-tier-kit");
-    const found = facts.forLinks([kit.url, `${kit.url}?a=1`, "https://www.gov.uk/", "https://plainfiles.co.uk/kits/"]);
+    const found = facts.forReply([kit.url, `${kit.url}?a=1`, "https://www.gov.uk/", "https://plainfiles.co.uk/kits/"]);
     assert.equal(found.length, 1);
     assert.deepEqual(found[0].includes, kit.includes);
     assert.deepEqual(found[0].not, kit.not);
     assert.equal(found[0].price, "£19");
-    assert.deepEqual(facts.forLinks([]), []);
+    assert.deepEqual(facts.forReply([]), []);
+    // Seen live: a real kit named with a made-up link. The link goes; the facts still show.
+    const bank = "kit:sia-door-supervisor-question-bank";
+    const named = facts.forReply([], "Paid kit \u2013 \u201cSIA  Door Supervisor Question Bank (England and Wales)\u201d\n\u00a39. No full answer key.");
+    assert.deepEqual(named.map((item) => item.url), [catalogue.items.find((item) => item.id === bank).url]);
+    // Shortened names count, both countries when none is said, and the longest title wins.
+    const ids = (text) => facts.forReply([], text).map((item) => catalogue.items.find((entry) => entry.url === item.url).id);
+    assert.deepEqual(ids("Get the Landlord Register Prep Kit for £9."), ["kit:landlord-register-prep-kit"]);
+    assert.deepEqual(ids("Sexual Harassment Prevention Kit"), ["kit:sexual-harassment-prevention-kit"]);
+    assert.deepEqual(ids("Dog Home Boarding and Day Care Licence Starter Kit"), ["kit:dog-boarding-licence-kit"]);
+    assert.deepEqual(ids("SIA Door Supervisor Question Bank"), ["kit:sia-door-supervisor-question-bank", "kit:sia-door-supervisor-scotland"]);
+    assert.deepEqual(ids("SIA Door Supervisor Question Bank (Scotland)"), ["kit:sia-door-supervisor-scotland"]);
+    for (const guide of catalogue.items.filter((item) => item.type === "guide")) {
+      assert.deepEqual(ids(guide.title), [guide.id], guide.title);
+    }
+    assert.deepEqual(facts.forReply([], "Tell me what you do, such as SIA door supervisor work."), []);
   }
 
   /**

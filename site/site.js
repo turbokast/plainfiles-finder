@@ -78,7 +78,7 @@ export class AssistantMount {
   }
 
   /**
-   * Under each reply that links to catalogue items, show the catalogue's own price,
+   * Under each reply that links to catalogue items or names them by title, show the catalogue's own price,
    * contents and limits for them. Does nothing when they are already shown.
    *
    * :param messages: The chat's message list.
@@ -86,7 +86,7 @@ export class AssistantMount {
    */
   static showFacts(messages, facts) {
     for (const reply of messages.querySelectorAll(".ns-msg.bot:not(.ns-linker):not(.ns-consent)")) {
-      const found = facts.forLinks([...reply.querySelectorAll("a[href]")].map((link) => link.href));
+      const found = facts.forReply([...reply.querySelectorAll("a[href]")].map((link) => link.href), reply.innerText);
       const key = found.map((item) => item.url).join(" ");
       const next = reply.nextElementSibling;
       const shown = next?.classList.contains("finder-facts") ? next : null;
@@ -101,7 +101,7 @@ export class AssistantMount {
   /**
    * Build the box of catalogue facts.
    *
-   * :param found: The facts from CatalogueFacts.forLinks().
+   * :param found: The facts from CatalogueFacts.forReply().
    * :param key: What identifies this set of items.
    * :return: The element.
    */
@@ -169,9 +169,10 @@ export class AssistantMount {
     const sweep = () => {
       // The notes hold no amount and no address, so a second sweep changes nothing and the
       // observer does not loop. Tables, choices and other widgets sit in .ns-presentation.
-      // The runtime's own cards and "⚠️" notices are not the model's words.
+      // The runtime's own cards and "⚠️" notices are not the model's words. A notice is a
+      // plain bubble; an answer has .ns-rich, so an answer that opens with "⚠️" is checked.
       for (const reply of messages.querySelectorAll(".ns-msg.bot:not(.ns-linker):not(.ns-consent), .ns-presentation")) {
-        if (reply.textContent.startsWith("⚠️")) {
+        if (reply.textContent.startsWith("⚠️") && !reply.matches(".ns-rich, .ns-presentation")) {
           continue;
         }
         for (const link of reply.querySelectorAll("a[href]")) {
@@ -188,6 +189,14 @@ export class AssistantMount {
           const text = guard.clean(prices.clean(node.nodeValue, block.textContent).text);
           if (text !== node.nodeValue) {
             node.nodeValue = text;
+          }
+        }
+        // An amount split by formatting, such as £ then a bold 25, shows only in the whole
+        // line. Such a line loses its formatting and keeps its words.
+        for (const line of reply.querySelectorAll("p, li, td, th, h1, h2, h3, h4, button, label, dd")) {
+          const whole = line.querySelector("p, li, td, div, input") ? { removed: 0 } : prices.clean(line.innerText);
+          if (whole.removed) {
+            line.textContent = whole.text;
           }
         }
       }

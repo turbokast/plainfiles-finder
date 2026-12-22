@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Plainfiles Finder: which guide, checker or kit do I need?</title>
     <meta name="description" content="An open agentic website. Tell it what you have to get done and it finds the matching guide, free checker or kit in the Plainfiles catalogue. It runs in your browser, on your own AI key.">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
     <link rel="stylesheet" href="styles.css">
     <script type="module" src="site.js"></script>
     <script type="module" src="plain-search.js"></script>
@@ -63,7 +64,7 @@
         <ol class="how">
           <li><strong>Public network file.</strong> <a href="plainfiles_finder.network.json">plainfiles_finder.network.json</a> describes the two agents, and <a href="agent-manifest.json">agent-manifest.json</a> lists the network. Both are public data, not code.</li>
           <li><strong>Runtime in your browser.</strong> The agents run in this page with the Open Agentic Web reference runtime (Apache-2.0, in <code>runtime/</code>). No server runs them.</li>
-          <li><strong>Your key, your model.</strong> Pick a provider in the settings. The site host does not pay for model calls. A local Ollama model works too.</li>
+          <li><strong>Your key, your model.</strong> Pick a provider in the settings. The site host does not pay for model calls. A local Ollama model works too, when Ollama is set to allow this address (<code>OLLAMA_ORIGINS</code>).</li>
           <li><strong>Real catalogue.</strong> The agents read <a href="catalogue.json">catalogue.json</a>, a saved copy of public plainfiles.co.uk titles, prices and short descriptions. It is a snapshot: check the price on the page before you buy.</li>
         </ol>
         <p class="muted">Plainfiles sells templates, record books and practice questions. It does not give legal, tax or financial advice, and neither does the Finder.</p>

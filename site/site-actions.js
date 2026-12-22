@@ -46,7 +46,8 @@ export class FinderActions {
   }
 
   /**
-   * Describe the search action.
+   * Describe the search action. It takes the words only: models fill optional fields with
+   * "" or null, the runtime refuses those, and the visitor sees a failed search.
    *
    * :param search: The CatalogueSearch to run.
    * :return: The action definition.
@@ -54,7 +55,7 @@ export class FinderActions {
   static searchAction(search) {
     return {
       name: "search_catalogue",
-      description: "Search the public Plainfiles catalogue (paid kits, free guides, free checkers, paperback logbooks). Call it before recommending anything, with the visitor's situation in a few plain words, such as \"register rental property England\". Returns verdict \"matches\" with up to 6 matches (id, type, title, price, URL, one-line summary), or verdict \"nothing_fits\" with no matches: then tell the visitor the catalogue has nothing for this and do not recommend anything. A paid kit and the free guide that leads to it are separate matches. Changes nothing. Call it again for a different angle.",
+      description: "Search the public Plainfiles catalogue (paid kits, free guides, free checkers, paperback logbooks). Call it before recommending anything, with the visitor's situation in a few plain words, such as \"register rental property England\". Returns verdict \"matches\" with up to 6 matches (id, type, title, price, URL, one-line summary), or verdict \"nothing_fits\" with no matches: then tell the visitor the catalogue has nothing for this and do not recommend anything. A paid kit and the free guide that leads to it are separate matches. Each match says its type and price, so pick free or cheaper ones from the list. Changes nothing. Call it again for a different angle.",
       effect: "read",
       inputSchema: {
         type: "object",
@@ -66,22 +67,6 @@ export class FinderActions {
             minLength: 2,
             maxLength: 200,
             description: "The visitor's situation in a few plain words: who they are, what they must do, where (England, Scotland, UK).",
-          },
-          type: {
-            type: "string",
-            enum: ["kit", "guide", "free_tool", "paperback_logbook"],
-            description: "Only this kind of item. Leave out to search everything.",
-          },
-          max_price_gbp: {
-            type: "number",
-            minimum: 0,
-            description: "Only items at or under this price in pounds. Leave out for no limit.",
-          },
-          limit: {
-            type: "integer",
-            minimum: 1,
-            maximum: 10,
-            description: "How many matches to return. Leave out for 6.",
           },
         },
       },

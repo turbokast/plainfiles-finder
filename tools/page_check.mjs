@@ -66,13 +66,26 @@ for (const [label, width, height] of [["phone", 390, 844], ["desktop", 1280, 900
     const boxes = box.querySelectorAll(".finder-facts").length;
     kit.nextElementSibling?.remove();
     kit.remove();
+    // A real kit named with a made-up link: the link goes, the facts still show.
+    const alarm = add("div", "ns-msg bot ns-rich", [["p", [["", "⚠️ The kit is £"], ["strong", "25"], ["", ". "], ["a", "Buy", "https://plainfiles.co.uk/kits/fake-three/"]]]]);
+    const named = add("div", "ns-msg bot", [["p", [["", "Buy the Landlord Register Prep Kit "], ["a", "here", "https://plainfiles.co.uk/kits/fake-bank/"]]]]);
+    for (const end = Date.now() + 5000; Date.now() < end && !named.nextElementSibling; ) {
+      await new Promise((done) => setTimeout(done, 100));
+    }
+    const namedFacts = named.nextElementSibling?.className === "finder-facts" && !named.querySelector("a") ? named.nextElementSibling.textContent : "";
+    named.nextElementSibling?.remove();
+    named.remove();
+    const alarmed = alarm.textContent + alarm.querySelectorAll("a").length;
+    alarm.remove();
     const text = reply.textContent + widget.textContent;
     const links = reply.querySelectorAll("a").length;
     reply.remove();
     widget.remove();
-    return { text, links, facts, boxes };
+    return { text, links, facts, boxes, namedFacts, alarmed };
   });
   check(`${label}: the real contents show under a reply, once`, guarded.boxes === 1 && /£19/.test(guarded.facts) && /Volunteer Briefing and Practice Log/.test(guarded.facts) && /does not decide/.test(guarded.facts));
+  check(`${label}: a kit named with a made-up link still gets its real facts`, /Landlord Register Prep Kit 2027 \(England\) £9/.test(guarded.namedFacts));
+  check(`${label}: an answer opening with a warning sign, and a split price, are checked too`, !/£25/.test(guarded.alarmed) && guarded.alarmed.endsWith("0"), guarded.alarmed);
   check(`${label}: made-up prices and links go, real ones stay`, !/£25|£55|fake-kit/.test(guarded.text) && guarded.links === 0 && /£65/.test(guarded.text) && /£9/.test(guarded.text), guarded.text);
   await page.fill("#plain-query", "landlord register England");
   await page.click("#plain-form button");
@@ -106,7 +119,9 @@ if (option("--ask")) {
   const before = Date.now();
   await until(page, () => {
     const all = [...document.querySelectorAll("#ns-msgs .ns-msg.bot")];
-    return all.length > 1 && all.at(-1).textContent.length > 40 && !document.querySelector("#ns-send").disabled;
+    return all.length > 1 && all.at(-1).textContent.length > 40
+      // While a turn runs, the last bubble is a progress line and Send only steers the turn.
+      && !document.querySelector("#ns-send").matches(":disabled, .ns-send-steering");
   }, 400000);
   await page.waitForTimeout(1500);
   const answer = await page.locator("#ns-msgs .ns-msg.bot").last().innerText();

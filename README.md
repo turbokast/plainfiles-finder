@@ -12,8 +12,9 @@ An **open agentic website** for the [Open Agentic Web Challenge](https://cogniza
 
 ## Known limits
 
-- Tried live on local models only (`gpt-oss:20b` and `qwen2.5:7b`), not on a hosted model. The 20B model passed our four test questions in one run each. The 7B model is unreliable: it often answers without searching.
-- The page removes prices and links that are not in the catalogue, and shows the real facts under each answer. It cannot tell when a real catalogue price is attached to the wrong item.
+- The runtime gives each message 90 seconds. A slow local model can run out of time on a longer question; the page then says so. Use a hosted model, or a local one that fits your graphics card.
+- Tried live on local models only (`gpt-oss:20b` and `qwen2.5:7b`), not on a hosted model. The 20B model passed our four test questions in one run each outside the page. In the page, on a computer whose graphics card is too small for it, about half of the longer questions ran out of the 90 seconds. The 7B model is unreliable: it often answers without searching.
+- The page removes prices and links that are not in the catalogue, and shows the real facts for up to three items an answer links to or names. The checks read text patterns, so odd wording can still get past them, and they cannot tell when a real catalogue price is attached to the wrong item.
 - The catalogue is a snapshot, dated in `site/catalogue.json`.
 - It calls no other agent site, and declares no output schemas (both optional in the spec).
 
@@ -43,7 +44,8 @@ npm run ollama-smoke       # LIVE: 4 questions through the real runtime on a loc
 node tools/page_check.mjs http://127.0.0.1:8080/   # the page in Chrome, phone and desktop (needs Playwright)
 ```
 
-To run the challenge's own Stage 1 check, serve the site and, in a clone of the challenge repository:
+The challenge's own Stage 1 check gives PASS on the public site (22 Dec 2026; no provider key, so its one real model request was skipped). To run it, in a clone of the challenge repository:
+`node conformance/check_site.mjs https://plainfiles-finder.pages.dev/`, or on a local copy:
 `node conformance/check_site.mjs --local-site http://127.0.0.1:8080/`.
 
 Ollama cuts a conversation at 4,096 tokens unless told otherwise, and these agents need more. Make a variant first: a `Modelfile` with `FROM qwen2.5:7b` and `PARAMETER num_ctx 16384`, then `ollama create my-model -f Modelfile`. In the page, give the model as `my-model:latest`.
