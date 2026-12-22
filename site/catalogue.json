@@ -1,0 +1,2359 @@
+{
+ "source": "https://plainfiles.co.uk/",
+ "fetchedAt": "2026-12-22",
+ "sourceCommit": "e806d1b",
+ "note": "Public catalogue facts only (titles, prices in GBP, URLs, short descriptions) from the built plainfiles.co.uk site. Prices and availability may have changed since fetchedAt.",
+ "counts": {
+  "kit": 34,
+  "guide": 89,
+  "free_tool": 9,
+  "paperback_logbook": 2
+ },
+ "items": [
+  {
+   "id": "kit:landlord-mtd-starter-kit",
+   "type": "kit",
+   "title": "Landlord MTD Starter Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/landlord-mtd-starter-kit/",
+   "price_gbp": 17.0,
+   "summary": "A spreadsheet starter workbook for landlords who must start Making Tax Digital (MTD) for Income Tax from 6 April 2027.",
+   "description": "Landlord MTD Starter Kit 2027 (England): income and expenses ledger, quarterly update summary and certificate tracker for landlords starting MTD in April 2027.",
+   "formats": "Excel workbook plus PDF and Word files. Works in Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Making Tax Digital (MTD) quick-start guide for landlords",
+    "Income and expenses ledger",
+    "Quarterly update summary",
+    "Certificate and safety check tracker"
+   ],
+   "not": [
+    "It does not send anything to HMRC. You need HMRC-recognised bridging software, digitally linked to the sheet, and on its own the workbook does not make you compliant with Making Tax Digital.",
+    "It does not work out your tax.",
+    "It is not tax or legal advice and is not endorsed by HMRC or any other body. For questions about your own figures, use GOV.UK or a qualified accountant."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-07",
+   "guides": [
+    "guide:excel-spreadsheet-making-tax-digital-landlords",
+    "guide:making-tax-digital-landlords-30000-test"
+   ]
+  },
+  {
+   "id": "kit:martyns-law-standard-tier-kit",
+   "type": "kit",
+   "title": "Martyn's Law Standard Tier Procedures Starter Kit",
+   "url": "https://plainfiles.co.uk/kits/martyns-law-standard-tier-kit/",
+   "price_gbp": 19.0,
+   "summary": "Templates for a village hall, church, club or small theatre committee getting ready for Martyn's Law.",
+   "description": "Martyn's Law standard tier starter kit for village halls, churches and clubs: scope worksheet, procedures template, evidence checklist, volunteer log.",
+   "formats": "PDF, Word and spreadsheet files. Edit in Word, Google Docs, Excel, Google Sheets or LibreOffice. One-off purchase, no subscription.",
+   "includes": [
+    "Capacity and Scope Worksheet",
+    "Public Protection Procedures Template",
+    "Requirements and Evidence Checklist",
+    "Volunteer Briefing and Practice Log"
+   ],
+   "not": [
+    "It is a starter kit of templates to adapt and check against the official guidance. It does not decide whether you are in scope.",
+    "It is not legal advice, and it is not affiliated with or endorsed by the Home Office or the SIA. It does not guarantee any inspection outcome.",
+    "It does not cover enhanced tier duties. The duties are not in force yet and the SIA's own guidance is not final. Updates are free when it is."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:martyns-law-standard-tier-village-hall-church-club"
+   ]
+  },
+  {
+   "id": "kit:dog-boarding-licence-kit",
+   "type": "kit",
+   "title": "Dog Home Boarding & Day Care Licence Starter Kit",
+   "url": "https://plainfiles.co.uk/kits/dog-boarding-licence-kit/",
+   "price_gbp": 9.0,
+   "summary": "A conditions cross-reference matrix and daily care log for dog home boarding and day care licences in England.",
+   "description": "Dog home boarding and day care licence starter kit (England): conditions matrix, daily care and exercise log and a paperwork guide for your inspection.",
+   "formats": "PDF and spreadsheet, plus a PDF and Word guide. The spreadsheet opens in Excel, Google Sheets or LibreOffice.",
+   "includes": [
+    "Licence Conditions Cross-Reference Matrix",
+    "Daily Care and Exercise Log",
+    "Starter Guide to Your Licence Paperwork"
+   ],
+   "not": [
+    "It is a starter kit. It does not include a procedures manual, booking or consent forms, or an emergency plan.",
+    "It is not legal advice, is not affiliated with DEFRA or any council, and does not guarantee a licence, a star rating or any inspection outcome.",
+    "Your preventative healthcare plan must be agreed with your own vet, and councils interpret the conditions differently, so check your council's own checklist too."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:dog-boarding-licence-cost-england-by-council",
+    "guide:dog-home-boarding-day-care-licence-england",
+    "guide:dog-walker-dog-sitter-licence-england"
+   ]
+  },
+  {
+   "id": "kit:tips-service-charge-kit",
+   "type": "kit",
+   "title": "Tips & Service Charge Records Starter Kit",
+   "url": "https://plainfiles.co.uk/kits/tips-service-charge-kit/",
+   "price_gbp": 9.0,
+   "summary": "A tipping policy template and records for cafés, pubs, restaurants and salons that take tips or service charges by card.",
+   "description": "Tips and service charge records starter kit for UK cafes, pubs, restaurants and salons: policy template, monthly ledger, allocation sheet, request log.",
+   "formats": "PDF, Word and spreadsheet files. Edit in Word, Excel, Google Docs, Google Sheets or LibreOffice. One-off purchase.",
+   "includes": [
+    "Tipping Policy Template",
+    "Monthly Tips Ledger",
+    "Tips Allocation Sheet",
+    "Staff Tips Records Request Log"
+   ],
+   "not": [
+    "It is a set of templates to adapt and check against the statutory Code of Practice. It is not legal advice, and not tax or payroll advice either.",
+    "It does not advise on tax or National Insurance on tips, or on setting up a tronc: speak to your accountant.",
+    "The duty to consult staff on your policy (Employment Rights Act 2025) is not in force yet. On 17 November 2026 the government laid a draft revised Code before Parliament and, subject to Parliament's approval, expects the Code and the duty..."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-10-20",
+   "guides": [
+    "guide:tipping-law-uk-employers-policy-records",
+    "guide:what-is-a-tronc-troncmaster-tips-law-payroll-uk"
+   ]
+  },
+  {
+   "id": "kit:landlord-register-prep-kit",
+   "type": "kit",
+   "title": "Landlord Register Prep Kit 2027 (England)",
+   "url": "https://plainfiles.co.uk/kits/landlord-register-prep-kit/",
+   "price_gbp": 9.0,
+   "summary": "Worksheets and a spreadsheet for landlords in England getting ready to register themselves and each rented home on the new government landlord register.",
+   "description": "Landlord registration checklist for England: get ready to register rental property on the landlord register, open since 15 December 2026, with regional deadlines.",
+   "formats": "Excel workbook plus PDF and Word files. Works in Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Landlord register quick-start guide",
+    "Landlord details sheet",
+    "Letting agent handover sheet",
+    "Property page (one per property)",
+    "Document checklist",
+    "Property data sheet",
+    "Deadline calendar",
+    "28-day change log",
+    "Renewals and reminders",
+    "Fee and payment log",
+    "What changed since version 1.0.0",
+    "Register-day update (rewritten 15 December 2026)"
+   ],
+   "not": [
+    "It does not register you. You register yourself on the government service with a GOV.UK One Login (or a paper application if you cannot go online), and you pay the fee there.",
+    "It covers England only. Scotland has its own separate landlord registration, and the kit does not cover Wales or Northern Ireland.",
+    "It is not legal advice and is not issued or endorsed by any government body. The Regulations were made on 24 November 2026 (S.I. 2026/1246) with the same text as the draft the kit follows. The penalties have been in force since 15 December..."
+   ],
+   "more_guides": [
+    "guide:landlord-register-england-what-you-need-checklist",
+    "guide:landlord-register-fee-penalties-england",
+    "guide:renters-rights-act-timeline-landlords-2025-2030"
+   ],
+   "bundle_of": [],
+   "checked": "2026-12-15",
+   "guides": [
+    "guide:documents-needed-to-register-rental-property-england",
+    "guide:how-to-register-as-a-landlord-england-step-by-step",
+    "guide:landlord-register-cost-england-fee-by-registration-date",
+    "guide:landlord-register-england-rental-property-deadlines",
+    "guide:landlord-register-england-what-you-need-checklist",
+    "guide:landlord-register-fee-penalties-england",
+    "guide:landlord-register-penalty-england-not-registering",
+    "guide:landlord-registration-england-scotland-wales-which-register",
+    "guide:renters-rights-act-timeline-landlords-2025-2030"
+   ]
+  },
+  {
+   "id": "kit:personal-licence-question-bank-aplh-england-wales",
+   "type": "kit",
+   "title": "Personal Licence Question Bank: APLH (England and Wales)",
+   "url": "https://plainfiles.co.uk/kits/personal-licence-question-bank-aplh-england-wales/",
+   "price_gbp": 9.0,
+   "summary": "245 original practice questions for the England and Wales personal licence exam (APLH), each with the answer, an explanation and the section of the Licensing Act 2003 it relies on.",
+   "description": "APLH question bank for England and Wales: 245 original practice questions with answers and sources, as printable PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 37 pages)",
+    "Answers and notes (PDF, 32 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real exam is set by an awarding body and will word its questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from any awarding body. The pack is not issued, endorsed or checked by an awarding body, a regulator or a licensing authority, and it contains no questions from any real exam or past paper.",
+    "It is not legal advice. The law changes, so check the sources before you rely on an answer."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:how-to-get-personal-licence-england-wales-scotland",
+    "guide:personal-licence-aplh-children-temporary-event-notices-practice-questions",
+    "guide:personal-licence-lost-expired-name-address-change-england-wales",
+    "guide:personal-licence-practice-quiz-england-wales-aplh"
+   ]
+  },
+  {
+   "id": "kit:personal-licence-question-bank-scplh-scotland",
+   "type": "kit",
+   "title": "Personal Licence Question Bank: SCPLH (Scotland)",
+   "url": "https://plainfiles.co.uk/kits/personal-licence-question-bank-scplh-scotland/",
+   "price_gbp": 9.0,
+   "summary": "237 original practice questions for the Scottish personal licence exam (SCPLH), each with the answer, an explanation and the section of the Licensing (Scotland) Act 2005 it relies on.",
+   "description": "Scottish personal licence mock exam and SCPLH question bank: 237 original practice questions with answers and sources, a timed 40-question mock and PDFs.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 35 pages)",
+    "Answers and notes (PDF, 32 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real exam is set by an awarding body and will word its questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from any awarding body. The pack is not issued, endorsed or checked by an awarding body, a regulator or a licensing authority, and it contains no questions from any real exam or past paper.",
+    "It is not legal advice. The law changes, so check the sources before you rely on an answer."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-10-28",
+   "guides": [
+    "guide:scottish-personal-licence-children-young-persons-practice-questions",
+    "guide:scottish-personal-licence-drunkenness-disorder-closure-practice-questions",
+    "guide:scottish-personal-licence-licensed-hours-mandatory-conditions-practice-questions",
+    "guide:scottish-personal-licence-practice-quiz-scplh"
+   ]
+  },
+  {
+   "id": "kit:sia-door-supervisor-question-bank",
+   "type": "kit",
+   "title": "SIA Door Supervisor Question Bank (England and Wales)",
+   "url": "https://plainfiles.co.uk/kits/sia-door-supervisor-question-bank/",
+   "price_gbp": 9.0,
+   "summary": "295 original practice questions for the four SIA door supervisor knowledge papers (England and Wales), each with the answer, an explanation and the law or guidance it relies on.",
+   "description": "SIA door supervisor question bank (England and Wales): 295 original questions across four units with answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 44 pages)",
+    "Answers and notes (PDF, 43 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It covers the law of England and Wales only. Scotland and Northern Ireland have different arrest, licensing and drug law, and this pack does not adapt the content for them."
+   ],
+   "more_guides": [
+    "guide:sia-licence-changes-2027-what-changes",
+    "guide:sia-door-supervisor-licence-changes-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:how-to-get-sia-licence-cost-training-timeline",
+    "guide:sia-door-supervisor-practice-test",
+    "guide:sia-exam-how-many-questions-pass-mark",
+    "guide:sia-licence-criminal-record-can-i-get-one",
+    "guide:sia-licence-expired-renewal-refresher-training",
+    "guide:sia-licence-first-aid-requirement-efaw-door-supervisor-security-guard"
+   ]
+  },
+  {
+   "id": "kit:sia-security-officer-question-bank",
+   "type": "kit",
+   "title": "SIA Security Officer Question Bank (England and Wales)",
+   "url": "https://plainfiles.co.uk/kits/sia-security-officer-question-bank/",
+   "price_gbp": 19.0,
+   "summary": "312 original practice questions for the three SIA security officer knowledge papers (England and Wales), each with the answer, an explanation and the law or guidance it relies on.",
+   "description": "SIA security officer question bank (England and Wales): 312 original questions across three units with answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 45 pages)",
+    "Answers and notes (PDF, 44 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It covers the law of England and Wales only. Scotland and Northern Ireland have different law, and this pack does not adapt the content for them."
+   ],
+   "more_guides": [
+    "guide:sia-licence-changes-2027-what-changes",
+    "guide:sia-security-guard-licence-changes-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:sia-security-officer-practice-test"
+   ]
+  },
+  {
+   "id": "kit:sia-cctv-operator-question-bank",
+   "type": "kit",
+   "title": "SIA CCTV Operator Question Bank (England and Wales)",
+   "url": "https://plainfiles.co.uk/kits/sia-cctv-operator-question-bank/",
+   "price_gbp": 19.0,
+   "summary": "256 original practice questions for the two SIA CCTV operator knowledge papers (England and Wales), each with the answer, an explanation and the law or guidance it relies on.",
+   "description": "SIA CCTV operator question bank (England and Wales): 256 original questions across two units with answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 39 pages)",
+    "Answers and notes (PDF, 38 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It covers the law of England and Wales only. Scotland and Northern Ireland have different law, and this pack does not adapt the content for them."
+   ],
+   "more_guides": [
+    "guide:sia-licence-changes-2027-what-changes",
+    "guide:sia-cctv-licence-changes-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:do-i-need-sia-licence-to-monitor-view-cctv",
+    "guide:sia-cctv-operator-practice-test"
+   ]
+  },
+  {
+   "id": "kit:hmrc-penalty-appeal-pack",
+   "type": "kit",
+   "title": "HMRC Self Assessment Penalty Appeal Pack (UK)",
+   "url": "https://plainfiles.co.uk/kits/hmrc-penalty-appeal-pack/",
+   "price_gbp": 9.0,
+   "summary": "A decision checklist, evidence checklist, timeline worksheet, seven appeal letter templates and a tracker for appealing an HMRC late filing or late payment penalty on a Self Assessment return.",
+   "description": "HMRC Self Assessment penalty appeal pack (UK): reasonable excuse checklist, evidence checklist, timeline, appeal letter templates and a tracker.",
+   "formats": "PDF and Word files, plus an Excel tracker. Works in Word, Google Docs, Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Reasonable Excuse Decision Checklist",
+    "Penalty and Appeal Facts Sheet",
+    "Evidence Checklist",
+    "Timeline Worksheet",
+    "Appeal Letters 1 to 6",
+    "Letter 7: Ask HMRC for a Review",
+    "Letters 8 to 10",
+    "Penalty and Appeal Tracker"
+   ],
+   "not": [
+    "It does not send anything to HMRC. You appeal yourself, within 30 days, online, on form SA370 or by letter.",
+    "It does not guarantee that a penalty will be cancelled or reduced. HMRC decides each case on its facts, and a tribunal can decide if you take it that far.",
+    "It is not tax or legal advice and is not issued or endorsed by HMRC or any government body. It covers individual Self Assessment late filing and late payment penalties, not VAT, PAYE or company tax."
+   ],
+   "more_guides": [
+    "guide:hmrc-reasonable-excuse-examples-what-hmrc-accepts",
+    "guide:appeal-hmrc-late-filing-penalty-online-or-form-sa370",
+    "guide:hmrc-daily-penalties-6-month-12-month-late-filing-explained"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-27",
+   "guides": [
+    "guide:appeal-hmrc-late-filing-penalty-online-or-form-sa370",
+    "guide:appeal-hmrc-self-assessment-penalty-reasonable-excuse",
+    "guide:hmrc-daily-penalties-6-month-12-month-late-filing-explained",
+    "guide:hmrc-reasonable-excuse-examples-what-hmrc-accepts"
+   ]
+  },
+  {
+   "id": "kit:self-assessment-records-kit",
+   "type": "kit",
+   "title": "Self Assessment Records Kit 2025-26 (UK)",
+   "url": "https://plainfiles.co.uk/kits/self-assessment-records-kit/",
+   "price_gbp": 9.0,
+   "summary": "A printable records checklist, income and receipt logs, a payments-on-account planner and an Excel workbook for getting your 2025 to 2026 Self Assessment figures in one place before 31 January 2027.",
+   "description": "Self Assessment Records Kit 2025-26 (UK): printable records checklist, income log, receipt log, payments-on-account planner and an Excel workbook.",
+   "formats": "A 7-page PDF to print and an Excel workbook. The workbook works in Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "The dates, as GOV.UK states them",
+    "Records checklist",
+    "Income log",
+    "Receipt log",
+    "Payments-on-account planner",
+    "Before you file: a last check",
+    "Excel workbook"
+   ],
+   "not": [
+    "It does not file your return or pay HMRC. You do both yourself on GOV.UK.",
+    "It does not work out your tax and does not tell you whether you must send a return, or which costs you can claim. GOV.UK and HMRC do that.",
+    "It is not tax, financial or legal advice and is not issued or endorsed by HMRC or any government body."
+   ],
+   "more_guides": [
+    "guide:appeal-hmrc-self-assessment-penalty-reasonable-excuse",
+    "guide:hmrc-daily-penalties-6-month-12-month-late-filing-explained",
+    "guide:making-tax-digital-sole-traders-30000-test-6-april-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:self-assessment-deadline-31-january-2027-what-to-file-pay-and-keep"
+   ]
+  },
+  {
+   "id": "kit:sexual-harassment-prevention-kit",
+   "type": "kit",
+   "title": "Sexual Harassment Prevention Kit for Small Employers (Great Britain)",
+   "url": "https://plainfiles.co.uk/kits/sexual-harassment-prevention-kit/",
+   "price_gbp": 14.0,
+   "summary": "A risk assessment, anti-harassment policy, third-party harassment procedure, manager's guide, briefing sheet and records for employers who must take all reasonable steps to prevent sexual harassment from 30 October 2026.",
+   "description": "Sexual harassment prevention kit for UK small employers: risk assessment, policy template, customer and third-party procedure, manager's guide, staff briefing and logs. Law changes 30 October 2026.",
+   "formats": "PDF and Word files, plus an Excel workbook with the logs. Works in Word, Google Docs, Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Law Facts Sheet",
+    "30-Day Action Checklist",
+    "Sexual Harassment Risk Assessment",
+    "Anti-Harassment Policy",
+    "Third-Party Harassment Procedure and Notices",
+    "Handling a Report: Manager's Guide and Record",
+    "Staff Briefing Sheet and Sign-In",
+    "Reports and Incidents Log, Training and Briefing Log, Review and Actions Log"
+   ],
+   "not": [
+    "It does not make you compliant. The law does not list the steps an employer must take, so no template can. It helps you decide, take and record reasonable steps.",
+    "It does not guarantee the outcome of a tribunal claim or an Equality and Human Rights Commission (EHRC) investigation.",
+    "It is not legal advice and is not issued or endorsed by the EHRC, Acas or any government body. It covers sexual harassment of your staff in Great Britain, not Northern Ireland, and not other employment law."
+   ],
+   "more_guides": [
+    "guide:third-party-harassment-customers-employer-duty-30-october-2026"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-28",
+   "guides": [
+    "guide:sexual-harassment-employer-duty-all-reasonable-steps-30-october-2026",
+    "guide:sexual-harassment-policy-small-business-uk-what-to-include",
+    "guide:sexual-harassment-risk-assessment-template-small-employer-uk",
+    "guide:third-party-harassment-customers-employer-duty-30-october-2026",
+    "guide:third-party-harassment-pubs-restaurants-hotels-shops-employer-steps"
+   ]
+  },
+  {
+   "id": "kit:unfair-dismissal-probation-kit",
+   "type": "kit",
+   "title": "Six-Month Unfair Dismissal and Probation Kit for Small Employers (Great Britain)",
+   "url": "https://plainfiles.co.uk/kits/unfair-dismissal-probation-kit/",
+   "price_gbp": 12.0,
+   "summary": "A probation tracker that works out when each person can claim unfair dismissal, review forms, letters and a plan for employers, ahead of the change from two years to six months on 1 January 2027.",
+   "description": "Probation and unfair dismissal kit for UK small employers: tracker that works out each person's six-month date, review forms, letters, timing check and plan. Law changes 1 January 2027.",
+   "formats": "PDF and Word files, plus an Excel workbook with the tracker, the timing check and the evidence log. The date columns use formulas (EDATE) that work in Excel and Google Sheets. No macros.",
+   "includes": [
+    "Law Facts Sheet",
+    "Employer's Plan: Before 1 January 2027",
+    "Working Out the Dates",
+    "Running a Fair Probation",
+    "Probation Review Meeting Form",
+    "Probation Letters",
+    "Staff Probation and Qualifying-Date Tracker",
+    "Dismissal Timing Check and Probation Reviews and Evidence Log"
+   ],
+   "not": [
+    "It does not make a dismissal fair. A genuine reason and a fair process decide that, and the date a person qualifies does not change it. It does not guarantee the outcome of a tribunal claim.",
+    "The dates use a cautious count for planning, because the court decision on counting months (the period ends the day before the anniversary) is a Scottish appeal decision. Where a decision turns on a single day, get advice from Acas or an...",
+    "It is not legal advice and is not issued or endorsed by Acas or any government body. It covers Great Britain, not Northern Ireland, and only the unfair dismissal qualifying period and probation, not other employment law."
+   ],
+   "more_guides": [
+    "guide:probation-period-six-month-rule-dates-employers-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-28",
+   "guides": [
+    "guide:probation-period-six-month-rule-dates-employers-2027",
+    "guide:unfair-dismissal-six-month-qualifying-period-1-january-2027-employers"
+   ]
+  },
+  {
+   "id": "kit:mtd-sole-trader-kit",
+   "type": "kit",
+   "title": "Making Tax Digital Sole Trader Kit 2027 (UK)",
+   "url": "https://plainfiles.co.uk/kits/mtd-sole-trader-kit/",
+   "price_gbp": 15.0,
+   "summary": "An Am I In calculator, quarter dates, a software checklist, a records template and a first-year timeline for sole traders, ahead of Making Tax Digital for Income Tax on 6 April 2027 if your 2025 to 2026 qualifying income was over £30,000.",
+   "description": "Making Tax Digital for sole traders: £30,000 test calculator, quarter dates 2027 to 2029, software checklist, records template and timeline. Starts 6 April 2027 unless exempt.",
+   "formats": "PDF and Word files, plus an Excel workbook with the calculator, records, totals check, quarter dates and tracker. The calculated columns use ordinary formulas that work in Excel, Google Sheets and...",
+   "includes": [
+    "Facts Sheet: MTD at 30,000 pounds",
+    "Am I In Calculator",
+    "Exemption and Special Cases Check",
+    "Software Choice Checklist",
+    "Income and Expenses Records",
+    "Category Totals Check",
+    "Quarter Dates 2027 to 2029",
+    "Quarterly Update Tracker",
+    "First-Year Timeline"
+   ],
+   "not": [
+    "It does not send anything to HMRC and is not Making Tax Digital software. You need software that works with Making Tax Digital for Income Tax to keep your digital records, send quarterly updates and submit your return. Many bridging...",
+    "It is not tax advice and is not issued or endorsed by HMRC or any government body. The Am I In Calculator is a planning check: HMRC decides who must use the service, and a figure close to the limit is worth checking with an adviser.",
+    "It covers the United Kingdom's sole traders. It does not cover partnerships (no start date has been given) or companies, and the property detail is in the separate Landlord MTD Starter Kit."
+   ],
+   "more_guides": [
+    "guide:mtd-quarterly-update-dates-2027-2028-sole-traders"
+   ],
+   "bundle_of": [],
+   "checked": "2026-11-07",
+   "guides": [
+    "guide:making-tax-digital-sole-traders-30000-test-6-april-2027",
+    "guide:mtd-quarterly-update-dates-2027-2028-sole-traders"
+   ]
+  },
+  {
+   "id": "kit:scotland-short-term-let-renewal-pack",
+   "type": "kit",
+   "title": "Scotland Short-Term Let Licence Renewal Pack for Hosts",
+   "url": "https://plainfiles.co.uk/kits/scotland-short-term-let-renewal-pack/",
+   "price_gbp": 19.0,
+   "summary": "A Scottish short-term let renewal pack: type your licence expiry date and the workbook works out your last day to lodge, with a document checklist, a safety evidence list, site notice steps, a what-if-I-miss-it sheet and the published renewal rules of eight councils.",
+   "description": "Scotland short-term let licence renewal pack: renewal calendar, document checklist, safety evidence list, site notice steps and eight councils' published rules.",
+   "formats": "PDF and Word files, plus an Excel workbook with the renewal calendar, safety certificate tracker and site notice log. Date columns use formulas (EDATE) that work in Excel, Google Sheets, Numbers and...",
+   "includes": [
+    "How Renewal Works: Law Facts Sheet",
+    "Renewal Timeline: Month by Month",
+    "Renewal Fees by Council",
+    "Council Pages Read and Dates Checked",
+    "Renewal Day Document Checklist",
+    "Fire, Gas, Electrical and Legionella Evidence List",
+    "Insurance Evidence for Renewal",
+    "Site Notice and Neighbour Steps",
+    "What If I Miss It",
+    "Questions and Late Renewal Emails",
+    "Council Timing and Fees",
+    "Council Documents and Notice",
+    "Renewal Calendar",
+    "Safety Certificates"
+   ],
+   "not": [
+    "It does not make an application succeed. Your council decides every application and its own forms and rules come first. It does not guarantee a licence is granted or renewed.",
+    "It reports what each council published on 28 October 2026. Councils change fees and forms, many on 1 April, and several publish no renewal rules, which the pack says rather than guessing. Fife's website blocked our automated check, so the...",
+    "It is not legal advice and is not issued or endorsed by any council or the Scottish Government. It covers Scottish short-term let licences only, not planning permission, HMO licences or tax."
+   ],
+   "more_guides": [
+    "guide:scotland-short-term-let-renewal-by-council-fees-documents"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-28",
+   "guides": [
+    "guide:scotland-short-term-let-licence-renewal-deadline-late-renewal",
+    "guide:scotland-short-term-let-renewal-by-council-fees-documents"
+   ]
+  },
+  {
+   "id": "kit:scotland-short-term-let-renewal-portfolio-pack",
+   "type": "kit",
+   "title": "Scotland Short-Term Let Licence Renewal Portfolio Pack for Managers (up to 200 Licences)",
+   "url": "https://plainfiles.co.uk/kits/scotland-short-term-let-renewal-portfolio-pack/",
+   "price_gbp": 99.0,
+   "summary": "A renewal tracker for managers of Scottish short-term let licences: one workbook with room for 200 licences, a renewal calendar, certificate tracker, site notice log, portfolio counts by status and by council, and the published renewal rules of eight councils.",
+   "description": "Scotland short-term let licence renewal tracker for letting managers: 200-licence workbook, renewal calendar, certificate tracker, site notice log and council rules.",
+   "formats": "PDF and Word guides, plus an Excel workbook with room for 200 licences and portfolio counts. Date columns use formulas (EDATE, COUNTIFS) that work in Excel, Google Sheets, Numbers and LibreOffice. No...",
+   "includes": [
+    "How Renewal Works: Law Facts Sheet",
+    "Renewal Timeline: Month by Month",
+    "Renewal Fees by Council",
+    "Council Pages Read and Dates Checked",
+    "Renewal Day Document Checklist",
+    "Fire, Gas, Electrical and Legionella Evidence List",
+    "Insurance Evidence for Renewal",
+    "Site Notice and Neighbour Steps",
+    "What If I Miss It",
+    "Questions and Late Renewal Emails",
+    "Council Timing and Fees",
+    "Council Documents and Notice",
+    "Renewal Calendar",
+    "Safety Certificates"
+   ],
+   "not": [
+    "It does not make an application succeed. Your council decides every application and its own forms and rules come first. It does not guarantee a licence is granted or renewed.",
+    "It reports what each council published on 28 October 2026. Councils change fees and forms, many on 1 April, and several publish no renewal rules, which the pack says rather than guessing. Fife's website blocked our automated check, so the...",
+    "It is not legal advice and is not issued or endorsed by any council or the Scottish Government. It covers Scottish short-term let licences only, not planning permission, HMO licences or tax."
+   ],
+   "more_guides": [
+    "guide:scotland-short-term-let-renewal-by-council-fees-documents"
+   ],
+   "bundle_of": [],
+   "checked": "2026-10-28",
+   "guides": []
+  },
+  {
+   "id": "kit:sia-door-supervisor-refresher",
+   "type": "kit",
+   "title": "SIA Door Supervisor Refresher Question Bank (England and Wales)",
+   "url": "https://plainfiles.co.uk/kits/sia-door-supervisor-refresher/",
+   "price_gbp": 9.0,
+   "summary": "168 original practice questions for the two SIA door supervisor refresher knowledge papers (England and Wales), each with the answer, an explanation and the law or guidance it relies on.",
+   "description": "SIA door supervisor refresher question bank (England and Wales): 168 original questions for licence renewal with answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 25 pages)",
+    "Answers and notes (PDF, 28 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It covers the law of England and Wales only. Scotland and Northern Ireland have different arrest, licensing and drug law, and this pack does not adapt the content for them."
+   ],
+   "more_guides": [
+    "guide:sia-licence-changes-2027-what-changes",
+    "guide:sia-door-supervisor-licence-changes-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:sia-door-supervisor-refresher-practice-quiz",
+    "guide:sia-door-supervisor-refresher-top-up-practice-questions"
+   ]
+  },
+  {
+   "id": "kit:sia-security-guard-refresher",
+   "type": "kit",
+   "title": "SIA Security Guard Refresher Question Bank (England and Wales)",
+   "url": "https://plainfiles.co.uk/kits/sia-security-guard-refresher/",
+   "price_gbp": 9.0,
+   "summary": "96 original practice questions for the SIA security guard (security officer) refresher knowledge paper (England and Wales), each with the answer, an explanation and the law or guidance it relies on.",
+   "description": "SIA security guard refresher question bank (England and Wales): 96 original questions for licence renewal with answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 14 pages)",
+    "Answers and notes (PDF, 18 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It covers the law of England and Wales only. Scotland and Northern Ireland have different arrest, licensing and drug law, and this pack does not adapt the content for them."
+   ],
+   "more_guides": [
+    "guide:sia-licence-changes-2027-what-changes",
+    "guide:sia-security-guard-licence-changes-2027"
+   ],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:sia-security-guard-refresher-practice-quiz"
+   ]
+  },
+  {
+   "id": "kit:scottish-personal-licence-refresher",
+   "type": "kit",
+   "title": "Scottish Personal Licence Refresher Question Bank: SCPLH Refresher",
+   "url": "https://plainfiles.co.uk/kits/scottish-personal-licence-refresher/",
+   "price_gbp": 9.0,
+   "summary": "275 original practice questions for the Scottish personal licence refresher exam (SCPLH Refresher), each with the answer, an explanation and the section of the Licensing (Scotland) Act 2005 it relies on.",
+   "description": "Scottish personal licence refresher practice questions: 275 original SCPLH Refresher questions with answers, a mock exam and PDFs. Practice only, not the course.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 41 pages)",
+    "Answers and notes (PDF, 38 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real exam is set by an awarding body and will word its questions differently, and passing these questions does not guarantee a pass.",
+    "It is not the refresher course and it does not give you the certificate. Only the accredited course and exam do, and the certificate is what your Licensing Board needs.",
+    "The questions are not from any awarding body. The pack is not issued, endorsed or checked by an awarding body, a regulator or a licensing authority, and it contains no questions from any real exam or past paper."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:scottish-personal-licence-refresher-five-year-rule-practice-questions",
+    "guide:scottish-personal-licence-refresher-practice-quiz-scplh-r",
+    "guide:scottish-personal-licence-refresher-training-five-year-rule"
+   ]
+  },
+  {
+   "id": "kit:sia-door-supervisor-scotland",
+   "type": "kit",
+   "title": "SIA Door Supervisor Question Bank (Scotland)",
+   "url": "https://plainfiles.co.uk/kits/sia-door-supervisor-scotland/",
+   "price_gbp": 19.0,
+   "summary": "312 original practice questions for the four SIA door supervisor knowledge papers in Scotland (SCQF Level 6), with Scots law where it differs, each with the answer, an explanation and the source it relies on.",
+   "description": "SIA door supervisor question bank for Scotland (SCQF Level 6): 312 original questions across four units with Scots law, answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 46 pages)",
+    "Answers and notes (PDF, 47 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It is the Scotland version. It does not cover the law of England and Wales, and it has not been checked by a Scottish solicitor. If you are training in England or Wales, you need the England and Wales question bank instead."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:sia-door-supervisor-scotland-conflict-management-physical-intervention-practice-questions",
+    "guide:sia-door-supervisor-scotland-practice-quiz",
+    "guide:sia-door-supervisor-scotland-unit-1-practice-questions",
+    "guide:sia-door-supervisor-scotland-unit-2-practice-questions"
+   ]
+  },
+  {
+   "id": "kit:sia-security-officer-scotland",
+   "type": "kit",
+   "title": "SIA Security Officer Question Bank (Scotland)",
+   "url": "https://plainfiles.co.uk/kits/sia-security-officer-scotland/",
+   "price_gbp": 19.0,
+   "summary": "331 original practice questions for the three SIA security officer knowledge papers in Scotland (SCQF Level 6), with Scots law where it differs, each with the answer, an explanation and the source it relies on.",
+   "description": "SIA security officer question bank for Scotland (SCQF Level 6): 331 original questions across three units with Scots law, answers and sources, as PDFs and a self-marking quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 48 pages)",
+    "Answers and notes (PDF, 49 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real exam. The real papers are set by an awarding organisation and will word their questions differently, and passing these questions does not guarantee a pass.",
+    "The questions are not from the SIA or any awarding body. The pack is not issued, endorsed or checked by the SIA, an awarding body or a training centre, and it contains no questions from any real paper or sample paper.",
+    "It is the Scotland version. It does not cover the law of England and Wales, and it has not been checked by a Scottish solicitor. If you are training in England or Wales, you need the England and Wales question bank instead."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:sia-security-officer-scotland-practice-test"
+   ]
+  },
+  {
+   "id": "kit:adi-part-1-practice-questions",
+   "type": "kit",
+   "title": "ADI Part 1 Practice Questions: Driving Instructor Theory Test",
+   "url": "https://plainfiles.co.uk/kits/adi-part-1-practice-questions/",
+   "price_gbp": 19.0,
+   "summary": "363 original multiple-choice practice questions in the four categories of the ADI Part 1 theory test (Great Britain), each with the answer, an explanation and the source it relies on. Hazard perception is not covered.",
+   "description": "ADI Part 1 practice questions: 363 original multiple-choice questions in the four categories, with answers and sources, a 100-question mock and printable PDFs. No hazard perception.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 47 pages)",
+    "Answers and notes (PDF, 48 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real test. DVSA has not endorsed or checked them, they are not DVSA material, and they contain no questions from any real test, past paper, book or app. Passing these questions does not...",
+    "It does not cover hazard perception, the video part of the ADI Part 1 test. You must practise that part some other way.",
+    "Its publications and instructional techniques category is written only from free sources, so it may not cover everything the real test asks."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:adi-part-1-practice-test"
+   ]
+  },
+  {
+   "id": "kit:tfl-seru-practice-questions",
+   "type": "kit",
+   "title": "TfL SERU Practice Questions: London Private Hire Drivers",
+   "url": "https://plainfiles.co.uk/kits/tfl-seru-practice-questions/",
+   "price_gbp": 12.0,
+   "summary": "291 original practice questions on the ten sections of TfL's PHV Driver's Handbook, for London private hire (minicab) drivers preparing for the SERU assessment, each with the answer, an explanation and the handbook section or law it relies on.",
+   "description": "TfL SERU practice questions for London PHV drivers: 291 original questions across the ten handbook sections, with answers and sources, a 37-question mock and printable PDFs.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 39 pages)",
+    "Answers and notes (PDF, 37 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real assessment. TfL has not endorsed or checked them, they are not TfL material, and they contain no questions from TfL's online guide, any real test, past paper, app or course. Passing these...",
+    "TfL does not publish the number of questions, time or pass mark for the PHV SERU assessment. The mock follows what operators report; check your booking confirmation.",
+    "It does not cover the English speaking and listening test or the topographical skills assessment, which are separate."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-09",
+   "guides": [
+    "guide:tfl-seru-practice-questions"
+   ]
+  },
+  {
+   "id": "kit:life-in-the-uk-practice-questions",
+   "type": "kit",
+   "title": "Life in the UK Test Practice Questions",
+   "url": "https://plainfiles.co.uk/kits/life-in-the-uk-practice-questions/",
+   "price_gbp": 9.0,
+   "summary": "189 original practice questions across the five themes of the Life in the UK test, each with the answer, a short explanation and the free public source it rests on, as printable PDFs and a self-marking quiz with timed 24-question mocks.",
+   "description": "Life in the UK test practice questions: 189 original questions with answers, explanations and sources, plus timed 24-question mocks. Printable PDFs and an offline quiz.",
+   "formats": "Two A4 PDFs (question bank, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 26 pages)",
+    "Answers and notes (PDF, 33 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real test. They are not from the Home Office, TSO (the publisher of the handbook) or any official test provider, are not endorsed or checked by them, and contain no question from the real...",
+    "They are not written from the official handbook, which is Crown copyright, so they may not match what your test asks. The handbook is the study text: read it too. Where a public source and the handbook could differ, we left the fact out.",
+    "Every question has four options and one correct answer. The real test may be laid out differently: check GOV.UK before you book."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-11-10",
+   "guides": [
+    "guide:life-in-the-uk-test-free-practice-questions"
+   ]
+  },
+  {
+   "id": "kit:iaa-level-1-practice-questions",
+   "type": "kit",
+   "title": "IAA Level 1 Practice Questions: Immigration Adviser Competence Assessment",
+   "url": "https://plainfiles.co.uk/kits/iaa-level-1-practice-questions/",
+   "price_gbp": 29.0,
+   "summary": "183 original multiple-choice practice questions and 8 written scenarios on the Level 1 Immigration 2026 Syllabus, for people preparing for the Immigration Advice Authority (formerly OISC) Level 1 competence assessment, each with the answer, an explanation and the rule, section or Code paragraph it relies on.",
+   "description": "IAA Level 1 practice questions (formerly OISC): 183 original questions on the 2026 syllabus with answers and sources, 8 written scenarios and a 20-question mock.",
+   "formats": "Two A4 PDFs (question bank with written scenarios, and answers and notes) and one self-marking HTML file that opens in any modern web browser and works offline.",
+   "includes": [
+    "Question bank (PDF, 32 pages)",
+    "Answers and notes (PDF, 38 pages)",
+    "Self-marking quiz (HTML file)"
+   ],
+   "not": [
+    "These are original practice questions, not the real assessment. They are not produced or endorsed by the Immigration Advice Authority, they are not IAA material, and they contain no questions from any IAA assessment, resource book, course...",
+    "The mock follows the multiple-choice section as it was before the 2026 changes (20 questions, 37 minutes, pass mark 12). It is not a copy of the revised assessment: the sample paper the IAA published on 30 November 2026 has 20 technical...",
+    "It is exam practice only, not immigration advice or legal advice. It gives no advice about anyone's own immigration case. Giving immigration advice or services without IAA approval is a criminal offence, and passing the assessment does not..."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-11",
+   "guides": [
+    "guide:iaa-level-1-practice-questions"
+   ]
+  },
+  {
+   "id": "kit:union-statement-kit",
+   "type": "kit",
+   "title": "Trade Union Statement Kit for Employers 2027 (Great Britain)",
+   "url": "https://plainfiles.co.uk/kits/union-statement-kit/",
+   "price_gbp": 12.0,
+   "summary": "A delivery log, union details sheet, covering messages and notices, yearly diary and plan for the statement of trade union rights every employer must give its workers.",
+   "description": "Trade union statement kit for GB employers: delivery log, union details sheet, messages and notices, diary and plan, from the 2026 regulations.",
+   "formats": "PDF and Word files, plus an Excel workbook with the delivery log and diary. The due dates and statuses use ordinary formulas that work in Excel, Google Sheets and LibreOffice. No macros.",
+   "includes": [
+    "Facts Sheet",
+    "Employer's Plan",
+    "Workplace Union Details Worksheet",
+    "Cover Messages and Notices",
+    "New-Starter Step",
+    "Statement Delivery Log",
+    "Annual and Change Diary"
+   ],
+   "not": [
+    "It does not reproduce the statement and does not replace it. The statement must be in the form set out in the Schedule to the regulations (GOV.UK publishes it as a document you can copy), and nothing may be added or changed except the...",
+    "The regulations are the Statement of Trade Union Rights Regulations 2026 (S.I. 2026/1193), made on 12 November 2026 and in force from 1 January 2027. The duty itself starts on 1 January 2027: section 58 of the Act, which creates it, comes...",
+    "It is not legal advice and is not issued or endorsed by any government body. It covers Great Britain, not Northern Ireland."
+   ],
+   "more_guides": [
+    "guide:trade-union-statement-existing-workers-how-to-deliver"
+   ],
+   "bundle_of": [],
+   "checked": "2026-12-15",
+   "guides": [
+    "guide:trade-union-statement-employer-duty-right-to-join-a-union",
+    "guide:trade-union-statement-existing-workers-how-to-deliver"
+   ]
+  },
+  {
+   "id": "kit:christmas-organiser-kit",
+   "type": "kit",
+   "title": "Christmas 2026 Organiser Kit",
+   "url": "https://plainfiles.co.uk/kits/christmas-organiser-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 14-page printable Christmas organiser and an Excel workbook: budget, gifts person by person, cards, shopping, guests, the day itself and returns, with gift tags, place cards and thank-you cards to print.",
+   "description": "Christmas 2026 Organiser Kit: 14-page printable planner with budget, gift and card trackers, shopping list, gift tags and place cards, plus an editable workbook.",
+   "formats": "A 14-page PDF to print (A4) and an Excel workbook. The workbook works in Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "December 2026 at a glance",
+    "The plan, week by week",
+    "Budget planner",
+    "Gift tracker and gift ideas",
+    "Card tracker",
+    "Shopping list and delivery slot",
+    "Guests, who is where, who brings what",
+    "Christmas Day, hour by hour",
+    "Decorations, lights and storage",
+    "To print and cut out",
+    "Receipts, returns and next year",
+    "Excel workbook"
+   ],
+   "not": [
+    "It does not print last posting dates: carriers set their own each year, so the kit has a box to copy them from your carrier's website.",
+    "It has no recipes, cooking times or food safety advice: follow the instructions on the food you buy.",
+    "It is for your own household use. Please do not resell or share the files."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-04",
+   "guides": []
+  },
+  {
+   "id": "kit:unfair-dismissal-claim-preparation-checklist",
+   "type": "kit",
+   "title": "Unfair Dismissal Claim Preparation Checklist (England, Wales and Scotland)",
+   "url": "https://plainfiles.co.uk/kits/unfair-dismissal-claim-preparation-checklist/",
+   "price_gbp": 9.0,
+   "summary": "A dates worksheet, evidence checklist, claim form preparation sheet, schedule of loss layout and four logs for an employee getting ready to contact Acas and make an unfair dismissal claim. Information only, not legal advice.",
+   "description": "Unfair dismissal claim preparation checklist: dates worksheet, evidence checklist, ET1 preparation sheet, schedule of loss layout and logs. Not legal advice.",
+   "formats": "PDF and Word files, plus an Excel workbook with the four logs. Works in Word, Google Docs, Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Claim Facts Sheet",
+    "Dates Worksheet",
+    "Evidence Checklist",
+    "Claim Form (ET1) Preparation Sheet",
+    "Schedule of Loss Layout",
+    "Chronology of Events",
+    "Job Search Log and Earnings Log",
+    "Acas, Employer and Tribunal Contact Log"
+   ],
+   "not": [
+    "It is not legal advice. Plainfiles is not a solicitor, a trade union or an advice agency. Check your dates and figures with Acas, a trade union or a legal adviser before you rely on them.",
+    "It does not tell you whether your dismissal was unfair, whether your claim is in time or what it is worth. Only a tribunal can decide those things, and it does not guarantee any outcome.",
+    "It is not the claim form and it sends nothing to Acas or the tribunal. You contact Acas and make the claim yourself. GOV.UK says there is no fee to make a claim."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-08",
+   "guides": [
+    "guide:unfair-dismissal-claim-eligibility-deadline-calculator-employees"
+   ]
+  },
+  {
+   "id": "kit:darts-night-kit",
+   "type": "kit",
+   "title": "Darts Night Kit",
+   "url": "https://plainfiles.co.uk/kits/darts-night-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 14-page printable kit and an Excel workbook for a darts night at home or at the club: league fixtures for 4 to 8 players, a knockout bracket, score sheets for five games, handicap starts and a checkout helper for the misses.",
+   "description": "Darts Night Kit: printable league fixtures, knockout bracket, 501 and Cricket scoreboards, handicap starts and a league workbook that does the sums.",
+   "formats": "A 14-page PDF to print (A4) and an Excel workbook. The workbook works in Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Night planner and house rules",
+    "League fixtures for 4 to 8 players",
+    "League table and results grid",
+    "Knockout bracket",
+    "501 match scoreboards",
+    "Cricket scoreboard and rules",
+    "Three party games",
+    "Handicap starts and averages",
+    "Checkout helper",
+    "Practice log and personal bests",
+    "Certificates and player numbers",
+    "Excel workbook"
+   ],
+   "not": [
+    "The rules are generic and in our own words. House rules vary, so the kit has a page to agree yours before you start.",
+    "The handicap starts are a simple house rule made by us to keep matches close. They are not an official system.",
+    "It is not connected with any darts organisation, event, venue, broadcaster or player."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-09",
+   "guides": []
+  },
+  {
+   "id": "kit:new-years-eve-party-kit",
+   "type": "kit",
+   "title": "New Year's Eve Party Kit",
+   "url": "https://plainfiles.co.uk/kits/new-years-eve-party-kit/",
+   "price_gbp": 4.0,
+   "summary": "An 18-page printable kit and an Excel party planner for New Year's Eve at home: invitations, a run of the night, hourly countdown cards, twelve bingo cards, a quiz with answers, charades, a time capsule, photo signs and awards.",
+   "description": "New Year's Eve Party Kit: printable invitations, countdown cards, 12 bingo cards, a quiz with answers, charades, photo signs, awards and a planner workbook.",
+   "formats": "An 18-page PDF to print (A4) and an Excel workbook. The workbook works in Excel, Google Sheets, Numbers and LibreOffice. No macros.",
+   "includes": [
+    "Invitations",
+    "The host's run of the night",
+    "Hourly countdown cards",
+    "Twelve bingo cards",
+    "The New Year quiz",
+    "Charades cards",
+    "Find someone who",
+    "Resolution slips and time capsule cards",
+    "Photo signs and awards",
+    "Place cards and cup tags",
+    "My New Year interview",
+    "Excel party planner"
+   ],
+   "not": [
+    "It is the 2026 into 2027 edition: the invitations, signs and several pages carry those years.",
+    "There are no drinking games, recipes or firework instructions in it.",
+    "It is not connected with any event, venue or broadcaster. The artwork was drawn for the kit; there are no photographs."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-10",
+   "guides": []
+  },
+  {
+   "id": "kit:burns-supper-host-kit",
+   "type": "kit",
+   "title": "Burns Supper Host Kit",
+   "url": "https://plainfiles.co.uk/kits/burns-supper-host-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 12-page printable kit for hosting a Burns Supper at home: invitations, every line the Chairman says, sample speeches in plain English, a 15-question quiz with answers, toast cards, a table plan and place cards.",
+   "description": "Burns Supper Host Kit: printable invitations, a Chairman's script, worked speeches, a Burns quiz with answers, toast cards, a table plan and place cards.",
+   "formats": "A 12-page PDF to print (A4). No workbook and no software needed.",
+   "includes": [
+    "Invitations",
+    "The Chairman's script",
+    "A worked Immortal Memory",
+    "The Lassies and the Reply",
+    "Burns in six dates and four quotations",
+    "The Burns quiz",
+    "Toast cards",
+    "Table plan and place cards"
+   ],
+   "not": [
+    "It is for the Burns Supper on Monday 25 January 2027. The invitations and cards carry the year.",
+    "It is not connected with the Robert Burns World Federation or any Burns club. The pattern on the pages is our own tartan-style design, not a clan tartan.",
+    "The sample speeches are ours and are there to be changed. The poems and verses quoted are Burns's own words; spelling varies between editions, so follow the edition you own if it differs a little."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-21",
+   "guides": []
+  },
+  {
+   "id": "kit:january-fresh-start-kit",
+   "type": "kit",
+   "title": "January Fresh Start Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/january-fresh-start-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 12-page printable kit and an Excel tracker for January 2027: goals, a day-by-day tracker for eight habits, streak chains, a one-line diary, weekly reviews, a savings log, two challenge calendars and a 27-session run-walk to 5K log with certificates.",
+   "description": "January Fresh Start Kit 2027: printable habit tracker, streak chains, weekly reviews, savings log, challenge calendars and a run-walk to 5K log, plus an Excel tracker.",
+   "formats": "A 12-page PDF to print (A4) and an Excel workbook, tested in a formula engine and made for Excel and Google Sheets. No macros.",
+   "includes": [
+    "My January goals",
+    "Day-by-day habit tracker",
+    "Streak chains and totals",
+    "One line a day",
+    "Five weekly reviews",
+    "Month review and February plan",
+    "Savings log",
+    "Two challenge calendars",
+    "Run-walk to 5K log",
+    "Six certificates",
+    "Excel tracker"
+   ],
+   "not": [
+    "It is the January 2027 edition: the tracker, diary, reviews and calendars carry the dates for 1 to 31 January 2027.",
+    "It is a planner, not advice. It makes no health or weight claims. If you drink a lot most days, talk to your GP before you stop suddenly; Drinkline (0300 123 1110) is free and confidential.",
+    "The run-walk plan is our own, the same as our free wall chart. It is not a medical programme and is not connected with the NHS or any running event or club. If you are unsure whether running is right for you, check with your GP first."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-21",
+   "guides": []
+  },
+  {
+   "id": "kit:winter-home-kit",
+   "type": "kit",
+   "title": "Winter Home Kit 2026-27",
+   "url": "https://plainfiles.co.uk/kits/winter-home-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 10-page printable kit and an Excel energy tracker for winter 2026-27: weekly meter readings, a bill check, an emergency card, a home file, and logs for winter jobs, alarms, cold spots and repairs.",
+   "description": "Winter Home Kit 2026-27: printable meter reading log, bill check, emergency card, home file, winter jobs, alarm and repairs logs, plus an Excel energy tracker.",
+   "formats": "A 10-page PDF to print (A4) and an Excel workbook, tested in a formula engine and made for Excel and Google Sheets. No macros.",
+   "includes": [
+    "Emergency card, two copies",
+    "Home file",
+    "Weekly meter readings",
+    "Check a bill",
+    "Winter jobs log",
+    "Alarm test log",
+    "Cold spots and damp log",
+    "Repairs and tradespeople",
+    "Priority Services Register page",
+    "Excel energy tracker"
+   ],
+   "not": [
+    "It is the winter 2026-27 edition: the meter reading page is dated 28 December 2026 to 22 March 2027. The jobs and alarm logs run to March and April; the rest work at any time.",
+    "It is a set of records, not advice. It gives no repair, health or safety instructions. For gas work use a Gas Safe registered engineer; for electrical work, a qualified electrician.",
+    "The tracker is built for a single-rate electricity meter. With a two-rate meter, such as Economy 7, its electricity costs are only a rough guide."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "guide:adi-part-1-practice-test",
+   "type": "guide",
+   "title": "ADI Part 1 theory test practice quiz: 25 free questions",
+   "url": "https://plainfiles.co.uk/guides/adi-part-1-practice-test/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions across the four ADI Part 1 categories before you book the test. Choose an answer, then open the explanation to see the correct one and the source behind it. Hazard perception is not covered.",
+   "description": "25 original multiple-choice practice questions for the ADI Part 1 theory test (approved driving instructor, Great Britain), each with the answer, an explanation and the Highway Code rule, law or guidance behind it.",
+   "topic": "Exam practice",
+   "kit": "kit:adi-part-1-practice-questions",
+   "updated": "2026-11-09",
+   "checked": "2026-11-09"
+  },
+  {
+   "id": "guide:advent-2026-start-date-four-sundays-wreath-calendar",
+   "type": "guide",
+   "title": "Advent 2026: when it starts, the four Sundays, the wreath and the calendar",
+   "url": "https://plainfiles.co.uk/guides/advent-2026-start-date-four-sundays-wreath-calendar/",
+   "price_gbp": 0.0,
+   "summary": "Advent 2026 begins on Sunday 29 November and ends on Christmas Eve, Thursday 24 December. Here are the four Sundays, why the start date moves from year to year, plain facts about the Advent wreath and the Advent calendar, and a free printable pack for a family or a class.",
+   "description": "Advent 2026 begins on Sunday 29 November. The four Sundays, why the date moves each year, how an Advent wreath and an Advent calendar work, and a free printable family pack.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-11-20",
+   "checked": "2026-11-20"
+  },
+  {
+   "id": "guide:appeal-hmrc-late-filing-penalty-online-or-form-sa370",
+   "type": "guide",
+   "title": "Appeal an HMRC late filing penalty: online, on form SA370 or by letter",
+   "url": "https://plainfiles.co.uk/guides/appeal-hmrc-late-filing-penalty-online-or-form-sa370/",
+   "price_gbp": 0.0,
+   "summary": "There are three ways to appeal a late filing penalty: online, by post on form SA370 (HM Revenue and Customs' paper appeal form), or by letter. Which one GOV.UK offers depends on your answers, and the 30-day clock runs from when the notice was issued, not the day it arrives. Here is how to choose, what to send and what...",
+   "description": "How to appeal an HMRC Self Assessment late filing penalty online, on form SA370 or by letter, which route GOV.UK offers, the 30-day clock and what comes next.",
+   "topic": "Self Assessment",
+   "kit": "kit:hmrc-penalty-appeal-pack",
+   "updated": "2026-10-27",
+   "checked": "2026-10-27"
+  },
+  {
+   "id": "guide:appeal-hmrc-self-assessment-penalty-reasonable-excuse",
+   "type": "guide",
+   "title": "Appeal an HMRC Self Assessment penalty: reasonable excuse, the 30-day deadline and what to write",
+   "url": "https://plainfiles.co.uk/guides/appeal-hmrc-self-assessment-penalty-reasonable-excuse/",
+   "price_gbp": 0.0,
+   "summary": "If you filed your Self Assessment return or paid your tax late, HMRC sends a penalty. You usually have 30 days to appeal, and the appeal turns on whether you have a reasonable excuse. Here is what HMRC's own guidance says, step by step.",
+   "description": "HMRC late filing or late payment penalty? The amounts, what counts as a reasonable excuse, the 30-day appeal window, how to appeal and what if HMRC says no.",
+   "topic": "Self Assessment",
+   "kit": "kit:hmrc-penalty-appeal-pack",
+   "updated": "2026-10-23",
+   "checked": "2026-10-23"
+  },
+  {
+   "id": "guide:christmas-2026-uk-bank-holidays-week-by-week-plan",
+   "type": "guide",
+   "title": "Christmas 2026 in the UK: the bank holidays, a week-by-week plan and a free printable planner",
+   "url": "https://plainfiles.co.uk/guides/christmas-2026-uk-bank-holidays-week-by-week-plan/",
+   "price_gbp": 0.0,
+   "summary": "Christmas Day 2026 is a Friday and Boxing Day is a Saturday, so the Boxing Day bank holiday moves to Monday 28 December. Here are the Christmas and New Year bank holidays for each UK nation from GOV.UK, a simple week-by-week plan, and a free printable planner for gifts, cards and who is where.",
+   "description": "The Christmas and New Year 2026-27 bank holidays in England, Wales, Scotland and Northern Ireland, from GOV.UK, a simple week-by-week plan, and a free printable planner.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-12-02",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "guide:cqc-registered-manager-interview-sample-questions",
+   "type": "guide",
+   "title": "CQC registered manager interview: 12 sample questions and where the answers come from",
+   "url": "https://plainfiles.co.uk/guides/cqc-registered-manager-interview-sample-questions/",
+   "price_gbp": 0.0,
+   "summary": "When you apply to the Care Quality Commission to become a registered manager in England, CQC contacts you to arrange an interview. These twelve practice questions are our own, grouped by topic, and each one points to the regulation or CQC page your answer should rest on. They are not CQC's questions.",
+   "description": "Twelve original practice questions for the CQC registered manager interview in England, each with the regulation or CQC page to prepare your answer from.",
+   "topic": "Care registration",
+   "kit": null,
+   "updated": "2026-11-26",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "guide:do-i-need-sia-licence-to-monitor-view-cctv",
+   "type": "guide",
+   "title": "Do I need an SIA licence to view or monitor CCTV? Contracted, in-house and recorded footage",
+   "url": "https://plainfiles.co.uk/guides/do-i-need-sia-licence-to-monitor-view-cctv/",
+   "price_gbp": 0.0,
+   "summary": "Whether you need an SIA licence to watch CCTV depends mainly on who you work for, not on the cameras. Here is what the Act and the SIA's guidance say about contracted work, in-house staff and recorded footage, and where the government's review of in-house CCTV licensing stands.",
+   "description": "Do you need an SIA licence to watch CCTV? What the 2001 Act and SIA guidance say about contracted staff, in-house staff and recorded footage.",
+   "topic": "SIA licensing",
+   "kit": "kit:sia-cctv-operator-question-bank",
+   "updated": "2026-10-26",
+   "checked": "2026-10-26"
+  },
+  {
+   "id": "guide:documents-needed-to-register-rental-property-england",
+   "type": "guide",
+   "title": "Documents you need to register your rental property in England: gas, electrical, EPC and licences",
+   "url": "https://plainfiles.co.uk/guides/documents-needed-to-register-rental-property-england/",
+   "price_gbp": 0.0,
+   "summary": "Before you register a rented home in England you will need a handful of documents and dates. Here is each one, when the register asks for it, what to do if it does not exist, and the papers it does not ask for.",
+   "description": "The documents England's landlord register asks for: gas safety record, electrical report (EICR or EIC), EPC, licence numbers, and what to do if one does not exist.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:dog-boarding-licence-cost-england-by-council",
+   "type": "guide",
+   "title": "Dog boarding licence cost in England: what 18 councils charge",
+   "url": "https://plainfiles.co.uk/guides/dog-boarding-licence-cost-england-by-council/",
+   "price_gbp": 0.0,
+   "summary": "Councils in England set their own fees for a dog boarding licence, so the cost depends on where you live. Here is what 18 councils say on their own web pages, with the wording, the date we read it and a link to each.",
+   "description": "How much is a dog boarding licence in England? New one-year home boarding fees of £107 to £1,164.50 across 13 councils, each linked to its source.",
+   "topic": "Animal licensing",
+   "kit": "kit:dog-boarding-licence-kit",
+   "updated": "2026-10-28",
+   "checked": "2026-10-28"
+  },
+  {
+   "id": "guide:dog-home-boarding-day-care-licence-england",
+   "type": "guide",
+   "title": "Dog home boarding and day care licence (England): the conditions in plain English",
+   "url": "https://plainfiles.co.uk/guides/dog-home-boarding-day-care-licence-england/",
+   "price_gbp": 0.0,
+   "summary": "If you look after other people's dogs as a business in England, your council will inspect you against a long list of conditions. Here they are in plain English, with the records that prove them.",
+   "description": "How to become a home dog boarder in England: who needs a council licence, star ratings, rooms, staffing, daily care and records.",
+   "topic": "Animal licensing",
+   "kit": "kit:dog-boarding-licence-kit",
+   "updated": "2026-10-28",
+   "checked": "2026-10-28"
+  },
+  {
+   "id": "guide:dog-walker-dog-sitter-licence-england",
+   "type": "guide",
+   "title": "Do dog walkers and dog sitters need a licence in England?",
+   "url": "https://plainfiles.co.uk/guides/dog-walker-dog-sitter-licence-england/",
+   "price_gbp": 0.0,
+   "summary": "There is no national licence for walking other people's dogs, but there is one for having them stay in your home, and councils can limit how many dogs you walk in their parks. Here is what the 2018 Regulations, DEFRA's guidance and several councils say, and what they leave unclear.",
+   "description": "Do dog walkers and dog sitters need a licence in England? Walking, sitting, home boarding, the business test, council park limits and insurance.",
+   "topic": "Animal licensing",
+   "kit": "kit:dog-boarding-licence-kit",
+   "updated": "2026-10-27",
+   "checked": "2026-10-27"
+  },
+  {
+   "id": "guide:excel-spreadsheet-making-tax-digital-landlords",
+   "type": "guide",
+   "title": "Can landlords use Excel for Making Tax Digital? Spreadsheets and bridging software explained",
+   "url": "https://plainfiles.co.uk/guides/excel-spreadsheet-making-tax-digital-landlords/",
+   "price_gbp": 0.0,
+   "summary": "You can keep your Making Tax Digital records in a spreadsheet, but a spreadsheet cannot send anything to HMRC on its own. Here is how the pieces fit together, what HMRC means by a digital link, and a checklist for your set-up.",
+   "description": "Can landlords keep Making Tax Digital records in Excel or Google Sheets? Digital links, bridging software, quarterly dates and a 10-point spreadsheet check.",
+   "topic": "Making Tax Digital",
+   "kit": "kit:landlord-mtd-starter-kit",
+   "updated": "2026-11-22",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "guide:hanukkah-2026-dates-hanukkiah-night-by-night-dreidel-game",
+   "type": "guide",
+   "title": "Hanukkah 2026: the dates, the hanukkiah night by night and a free printable dreidel game",
+   "url": "https://plainfiles.co.uk/guides/hanukkah-2026-dates-hanukkiah-night-by-night-dreidel-game/",
+   "price_gbp": 0.0,
+   "summary": "Hanukkah, also spelt Chanukah, begins at sundown on Friday 4 December 2026 and ends at nightfall on Saturday 12 December 2026. Here are the dates from Hebcal, how many candles are lit on each of the eight nights, what the nine branches of a hanukkiah are for, and the rules of the dreidel game, with a free printable...",
+   "description": "Hanukkah (Chanukah) 2026 runs from sundown on Friday 4 December to nightfall on Saturday 12 December. Candles night by night and dreidel game rules.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-11-26",
+   "checked": "2026-11-26"
+  },
+  {
+   "id": "guide:hmrc-daily-penalties-6-month-12-month-late-filing-explained",
+   "type": "guide",
+   "title": "HMRC daily penalties, 6-month and 12-month late filing penalties explained",
+   "url": "https://plainfiles.co.uk/guides/hmrc-daily-penalties-6-month-12-month-late-filing-explained/",
+   "price_gbp": 0.0,
+   "summary": "A late Self Assessment return starts with a £100 penalty, but it does not stop there. After three months HM Revenue and Customs can add £10 a day, after six months a penalty of at least £300, and after twelve months another. Here is when each one starts, how it is worked out and what the law and the tribunals say.",
+   "description": "When HMRC's £10 daily, 6-month and 12-month late filing penalties start, how they are worked out, the 2025 to 2026 dates and what can cancel them.",
+   "topic": "Self Assessment",
+   "kit": "kit:hmrc-penalty-appeal-pack",
+   "updated": "2026-10-27",
+   "checked": "2026-10-27"
+  },
+  {
+   "id": "guide:hmrc-reasonable-excuse-examples-what-hmrc-accepts",
+   "type": "guide",
+   "title": "HMRC reasonable excuse examples: what is accepted, what is not and what tribunals decided",
+   "url": "https://plainfiles.co.uk/guides/hmrc-reasonable-excuse-examples-what-hmrc-accepts/",
+   "price_gbp": 0.0,
+   "summary": "HM Revenue and Customs has no list of excuses it always accepts, but its manual gives worked examples and tribunals have decided real cases. Here is what is accepted, what is not, and what the cases show.",
+   "description": "Reasonable excuse examples HMRC accepts for a late Self Assessment return, from its own manual, what does not count and what tribunals decided in real cases.",
+   "topic": "Self Assessment",
+   "kit": "kit:hmrc-penalty-appeal-pack",
+   "updated": "2026-10-27",
+   "checked": "2026-10-27"
+  },
+  {
+   "id": "guide:how-to-get-personal-licence-england-wales-scotland",
+   "type": "guide",
+   "title": "How to get a personal licence: England and Wales against Scotland",
+   "url": "https://plainfiles.co.uk/guides/how-to-get-personal-licence-england-wales-scotland/",
+   "price_gbp": 0.0,
+   "summary": "A personal licence lets you authorise alcohol sales, and the route to one is different north and south of the border. Here are the qualification, the application, the fee and how long the licence lasts in England and Wales and in Scotland, side by side.",
+   "description": "How to get a personal licence to sell alcohol: England and Wales (APLH, £37, no renewal) against Scotland (SCPLH, £50, 10 years, refresher), with a table.",
+   "topic": "Alcohol licensing",
+   "kit": "kit:personal-licence-question-bank-aplh-england-wales",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:how-to-get-sia-licence-cost-training-timeline",
+   "type": "guide",
+   "title": "How to get an SIA licence: cost, training and how long it takes",
+   "url": "https://plainfiles.co.uk/guides/how-to-get-sia-licence-cost-training-timeline/",
+   "price_gbp": 0.0,
+   "summary": "To work as a door supervisor, security guard or CCTV operator in England or Wales you need a licence from the Security Industry Authority (SIA). Here are the training, the fee, the application steps, the checks and renewal.",
+   "description": "How to get an SIA licence for door supervision, security guarding or CCTV: the training and first aid, the £204 fee, application checks, timing and renewal.",
+   "topic": "SIA licensing",
+   "kit": "kit:sia-door-supervisor-question-bank",
+   "updated": "2026-11-07",
+   "checked": "2026-11-07"
+  },
+  {
+   "id": "guide:how-to-register-as-a-landlord-england-step-by-step",
+   "type": "guide",
+   "title": "How to register as a landlord in England, step by step: the process from 15 December 2026",
+   "url": "https://plainfiles.co.uk/guides/how-to-register-as-a-landlord-england-step-by-step/",
+   "price_gbp": 0.0,
+   "summary": "England's landlord register opened on 15 December 2026 and is rolling out region by region. Here are the steps in order, where to register, what you pay and when, who can help, and what GOV.UK has not explained yet.",
+   "description": "How to register as a landlord in England on GOV.UK from 15 December 2026: check you must, find your region, sign in, register yourself, then each home.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:iaa-level-1-practice-questions",
+   "type": "guide",
+   "title": "IAA Level 1 practice questions: 25 free questions for the immigration adviser assessment",
+   "url": "https://plainfiles.co.uk/guides/iaa-level-1-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions on the Level 1 Immigration 2026 Syllabus: the Immigration Rules, nationality, appeals and review, and the Code of Standards. Choose an answer, then open the explanation to see the correct one and where it comes from.",
+   "description": "25 free original practice questions for the IAA (formerly OISC) Level 1 immigration competence assessment, each with the answer, an explanation and its source.",
+   "topic": "Exam practice",
+   "kit": "kit:iaa-level-1-practice-questions",
+   "updated": "2026-12-11",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "guide:import-uk-bank-statement-into-google-sheets-csv",
+   "type": "guide",
+   "title": "How to import a UK bank statement into Google Sheets: CSV downloads, bank by bank",
+   "url": "https://plainfiles.co.uk/guides/import-uk-bank-statement-into-google-sheets-csv/",
+   "price_gbp": 0.0,
+   "summary": "Google Sheets can import a CSV file in a few clicks, but first your bank has to give you one. Here is what each UK bank's own help pages say about downloading transactions, the Google Sheets steps, and what to check after the import.",
+   "description": "Import a bank statement into Google Sheets from a UK bank: which banks offer a CSV download, the steps from each bank's help pages, and what to check.",
+   "topic": "Self Assessment",
+   "kit": null,
+   "updated": "2026-10-27",
+   "checked": "2026-10-27"
+  },
+  {
+   "id": "guide:january-2027-31-day-challenge-habit-tracker-alcohol-free-days-free-planner",
+   "type": "guide",
+   "title": "January 2027 31-day challenge: how to plan it, track it and keep going, with a free printable planner",
+   "url": "https://plainfiles.co.uk/guides/january-2027-31-day-challenge-habit-tracker-alcohol-free-days-free-planner/",
+   "price_gbp": 0.0,
+   "summary": "January 2027 starts on Friday 1 January and ends on Sunday 31 January, so a 31-day challenge has five weekends in it and only four full Monday-to-Sunday weeks. Whether your challenge is alcohol-free days, a daily walk or ten minutes of reading, here is how to plan it, how to track it so a missed day does not end it...",
+   "description": "Plan a 31-day January challenge for 2027, from alcohol-free days to a daily walk: the dates, habits you can tick, if-then plans, a help line and a free planner.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "guide:landlord-register-cost-england-fee-by-registration-date",
+   "type": "guide",
+   "title": "Landlord register cost in England: the £65 fee, and what you pay in the first year by date",
+   "url": "https://plainfiles.co.uk/guides/landlord-register-cost-england-fee-by-registration-date/",
+   "price_gbp": 0.0,
+   "summary": "England's landlord register costs £65 a year for each property, but you will not pay £65 in the first year if you register during the rollout. GOV.UK has published the formula. Here it is, with its two worked examples and the price for each month, calculated from it.",
+   "description": "England's landlord register costs £65 a year per property, but year one is pro-rated. GOV.UK's formula, its two examples and the price by registration month.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:landlord-register-england-rental-property-deadlines",
+   "type": "guide",
+   "title": "Register your rental property in England: deadlines by region and what to gather",
+   "url": "https://plainfiles.co.uk/guides/landlord-register-england-rental-property-deadlines/",
+   "price_gbp": 0.0,
+   "summary": "England's landlord register opened on 15 December 2026 and is rolling out region by region. Landlords have to register themselves and each rented home on a new government service. Each region has its own deadline. Here are the dates, the fee, what you will be asked for and what to gather first.",
+   "description": "England's landlord register rolls out region by region from 15 December 2026: each deadline, the £65 fee, what to gather, the 28-day rule and penalties.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:landlord-register-england-what-you-need-checklist",
+   "type": "guide",
+   "title": "What you need to register your rental property in England: the full checklist",
+   "url": "https://plainfiles.co.uk/guides/landlord-register-england-what-you-need-checklist/",
+   "price_gbp": 0.0,
+   "summary": "England's landlord register asks for a lot more than a name and an address. Here is the full list from the Regulations, in the order the Regulations set it out, with the documents to find first and what the government has not said yet.",
+   "description": "Every detail and document England's landlord register asks for, from the Regulations: you, each home, gas, electrical and EPC papers, and the 28-day rule.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:landlord-register-fee-penalties-england",
+   "type": "guide",
+   "title": "England's landlord register fee and penalties: what is confirmed and what is not",
+   "url": "https://plainfiles.co.uk/guides/landlord-register-fee-penalties-england/",
+   "price_gbp": 0.0,
+   "summary": "Searches for the landlord register fee and the penalty for not registering mix official figures with guesses. Here is every money fact we could find, whether it comes from GOV.UK, the Renters' Rights Act or the Regulations, and what nobody has published.",
+   "description": "The £65 a year landlord register fee, the £7,000 and £40,000 penalties, the possession-order bar and renewal, each tied to its source, with the gaps stated.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:landlord-register-letting-agents-property-managers",
+   "type": "guide",
+   "title": "England landlord register for letting agents and property managers: what you can and cannot do",
+   "url": "https://plainfiles.co.uk/guides/landlord-register-letting-agents-property-managers/",
+   "price_gbp": 0.0,
+   "summary": "Landlords must start the registration themselves, but GOV.UK has set out how an agent or property manager can supply the tenancy and safety details and keep them updated. Here is the process, who stays responsible, and what to prepare now the service is open.",
+   "description": "What letting agents can do on England's landlord register from 15 December 2026: the access link, what you can submit, the 28 days and future advert rules.",
+   "topic": "Landlord register",
+   "kit": null,
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:landlord-register-penalty-england-not-registering",
+   "type": "guide",
+   "title": "Penalty for not registering as a landlord in England: the fines, the possession rule and when they can start",
+   "url": "https://plainfiles.co.uk/guides/landlord-register-penalty-england-not-registering/",
+   "price_gbp": 0.0,
+   "summary": "GOV.UK says landlords who do not register risk a financial penalty of up to £7,000, and up to £40,000 for false information or repeated breaches. Here is what each consequence is, which parts are confirmed as law and which are not yet, and when a council can act in your region.",
+   "description": "Not registering as a landlord in England: GOV.UK's £7,000 and £40,000 penalties, rent repayment orders, the possession bar and when enforcement can start.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:landlord-registration-england-scotland-wales-which-register",
+   "type": "guide",
+   "title": "Do I need to register as a landlord? England, Scotland and Wales compared",
+   "url": "https://plainfiles.co.uk/guides/landlord-registration-england-scotland-wales-which-register/",
+   "price_gbp": 0.0,
+   "summary": "There is no single UK landlord register. Scotland and Wales each have their own, in force for years, and England's new one starts rolling out on 15 December 2026. Which one applies depends on where the home is, not where you live. Here is who has to register in each, side by side.",
+   "description": "Landlord registration is separate in England, Scotland and Wales. Who must register, how long it lasts, what it costs and the penalty, side by side.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-03",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "guide:legionella-landlords-risk-assessment-gb",
+   "type": "guide",
+   "title": "Legionella for landlords: do you need a risk assessment, and what should you keep?",
+   "url": "https://plainfiles.co.uk/guides/legionella-landlords-risk-assessment-gb/",
+   "price_gbp": 0.0,
+   "summary": "If you rent out a home in Great Britain you have a legal duty to assess and control the risk of legionella. For most lets that is a short, simple job you can do yourself. Here is what HSE says, with the numbers and a record you can keep.",
+   "description": "Do landlords need a legionella risk assessment? What HSE says you must do, the temperature figures, empty homes, showers, tenants and the records worth keeping.",
+   "topic": "Landlord safety",
+   "kit": null,
+   "updated": "2026-10-29",
+   "checked": "2026-10-29"
+  },
+  {
+   "id": "guide:life-in-the-uk-test-free-practice-questions",
+   "type": "guide",
+   "title": "Life in the UK test practice questions: 24 free questions",
+   "url": "https://plainfiles.co.uk/guides/life-in-the-uk-test-free-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Try 24 original questions on UK values, the four nations, history, everyday life and government. Choose an answer, then open the explanation to see the correct one and the public source it rests on.",
+   "description": "24 original practice questions across the five themes of the Life in the UK test, each with the answer, an explanation and a free public source.",
+   "topic": "Exam practice",
+   "kit": "kit:life-in-the-uk-practice-questions",
+   "updated": "2026-11-10",
+   "checked": "2026-11-10"
+  },
+  {
+   "id": "guide:making-tax-digital-landlords-30000-test",
+   "type": "guide",
+   "title": "Making Tax Digital for landlords: the £30,000 test explained",
+   "url": "https://plainfiles.co.uk/guides/making-tax-digital-landlords-30000-test/",
+   "price_gbp": 0.0,
+   "summary": "The next Making Tax Digital quarterly update is due by 7 February 2027 if your 2024 to 2025 gross income from property and self-employment was over £50,000. If your 2025 to 2026 income was over £30,000, it starts for you on 6 April 2027. Here is the deadline, how the test works and what changes.",
+   "description": "Making Tax Digital for landlords: the 7 February 2027 quarterly deadline, the £30,000 test (gross income, not profit), £50k, £30k and £20k dates, penalties.",
+   "topic": "Making Tax Digital",
+   "kit": "kit:landlord-mtd-starter-kit",
+   "updated": "2026-11-22",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "guide:making-tax-digital-sole-traders-30000-test-6-april-2027",
+   "type": "guide",
+   "title": "Making Tax Digital for sole traders: the £30,000 test and what starts on 6 April 2027",
+   "url": "https://plainfiles.co.uk/guides/making-tax-digital-sole-traders-30000-test-6-april-2027/",
+   "price_gbp": 0.0,
+   "summary": "If your income from self-employment and property, before expenses, was over £30,000 in the 2025 to 2026 tax year, you must use Making Tax Digital for Income Tax from 6 April 2027 unless you are exempt. The return that decides it is due on 31 January 2027. Here is how the test works, what you will have to do and what...",
+   "description": "Sole traders with 2025 to 2026 qualifying income (before expenses) over £30,000 must use Making Tax Digital for Income Tax from 6 April 2027 unless exempt. The test, what to do, penalties.",
+   "topic": "Making Tax Digital",
+   "kit": "kit:mtd-sole-trader-kit",
+   "updated": "2026-11-23",
+   "checked": "2026-11-23"
+  },
+  {
+   "id": "guide:martyns-law-standard-tier-village-hall-church-club",
+   "type": "guide",
+   "title": "Martyn's Law standard tier: what a village hall, church or club actually has to do",
+   "url": "https://plainfiles.co.uk/guides/martyns-law-standard-tier-village-hall-church-club/",
+   "price_gbp": 0.0,
+   "summary": "Martyn's Law will ask village halls, churches and clubs that can hold 200 or more people to have simple procedures that volunteers know. Here is who is covered, how to count, and where the timetable stands.",
+   "description": "Is your hall, church or club in Martyn's Law's standard tier (200 to 799 people)? Counting capacity, the four procedures, notifying the Security Industry Authority.",
+   "topic": "Martyn's Law",
+   "kit": "kit:martyns-law-standard-tier-kit",
+   "updated": "2026-12-03",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "guide:mtd-quarterly-update-dates-2027-2028-sole-traders",
+   "type": "guide",
+   "title": "Making Tax Digital quarterly update dates 2027 to 2028: deadlines for sole traders",
+   "url": "https://plainfiles.co.uk/guides/mtd-quarterly-update-dates-2027-2028-sole-traders/",
+   "price_gbp": 0.0,
+   "summary": "If Making Tax Digital for Income Tax starts for you on 6 April 2027, your first quarterly update is due by 7 August 2027. Here are all four update periods and deadlines for 2027 to 2028 and 2028 to 2029, how calendar periods differ and what an update contains.",
+   "description": "The four Making Tax Digital quarterly update deadlines for 2027 to 2028 (7 August, 7 November, 7 February, 7 May), standard and calendar periods, weekdays and what each update must contain.",
+   "topic": "Making Tax Digital",
+   "kit": "kit:mtd-sole-trader-kit",
+   "updated": "2026-11-23",
+   "checked": "2026-11-23"
+  },
+  {
+   "id": "guide:personal-licence-aplh-children-temporary-event-notices-practice-questions",
+   "type": "guide",
+   "title": "Personal licence exam (APLH, England and Wales): 10 practice questions on children and temporary event notices",
+   "url": "https://plainfiles.co.uk/guides/personal-licence-aplh-children-temporary-event-notices-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Two topics that come up in the England and Wales personal licence exam: the law on children and alcohol, and temporary event notices. Try 10 original questions. Each answer names the section of the Licensing Act 2003, or the mandatory conditions order, it relies on.",
+   "description": "10 original practice questions for the England and Wales personal licence exam (APLH) on two topics: protecting children (under-age sales, age checks) and temporary event notices under the Licensing Act 2003.",
+   "topic": "Exam practice",
+   "kit": "kit:personal-licence-question-bank-aplh-england-wales",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:personal-licence-lost-expired-name-address-change-england-wales",
+   "type": "guide",
+   "title": "Personal licence lost, out of date or changed: what to do in England and Wales",
+   "url": "https://plainfiles.co.uk/guides/personal-licence-lost-expired-name-address-change-england-wales/",
+   "price_gbp": 0.0,
+   "summary": "A personal licence to sell alcohol in England and Wales lasts indefinitely, and in almost every case the expiry date printed on an older one no longer matters. Here is what to do if you lose it, damage it, move house, change your name or are convicted of an offence, and what the fees are.",
+   "description": "Lost your personal licence, or does it show an old expiry date? The £10.50 fees, who to ask, name and address changes, convictions and what ends a licence.",
+   "topic": "Alcohol licensing",
+   "kit": "kit:personal-licence-question-bank-aplh-england-wales",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:personal-licence-practice-quiz-england-wales-aplh",
+   "type": "guide",
+   "title": "APLH practice test: 25 free personal licence exam questions (England and Wales)",
+   "url": "https://plainfiles.co.uk/guides/personal-licence-practice-quiz-england-wales-aplh/",
+   "price_gbp": 0.0,
+   "summary": "The APLH exam is a 60-minute multiple-choice paper on the Licensing Act 2003, with a pass mark of 28 out of 40 (70 per cent) in BIIAB's guidance. Practise with 25 free original questions, each with the answer, an explanation and the law behind it.",
+   "description": "Free APLH practice test: 25 original personal licence exam questions for England and Wales, with answers, explanations and Licensing Act 2003 sections.",
+   "topic": "Exam practice",
+   "kit": "kit:personal-licence-question-bank-aplh-england-wales",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:probation-period-six-month-rule-dates-employers-2027",
+   "type": "guide",
+   "title": "Probation periods and the six-month rule: how to work out the dates before 1 January 2027",
+   "url": "https://plainfiles.co.uk/guides/probation-period-six-month-rule-dates-employers-2027/",
+   "price_gbp": 0.0,
+   "summary": "From 1 January 2027 an employee needs six months' service to claim ordinary unfair dismissal, and the date that counts is when the job ends, which can be later than the day you decide. Here is how to count the dates on a cautious basis, with worked examples, why a six-month probation may now end after protection has...",
+   "description": "How to work out when each employee can claim unfair dismissal from 1 January 2027, why a six-month probation may end too late, worked examples, and how to run reviews fairly.",
+   "topic": "Employing staff",
+   "kit": "kit:unfair-dismissal-probation-kit",
+   "updated": "2026-10-28",
+   "checked": "2026-10-28"
+  },
+  {
+   "id": "guide:renters-rights-act-timeline-landlords-2025-2030",
+   "type": "guide",
+   "title": "Renters' Rights Act timeline for landlords in England: what has happened, what is next and what has no date",
+   "url": "https://plainfiles.co.uk/guides/renters-rights-act-timeline-landlords-2025-2030/",
+   "price_gbp": 0.0,
+   "summary": "The Renters' Rights Act 2025 is being brought in in stages, and the dates in news stories are a mix of law, plans and guesses. This timeline marks each one as in force, draft, expected or undated, with the GOV.UK or legislation.gov.uk page it comes from.",
+   "description": "Renters' Rights Act timeline for landlords in England, from Royal Assent to the register, ombudsman and Awaab's Law, marked done, draft, expected or undated.",
+   "topic": "Landlord register",
+   "kit": "kit:landlord-register-prep-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:run-walk-to-5k-9-week-beginner-plan-free-printable-chart",
+   "type": "guide",
+   "title": "Run-walk to 5K in 9 weeks: a beginner plan for January 2027, with a free printable wall chart",
+   "url": "https://plainfiles.co.uk/guides/run-walk-to-5k-9-week-beginner-plan-free-printable-chart/",
+   "price_gbp": 0.0,
+   "summary": "New Year's Day 2027 is a Friday, so the first full week of the year starts on Monday 4 January. If you want to start running this January, here is our 9-week run-walk plan week by week, the dates it finishes for each Monday start, what to have ready, and a free wall chart to print and pin up. Walking counts, and there...",
+   "description": "A 9-week beginner 5K plan built on run-walk intervals, three sessions a week, with January 2027 start dates and a free printable wall chart and habit tracker.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "guide:school-admission-appeal-england-deadline-hearing-statement",
+   "type": "guide",
+   "title": "School admission appeal in England: the deadline, the hearing and how to write your statement",
+   "url": "https://plainfiles.co.uk/guides/school-admission-appeal-england-deadline-hearing-statement/",
+   "price_gbp": 0.0,
+   "summary": "If your child was refused a school place in England, you have the right to appeal. Here is how long you have, what happens at the hearing, how infant class size appeals differ, how to structure your appeal statement, what the government's figures say about success, and what to do about the waiting list.",
+   "description": "How to appeal a school place refusal in England: the 20 school day deadline, a free calculator, the hearing, infant class size appeals and your statement.",
+   "topic": "School places",
+   "kit": null,
+   "updated": "2026-11-28",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "guide:scotland-short-term-let-licence-renewal-deadline-late-renewal",
+   "type": "guide",
+   "title": "Scotland short-term let licence renewal: deadline, late renewal and what to do",
+   "url": "https://plainfiles.co.uk/guides/scotland-short-term-let-licence-renewal-deadline-late-renewal/",
+   "price_gbp": 0.0,
+   "summary": "A Scottish short-term let licence normally lasts three years, and the renewal has to be lodged before it expires. Here is what the law and the Scottish Government guidance say about renewing, the 21-day site notice, and what happens if you are late, with what eight councils publish.",
+   "description": "How to renew a Scottish short-term let licence before it expires: when to apply, the 21-day site notice and what happens if you lodge late.",
+   "topic": "Short-term lets",
+   "kit": "kit:scotland-short-term-let-renewal-pack",
+   "updated": "2026-10-28",
+   "checked": "2026-10-28"
+  },
+  {
+   "id": "guide:scotland-short-term-let-renewal-by-council-fees-documents",
+   "type": "guide",
+   "title": "Scotland short-term let licence renewal by council: fees, documents and deadlines",
+   "url": "https://plainfiles.co.uk/guides/scotland-short-term-let-renewal-by-council-fees-documents/",
+   "price_gbp": 0.0,
+   "summary": "Scottish councils set their own renewal fees and forms. This guide sets out what eight councils with the most licence applications say on their own pages, with the date we read each page, and says plainly where a council publishes nothing.",
+   "description": "What eight Scottish councils publish about renewing a short-term let licence: when to lodge, renewal fees, documents and the site notice.",
+   "topic": "Short-term lets",
+   "kit": "kit:scotland-short-term-let-renewal-pack",
+   "updated": "2026-10-28",
+   "checked": "2026-10-28"
+  },
+  {
+   "id": "guide:scottish-personal-licence-children-young-persons-practice-questions",
+   "type": "guide",
+   "title": "Scottish personal licence (SCPLH): 10 practice questions on children and young persons",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-children-young-persons-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Six of the 40 SCPLH exam questions are on protecting children and young persons from harm. Try 10 original questions on under-age sales, age checks and test purchasing. Each answer names the section it relies on.",
+   "description": "10 original SCPLH practice questions on protecting children and young persons: under-age sales, age checks, test purchasing and penalties under the Licensing (Scotland) Act 2005.",
+   "topic": "Exam practice",
+   "kit": "kit:personal-licence-question-bank-scplh-scotland",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:scottish-personal-licence-drunkenness-disorder-closure-practice-questions",
+   "type": "guide",
+   "title": "Scottish personal licence (SCPLH): 10 practice questions on drunkenness, disorder and closure orders",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-drunkenness-disorder-closure-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Six of the 40 SCPLH exam questions are on control of order. Try 10 original questions on drunkenness, disorder, licence reviews, endorsements and closure orders. Each answer names the section it relies on.",
+   "description": "10 original SCPLH practice questions on control of order: drunkenness and disorder offences, premises licence reviews, endorsements and closure orders under the Licensing (Scotland) Act 2005.",
+   "topic": "Exam practice",
+   "kit": "kit:personal-licence-question-bank-scplh-scotland",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:scottish-personal-licence-licensed-hours-mandatory-conditions-practice-questions",
+   "type": "guide",
+   "title": "Scottish personal licence (SCPLH): 10 practice questions on licensed hours and mandatory conditions",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-licensed-hours-mandatory-conditions-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Licensing and operational responsibilities is the largest part of the SCPLH exam: 15 of the 40 questions. Try 10 original questions on licensed hours, the mandatory conditions and minimum pricing. Each answer names the section it relies on.",
+   "description": "10 original SCPLH practice questions on licensed hours, the premises manager, mandatory conditions, minimum unit pricing and drinks promotions under the Licensing (Scotland) Act 2005.",
+   "topic": "Exam practice",
+   "kit": "kit:personal-licence-question-bank-scplh-scotland",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:scottish-personal-licence-practice-quiz-scplh",
+   "type": "guide",
+   "title": "Scottish personal licence mock exam (SCPLH): 25 free questions with answers",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-practice-quiz-scplh/",
+   "price_gbp": 0.0,
+   "summary": "Try the free Scottish personal licence mock exam below: 25 original SCPLH questions, one at a time, each with the answer and the section of the Licensing (Scotland) Act 2005 behind it. The real exam is one 40-question paper and you need 28 right (70 per cent). Already hold a licence and due a refresher? Use the...",
+   "description": "Free Scottish personal licence mock exam: 25 original SCPLH questions, each with the answer and its Licensing (Scotland) Act 2005 section. Not the real exam.",
+   "topic": "Exam practice",
+   "kit": "kit:personal-licence-question-bank-scplh-scotland",
+   "updated": "2026-11-24",
+   "checked": "2026-11-24"
+  },
+  {
+   "id": "guide:scottish-personal-licence-refresher-five-year-rule-practice-questions",
+   "type": "guide",
+   "title": "Scottish personal licence refresher: 10 practice questions on the five-year rule",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-refresher-five-year-rule-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Refresher due? These 10 original questions cover the five-year rule, the evidence you send to the Licensing Board and two changes since you first qualified. Each answer names the section of the law it relies on.",
+   "description": "10 original practice questions on the Scottish personal licence refresher: the five-year rule in section 87, the evidence a Licensing Board needs, and what has changed since you qualified.",
+   "topic": "Exam practice",
+   "kit": "kit:scottish-personal-licence-refresher",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:scottish-personal-licence-refresher-practice-quiz-scplh-r",
+   "type": "guide",
+   "title": "Scottish personal licence refresher mock exam (SCPLH Refresher): 25 free questions",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-refresher-practice-quiz-scplh-r/",
+   "price_gbp": 0.0,
+   "summary": "Due your five-year refresher? Try the free mock exam below: 25 original questions on the Licensing (Scotland) Act 2005, including what has changed since you first qualified. This is practice for the exam, not the accredited course or the certificate. Do you need a course, and where is it found?",
+   "description": "Free Scottish personal licence refresher mock exam: 25 original SCPLH Refresher questions with answers and Act sections. Practice only, not the course.",
+   "topic": "Exam practice",
+   "kit": "kit:scottish-personal-licence-refresher",
+   "updated": "2026-11-24",
+   "checked": "2026-11-24"
+  },
+  {
+   "id": "guide:scottish-personal-licence-refresher-training-five-year-rule",
+   "type": "guide",
+   "title": "Scottish personal licence refresher course: do you need one, and by when?",
+   "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-refresher-training-five-year-rule/",
+   "price_gbp": 0.0,
+   "summary": "If you hold a Scottish personal licence, you must pass the accredited refresher course once in each 5-year period and give the certificate to your Licensing Board within 3 months after the period ends. Miss it and the Board must revoke the licence. Here is how the deadline works, where to find the course, what to send...",
+   "description": "Do you need a Scottish personal licence refresher course? Yes, once every 5 years. Where to find the course, what to send your Board and what happens if you miss it.",
+   "topic": "Alcohol licensing",
+   "kit": "kit:scottish-personal-licence-refresher",
+   "updated": "2026-11-24",
+   "checked": "2026-11-24"
+  },
+  {
+   "id": "guide:self-assessment-deadline-31-january-2027-what-to-file-pay-and-keep",
+   "type": "guide",
+   "title": "Self Assessment deadline 31 January 2027: what to file, what to pay and what to keep",
+   "url": "https://plainfiles.co.uk/guides/self-assessment-deadline-31-january-2027-what-to-file-pay-and-keep/",
+   "price_gbp": 0.0,
+   "summary": "The online Self Assessment return for the 2025 to 2026 tax year, and the tax, are due by 11:59pm on Sunday 31 January 2027. Here are the dates as GOV.UK gives them, what to have to hand before you start, the ways to pay and how long each takes, and how long to keep your records.",
+   "description": "The 2025 to 2026 Self Assessment dates from GOV.UK. File online and pay by 11:59pm on 31 January 2027, what you need, ways to pay and how long to keep records.",
+   "topic": "Self Assessment",
+   "kit": "kit:self-assessment-records-kit",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:selling-on-vinted-ebay-etsy-depop-hmrc-reporting-1000-allowance",
+   "type": "guide",
+   "title": "Selling on Vinted, eBay, Etsy or Depop: what platforms tell HMRC and the £1,000 allowance",
+   "url": "https://plainfiles.co.uk/guides/selling-on-vinted-ebay-etsy-depop-hmrc-reporting-1000-allowance/",
+   "price_gbp": 0.0,
+   "summary": "Platforms such as Vinted, eBay, Etsy and Depop now send HMRC details of what their sellers earn. Here is what GOV.UK says is reported, what the £1,000 trading allowance is, how HMRC describes selling your own belongings compared with trading, and the dates for the 2025 to 2026 tax year. It tells you what HMRC says. It...",
+   "description": "What Vinted, eBay, Etsy and Depop report to HMRC, what the £1,000 trading allowance is, and how HMRC describes selling your own things or trading.",
+   "topic": "Self Assessment",
+   "kit": null,
+   "updated": "2026-11-21",
+   "checked": "2026-11-21"
+  },
+  {
+   "id": "guide:sexual-harassment-employer-duty-all-reasonable-steps-30-october-2026",
+   "type": "guide",
+   "title": "Preventing sexual harassment at work: the 'all reasonable steps' duty from 30 October 2026",
+   "url": "https://plainfiles.co.uk/guides/sexual-harassment-employer-duty-all-reasonable-steps-30-october-2026/",
+   "price_gbp": 0.0,
+   "summary": "From 30 October 2026 an employer in England, Scotland or Wales has to take all reasonable steps, not just reasonable steps, to prevent sexual harassment of its staff, and can be liable when customers or other third parties harass them. The law gives no list of steps. Here is what it says, what Acas expects, and a...",
+   "description": "From 30 October 2026 UK employers must take all reasonable steps to prevent sexual harassment, including by customers. What changes, what to do in 30 days, and what the law does not say.",
+   "topic": "Harassment at work",
+   "kit": "kit:sexual-harassment-prevention-kit",
+   "updated": "2026-10-31",
+   "checked": "2026-10-31"
+  },
+  {
+   "id": "guide:sexual-harassment-policy-small-business-uk-what-to-include",
+   "type": "guide",
+   "title": "Sexual harassment policy for a small business (UK): what to include and a plain-English template",
+   "url": "https://plainfiles.co.uk/guides/sexual-harassment-policy-small-business-uk-what-to-include/",
+   "price_gbp": 0.0,
+   "summary": "No law says every employer must have a stand-alone sexual harassment policy, but Acas says one reasonable step might be to create one, and lists what it should cover. Here are Acas's eight points, a short template for a small business to adapt, and the mistakes to avoid.",
+   "description": "What a UK sexual harassment policy should include, from Acas, with a short plain-English template for a small business, and why a policy on its own is not enough from 30 October 2026.",
+   "topic": "Harassment at work",
+   "kit": "kit:sexual-harassment-prevention-kit",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:sexual-harassment-risk-assessment-template-small-employer-uk",
+   "type": "guide",
+   "title": "Sexual harassment risk assessment: a free template and worked example for small employers (UK)",
+   "url": "https://plainfiles.co.uk/guides/sexual-harassment-risk-assessment-template-small-employer-uk/",
+   "price_gbp": 0.0,
+   "summary": "The law does not give you a risk assessment form, but Acas says to assess the risks of sexual harassment in your organisation and decide which steps are reasonable. Here is a plain table you can copy, a worked example for a small pub, and what to write down.",
+   "description": "Free sexual harassment risk assessment template for UK small employers, with a worked example. What Acas says to consider, who is at risk, and how to record steps you decide are not reasonable.",
+   "topic": "Harassment at work",
+   "kit": "kit:sexual-harassment-prevention-kit",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:sia-cash-in-transit-licence-changes-2027",
+   "type": "guide",
+   "title": "SIA cash and valuables in transit licence changes in 2027: what the SIA has proposed and what is not published yet",
+   "url": "https://plainfiles.co.uk/guides/sia-cash-in-transit-licence-changes-2027/",
+   "price_gbp": 0.0,
+   "summary": "The SIA's draft cash and valuables in transit specification mainly tidies the existing content into one session. The consultation says little else about this licence. Here is what is confirmed, what is proposed and what has not been published.",
+   "description": "What the SIA has proposed for the cash and valuables in transit (CViT) qualification in 2027, what is confirmed today, and what is not yet published.",
+   "topic": "SIA licensing",
+   "kit": null,
+   "updated": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "guide:sia-cctv-licence-changes-2027",
+   "type": "guide",
+   "title": "SIA CCTV operator licence changes in 2027: what the SIA has proposed and what is not published yet",
+   "url": "https://plainfiles.co.uk/guides/sia-cctv-licence-changes-2027/",
+   "price_gbp": 0.0,
+   "summary": "The SIA's draft CCTV specification adds data protection and counter-espionage law and a new communication objective, and the consultation asks whether CCTV operators should take a refresher at renewal. None of it is final. Here is what is confirmed, what is proposed and what is not published.",
+   "description": "What the SIA has proposed for the public space surveillance (CCTV) qualification and renewal in 2027, what is confirmed today, and what is not yet published.",
+   "topic": "SIA licensing",
+   "kit": null,
+   "updated": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "guide:sia-cctv-operator-practice-test",
+   "type": "guide",
+   "title": "SIA CCTV operator practice questions: 25 free exam questions with answers",
+   "url": "https://plainfiles.co.uk/guides/sia-cctv-operator-practice-test/",
+   "price_gbp": 0.0,
+   "summary": "The SIA CCTV operator course has two multiple-choice papers of 72 and 40 questions, each with a pass mark of 70 per cent. Practise with 25 free original questions, then open each answer for the explanation and the law or guidance behind it.",
+   "description": "Free SIA CCTV operator practice questions: 25 original multiple-choice questions for the two knowledge papers, with answers, explanations and sources.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-cctv-operator-question-bank",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:sia-close-protection-licence-changes-2027",
+   "type": "guide",
+   "title": "SIA close protection licence changes in 2027: what the SIA has proposed and what is not published yet",
+   "url": "https://plainfiles.co.uk/guides/sia-close-protection-licence-changes-2027/",
+   "price_gbp": 0.0,
+   "summary": "The SIA's draft close protection specification updates surveillance, terror threat and conduct content, and the consultation asks about first aid, shared knowledge units and whether close protection licences keep covering door supervisor and security guard work. None of it is final.",
+   "description": "What the SIA has proposed for the close protection qualification, first aid and licence integration in 2027, what is confirmed today, and what is not yet published.",
+   "topic": "SIA licensing",
+   "kit": null,
+   "updated": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "guide:sia-door-supervisor-licence-changes-2027",
+   "type": "guide",
+   "title": "SIA door supervisor licence changes in 2027: what the SIA has proposed and what is not published yet",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-licence-changes-2027/",
+   "price_gbp": 0.0,
+   "summary": "The SIA has published a draft door supervisor specification and asked for views on first aid, physical intervention and top-up training. None of it is final. This page separates what the SIA has confirmed from what it has only proposed, with the date we checked each source.",
+   "description": "What the SIA has proposed for the door supervisor qualification and renewal in 2027, what is confirmed today, and what the SIA has not yet published.",
+   "topic": "SIA licensing",
+   "kit": null,
+   "updated": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "guide:sia-door-supervisor-practice-test",
+   "type": "guide",
+   "title": "SIA door supervisor practice questions: 25 free exam questions with answers",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-practice-test/",
+   "price_gbp": 0.0,
+   "summary": "The SIA door supervisor course has four multiple-choice papers of 72, 50, 20 and 30 questions, with pass marks of 70 per cent (80 per cent for physical intervention). Practise with 25 free original questions, then open each answer for the explanation and the law or guidance behind it.",
+   "description": "Free SIA door supervisor practice questions: 25 original multiple-choice questions for the four knowledge papers, with answers, explanations and sources.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-question-bank",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:sia-door-supervisor-refresher-practice-quiz",
+   "type": "guide",
+   "title": "SIA door supervisor refresher practice quiz: 25 free questions",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-refresher-practice-quiz/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions across the two door supervisor refresher knowledge papers before your course exams. Choose an answer, then open the explanation to see the correct one and the law or guidance behind it.",
+   "description": "25 original practice questions for the SIA door supervisor refresher qualification (England and Wales), each with the answer, an explanation and the law or guidance behind it.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-refresher",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:sia-door-supervisor-refresher-top-up-practice-questions",
+   "type": "guide",
+   "title": "SIA door supervisor refresher (the old top-up): 10 practice questions on renewal, spiking and use of force",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-refresher-top-up-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Since 1 April 2025 you need a refresher qualification before you can renew a door supervisor or security guard licence. Try 10 original questions on the rule, spiking, searching and use of force. Each answer names its source.",
+   "description": "10 original practice questions for the SIA door supervisor refresher qualification, needed to renew a licence since 1 April 2025: the renewal rule, first aid, searching, terror threat levels, spiking law and use of force.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-refresher",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:sia-door-supervisor-scotland-conflict-management-physical-intervention-practice-questions",
+   "type": "guide",
+   "title": "SIA door supervisor (Scotland) Units 3 and 4: 10 practice questions on conflict management and physical intervention",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-scotland-conflict-management-physical-intervention-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Unit 3 (conflict management) is 20 questions in 30 minutes. Unit 4 (physical intervention) is 30 questions in 45 minutes and needs 80 per cent. Try 10 original questions across both. Each answer names its source.",
+   "description": "10 original practice questions for Units 3 and 4 of the SIA door supervisor course in Scotland: conflict management, de-escalation, use of force in Scots law, positional asphyxia and what happens after a restraint.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-scotland",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:sia-door-supervisor-scotland-practice-quiz",
+   "type": "guide",
+   "title": "SIA door supervisor practice quiz for Scotland: 25 free questions",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-scotland-practice-quiz/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions across the four door supervisor knowledge papers, with the Scots law that differs from England and Wales: arrest, force, breach of the peace, licensing and fire safety. Choose an answer, then open the explanation to see the correct one and the law behind it.",
+   "description": "25 original practice questions for the SIA door supervisor licence-linked qualification in Scotland (SCQF Level 6), each with the answer, an explanation and the Scots law or guidance behind it.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-scotland",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:sia-door-supervisor-scotland-unit-1-practice-questions",
+   "type": "guide",
+   "title": "SIA door supervisor (Scotland) Unit 1: 10 practice questions on Scots law",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-scotland-unit-1-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Unit 1 is the longest SIA paper: 72 questions in 110 minutes. In Scotland the law questions are Scots law. Try 10 original questions on prosecution, arrest, self-defence, fire duties and section 38. Each answer names its source.",
+   "description": "10 original practice questions for Unit 1 of the SIA door supervisor course in Scotland: prosecution and courts, arrest, self-defence, fire safety duties and threatening or abusive behaviour in Scots law.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-scotland",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:sia-door-supervisor-scotland-unit-2-practice-questions",
+   "type": "guide",
+   "title": "SIA door supervisor (Scotland) Unit 2: 10 practice questions on crimes, weapons and licensing law",
+   "url": "https://plainfiles.co.uk/guides/sia-door-supervisor-scotland-unit-2-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Unit 2 is the door supervisor paper: 50 questions in 75 minutes. In Scotland it covers Scots criminal law and the Licensing (Scotland) Act 2005. Try 10 original questions. Each answer names its source.",
+   "description": "10 original practice questions for Unit 2 of the SIA door supervisor course in Scotland: assault, vandalism, weapons, refusing entry, exclusion orders and age checks under Scots law.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-door-supervisor-scotland",
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:sia-exam-how-many-questions-pass-mark",
+   "type": "guide",
+   "title": "SIA exam: how many questions, the pass mark and what happens if you fail",
+   "url": "https://plainfiles.co.uk/guides/sia-exam-how-many-questions-pass-mark/",
+   "price_gbp": 0.0,
+   "summary": "The SIA's training document sets out how many multiple-choice questions each licence-linked paper has, how long you get and the pass mark. Here are the figures for door supervisors, security officers and CCTV operators, and what the rules say about failing.",
+   "description": "How many questions are in the SIA door supervisor, security officer and CCTV exams, the time allowed, the pass marks, the practical tests and what a fail means.",
+   "topic": "SIA licensing",
+   "kit": "kit:sia-door-supervisor-question-bank",
+   "updated": "2026-11-07",
+   "checked": "2026-11-07"
+  },
+  {
+   "id": "guide:sia-licence-changes-2027-what-changes",
+   "type": "guide",
+   "title": "SIA licence changes in 2027: what the SIA has proposed, what is confirmed and what is not published yet",
+   "url": "https://plainfiles.co.uk/guides/sia-licence-changes-2027-what-changes/",
+   "price_gbp": 0.0,
+   "summary": "The Security Industry Authority plans new licence-linked qualifications in 2027 and consulted on draft specifications until 23 October 2026. The final specifications, the start date and the rules for people who already hold a licence have not been published. Here is what the SIA has said, what it has only proposed...",
+   "description": "The SIA is resetting the qualifications for its licences in 2027. What is confirmed, what is only proposed, and what is still not published, for each licence type.",
+   "topic": "SIA licensing",
+   "kit": null,
+   "updated": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "guide:sia-licence-criminal-record-can-i-get-one",
+   "type": "guide",
+   "title": "Can you get an SIA licence with a criminal record?",
+   "url": "https://plainfiles.co.uk/guides/sia-licence-criminal-record-can-i-get-one/",
+   "price_gbp": 0.0,
+   "summary": "Having a conviction or caution does not automatically stop you getting an SIA licence, but some records do, and the rules are strict. Here is what the SIA says it checks, the grid it uses for a single offence, the cases it refuses outright, and what you can do if it says no.",
+   "description": "Can you get an SIA licence with a criminal record? Which offences count, the year-by-year grid, spent convictions, pending charges, refusal and appeal.",
+   "topic": "SIA licensing",
+   "kit": "kit:sia-door-supervisor-question-bank",
+   "updated": "2026-10-28",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:sia-licence-expired-renewal-refresher-training",
+   "type": "guide",
+   "title": "SIA licence expired or due for renewal: refresher training, first aid and the 3-year rule",
+   "url": "https://plainfiles.co.uk/guides/sia-licence-expired-renewal-refresher-training/",
+   "price_gbp": 0.0,
+   "summary": "An SIA licence does not renew itself, and an expired one cannot be renewed at all. Here is what the SIA and GOV.UK say about when to apply, the refresher training and first aid you need first, the fee, and what to do if the licence has already lapsed.",
+   "description": "Renewing an SIA licence or already expired? The £204 fee, the 4-month window, refresher training, first aid, licence switching and what the 3-year rule means.",
+   "topic": "SIA licensing",
+   "kit": "kit:sia-door-supervisor-question-bank",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:sia-licence-first-aid-requirement-efaw-door-supervisor-security-guard",
+   "type": "guide",
+   "title": "SIA licence first aid requirement: what door supervisors and security guards need",
+   "url": "https://plainfiles.co.uk/guides/sia-licence-first-aid-requirement-efaw-door-supervisor-security-guard/",
+   "price_gbp": 0.0,
+   "summary": "To train for an SIA door supervisor or security guard licence you need a first aid certificate first, and you need it again before the refresher when you renew. Here is what the SIA says the certificate must be, how long it must stay valid, which ones count and who is exempt.",
+   "description": "SIA licence first aid requirement: who needs Emergency First Aid at Work, which certificates count, the 12-month validity rule, renewal and the CCTV exemption.",
+   "topic": "SIA licensing",
+   "kit": "kit:sia-door-supervisor-question-bank",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:sia-security-guard-licence-changes-2027",
+   "type": "guide",
+   "title": "SIA security guard licence changes in 2027: what the SIA has proposed and what is not published yet",
+   "url": "https://plainfiles.co.uk/guides/sia-security-guard-licence-changes-2027/",
+   "price_gbp": 0.0,
+   "summary": "The SIA's draft security guarding specification adds queue, crowd and drugs content, and the consultation asks whether security guards should learn physical intervention. None of it is final. Here is what is confirmed, what is only proposed, and what nobody has published.",
+   "description": "What the SIA has proposed for the security guard (security officer) qualification and renewal in 2027, what is confirmed today, and what is not yet published.",
+   "topic": "SIA licensing",
+   "kit": null,
+   "updated": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "guide:sia-security-guard-refresher-practice-quiz",
+   "type": "guide",
+   "title": "SIA security guard refresher practice quiz: 25 free questions",
+   "url": "https://plainfiles.co.uk/guides/sia-security-guard-refresher-practice-quiz/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions on searching, keeping vulnerable people safe and terror threats before your security guard refresher exam. Choose an answer, then open the explanation to see the correct one and the law or guidance behind it.",
+   "description": "25 original practice questions for the SIA security guard (security officer) refresher qualification (England and Wales), each with the answer, an explanation and the law or guidance behind it.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-security-guard-refresher",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:sia-security-officer-practice-test",
+   "type": "guide",
+   "title": "SIA security officer practice questions: 25 free exam questions with answers",
+   "url": "https://plainfiles.co.uk/guides/sia-security-officer-practice-test/",
+   "price_gbp": 0.0,
+   "summary": "The SIA security officer course has three multiple-choice papers of 72, 60 and 20 questions, each with a pass mark of 70 per cent. Practise with 25 free original questions, then open each answer for the explanation and the law or guidance behind it.",
+   "description": "Free SIA security guard practice questions: 25 original multiple-choice questions for the three knowledge papers, with answers, explanations and sources.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-security-officer-question-bank",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:sia-security-officer-scotland-practice-test",
+   "type": "guide",
+   "title": "SIA security officer practice test for Scotland: 25 free questions",
+   "url": "https://plainfiles.co.uk/guides/sia-security-officer-scotland-practice-test/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions across the three security officer knowledge papers, with the Scots law that differs from England and Wales: arrest, force, breach of the peace, offences and fire safety. Choose an answer, then open the explanation to see the correct one and the law behind it.",
+   "description": "25 original practice questions for the SIA security officer licence-linked qualification in Scotland (SCQF Level 6), each with the answer, an explanation and the Scots law or guidance behind it.",
+   "topic": "Exam practice",
+   "kit": "kit:sia-security-officer-scotland",
+   "updated": "2026-11-17",
+   "checked": "2026-11-17"
+  },
+  {
+   "id": "guide:spring-marathon-2027-16-week-training-plan-pace-table-free-planner",
+   "type": "guide",
+   "title": "Spring marathon 2027: a 16-week training plan from Monday 4 January, with a pace table and free printable pace bands",
+   "url": "https://plainfiles.co.uk/guides/spring-marathon-2027-16-week-training-plan-pace-table-free-planner/",
+   "price_gbp": 0.0,
+   "summary": "For a marathon on the weekend of 24 and 25 April 2027, a 16-week plan starts on Monday 4 January. Here is our plan week by week, with a beginner and an intermediate column, how to move it if your race is on another date, even-pace splits from 3:30 to 6:00, and a free 3-page planner with cut-out pace bands and a...",
+   "description": "A 16-week marathon plan for a race on 24 or 25 April 2027, from Monday 4 January: four runs a week, a pace table and free pace bands.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "guide:st-andrews-day-2026-date-bank-holiday-ceilidh-assembly-ideas",
+   "type": "guide",
+   "title": "St Andrew's Day 2026: the date, the bank holiday and ideas for an assembly or a ceilidh",
+   "url": "https://plainfiles.co.uk/guides/st-andrews-day-2026-date-bank-holiday-ceilidh-assembly-ideas/",
+   "price_gbp": 0.0,
+   "summary": "St Andrew's Day falls on Monday 30 November 2026. It is a bank holiday in Scotland, though that does not mean everyone has the day off. Here is what the official pages say, a few plain facts about St Andrew and the Saltire, and simple ideas for a school assembly, a workplace or a family ceilidh, with a free printable...",
+   "description": "St Andrew's Day is Monday 30 November 2026 and a bank holiday in Scotland. What that means for work and banks, the Saltire, and ideas for an assembly or a ceilidh.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-11-16",
+   "checked": "2026-11-16"
+  },
+  {
+   "id": "guide:tfl-seru-practice-questions",
+   "type": "guide",
+   "title": "TfL SERU practice questions: 25 free questions for London PHV drivers",
+   "url": "https://plainfiles.co.uk/guides/tfl-seru-practice-questions/",
+   "price_gbp": 0.0,
+   "summary": "Try 25 original questions across the ten sections of TfL's PHV Driver's Handbook before you book your SERU assessment. Choose an answer, then open the explanation to see the correct one and where it comes from.",
+   "description": "25 original practice questions for TfL's SERU assessment for London private hire (minicab) drivers, each with the answer, an explanation and the handbook section or law behind it.",
+   "topic": "Exam practice",
+   "kit": "kit:tfl-seru-practice-questions",
+   "updated": "2026-11-09",
+   "checked": "2026-11-09"
+  },
+  {
+   "id": "guide:third-party-harassment-customers-employer-duty-30-october-2026",
+   "type": "guide",
+   "title": "Customers harassing your staff: the employer duty from 30 October 2026",
+   "url": "https://plainfiles.co.uk/guides/third-party-harassment-customers-employer-duty-30-october-2026/",
+   "price_gbp": 0.0,
+   "summary": "Until now the Equality Act has had no rule that lets an employee claim against a shop, pub, salon or clinic owner because a customer harassed them. (For sexual harassment, the existing duty to take reasonable steps already covers customers, but only the EHRC can enforce it.) From 30 October 2026 an employer must not...",
+   "description": "From 30 October 2026 an employer can be liable when a customer, client or supplier harasses its staff unless it took all reasonable steps. What counts, and what a small business should do.",
+   "topic": "Harassment at work",
+   "kit": "kit:sexual-harassment-prevention-kit",
+   "updated": "2026-10-31",
+   "checked": "2026-10-31"
+  },
+  {
+   "id": "guide:third-party-harassment-pubs-restaurants-hotels-shops-employer-steps",
+   "type": "guide",
+   "title": "Customers harassing staff in pubs, restaurants, hotels and shops: what employers should do from 30 October 2026",
+   "url": "https://plainfiles.co.uk/guides/third-party-harassment-pubs-restaurants-hotels-shops-employer-steps/",
+   "price_gbp": 0.0,
+   "summary": "Bar, restaurant, hotel and shop staff deal with the public all day, often with alcohol, late shifts and lone working. Since 30 October 2026 an employer can be liable when a customer harasses its staff and it did not take all reasonable steps to prevent it. Here is what Acas lists, sector by sector.",
+   "description": "Customer harassment of staff in pubs, restaurants, hotels and shops: since 30 October 2026 you can be liable unless you took all reasonable steps. The steps Acas lists, and how they fit customer-facing work.",
+   "topic": "Harassment at work",
+   "kit": "kit:sexual-harassment-prevention-kit",
+   "updated": "2026-11-02",
+   "checked": "2026-11-02"
+  },
+  {
+   "id": "guide:tipping-law-uk-employers-policy-records",
+   "type": "guide",
+   "title": "Tipping law for UK employers: the policy, the records and the deadline",
+   "url": "https://plainfiles.co.uk/guides/tipping-law-uk-employers-policy-records/",
+   "price_gbp": 0.0,
+   "summary": "Since 1 October 2024 an employer in Great Britain must pass on all tips, service charges and gratuities it controls, share them fairly, pay them out on time and keep records. Here is what that means in a small business, with a deadline table and a worked example.",
+   "description": "What UK tipping law (in force since 1 October 2024) asks of cafes, pubs and salons: pay-out deadline, written policy, records, staff requests and what is next.",
+   "topic": "Tips and service charges",
+   "kit": "kit:tips-service-charge-kit",
+   "updated": "2026-11-22",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "guide:trade-union-statement-employer-duty-right-to-join-a-union",
+   "type": "guide",
+   "title": "The trade union statement employers must give workers: what the Act and the regulations say",
+   "url": "https://plainfiles.co.uk/guides/trade-union-statement-employer-duty-right-to-join-a-union/",
+   "price_gbp": 0.0,
+   "summary": "The Employment Rights Act 2025 says employers must give each worker a written statement that they have the right to join a trade union. The Statement of Trade Union Rights Regulations 2026 now set out the statement's wording, when it is due and how it must be given. This guide explains them and the points they leave...",
+   "description": "Employers must give every worker the statement of trade union rights in the 2026 regulations: what it says, when it is due, how to give it, what is still open.",
+   "topic": "Employing staff",
+   "kit": "kit:union-statement-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:trade-union-statement-existing-workers-how-to-deliver",
+   "type": "guide",
+   "title": "Giving the trade union statement to workers already in post: direct delivery or making it available",
+   "url": "https://plainfiles.co.uk/guides/trade-union-statement-existing-workers-how-to-deliver/",
+   "price_gbp": 0.0,
+   "summary": "The Statement of Trade Union Rights Regulations 2026 let employers reach people already working for them in two ways, directly or by making the statement available with a written notice. This guide explains both routes, the yearly rules and how to keep proof.",
+   "description": "Giving the trade union statement to existing workers under the 2026 regulations: direct delivery or making it available, yearly notices and updates.",
+   "topic": "Employing staff",
+   "kit": "kit:union-statement-kit",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "guide:unfair-dismissal-claim-eligibility-deadline-calculator-employees",
+   "type": "guide",
+   "title": "Dismissed? Check if you can claim unfair dismissal and your tribunal deadline (free calculator)",
+   "url": "https://plainfiles.co.uk/guides/unfair-dismissal-claim-eligibility-deadline-calculator-employees/",
+   "price_gbp": 0.0,
+   "summary": "If you have lost your job, two dates decide a lot. Have you worked long enough to claim unfair dismissal, and when does the time limit for a tribunal claim end? The rules changed in October 2026 and change again on 1 January 2027. Enter your dates and see both, then check them with Acas.",
+   "description": "Free calculator for employees in England, Wales and Scotland: do you have the service to claim unfair dismissal (6 months from 1 January 2027), and your tribunal deadline.",
+   "topic": "Your rights at work",
+   "kit": "kit:unfair-dismissal-claim-preparation-checklist",
+   "updated": "2026-12-08",
+   "checked": "2026-12-08"
+  },
+  {
+   "id": "guide:unfair-dismissal-six-month-qualifying-period-1-january-2027-employers",
+   "type": "guide",
+   "title": "Unfair dismissal after six months, not two years: what employers need to know before 1 January 2027",
+   "url": "https://plainfiles.co.uk/guides/unfair-dismissal-six-month-qualifying-period-1-january-2027-employers/",
+   "price_gbp": 0.0,
+   "summary": "For dismissals that take effect on or after 1 January 2027, an employee in England, Scotland or Wales will need six months' service, not two years, to claim ordinary unfair dismissal, and the cap on the compensatory award will no longer apply. Here is what the law says, which dismissals it covers, what does not...",
+   "description": "From 1 January 2027 an employee needs six months' service, not two years, to claim unfair dismissal, and the compensation cap goes. What changes, which dismissals it covers and what to do now.",
+   "topic": "Employing staff",
+   "kit": "kit:unfair-dismissal-probation-kit",
+   "updated": "2026-10-28",
+   "checked": "2026-10-28"
+  },
+  {
+   "id": "guide:waste-carrier-licence-permit-england-22-july-2027-competence",
+   "type": "guide",
+   "title": "Waste carrier registration becomes a permit in England from 22 July 2027: what changes and what is known about the competence test",
+   "url": "https://plainfiles.co.uk/guides/waste-carrier-licence-permit-england-22-july-2027-competence/",
+   "price_gbp": 0.0,
+   "summary": "The law that ends waste carrier, broker and dealer registration in England was made on 22 July 2026, and the new permit system starts 12 months later. A competence requirement is planned, but its rules, syllabus and fees have not been published. Here is what the law says, what the government plans, and what nobody...",
+   "description": "From 22 July 2027 England replaces waste carrier registration with permits. When you move across, and what is known about the planned competence test.",
+   "topic": "Waste carriers",
+   "kit": null,
+   "updated": "2026-11-18",
+   "checked": "2026-11-18"
+  },
+  {
+   "id": "guide:what-is-a-tronc-troncmaster-tips-law-payroll-uk",
+   "type": "guide",
+   "title": "What is a tronc? Troncmasters, the tips law and payroll in Great Britain",
+   "url": "https://plainfiles.co.uk/guides/what-is-a-tronc-troncmaster-tips-law-payroll-uk/",
+   "price_gbp": 0.0,
+   "summary": "A tronc is a pooled fund for tips and service charges, run by a troncmaster who is not the employer. Using one does not take the tips law off your shoulders, and it changes who runs PAYE and whether National Insurance is due. Here is what the law and HMRC say, and what they leave open.",
+   "description": "What a tronc and troncmaster are, how a tronc fits the tips law in force since 1 October 2024, and what HMRC says about PAYE and National Insurance.",
+   "topic": "Tips and service charges",
+   "kit": "kit:tips-service-charge-kit",
+   "updated": "2026-11-23",
+   "checked": "2026-11-23"
+  },
+  {
+   "id": "guide:winter-2026-27-uk-dates-shortest-day-sunrise-sunset-times",
+   "type": "guide",
+   "title": "Winter 2026-27 in the UK: the dates, the shortest day and sunrise and sunset times",
+   "url": "https://plainfiles.co.uk/guides/winter-2026-27-uk-dates-shortest-day-sunrise-sunset-times/",
+   "price_gbp": 0.0,
+   "summary": "By the Met Office's season dates, winter 2026-27 starts on Tuesday 1 December 2026 and ends on Sunday 28 February 2027. The shortest day is Monday 21 December. Here are the dates, sunrise and sunset times for four UK cities, when the clocks go forward, where GOV.UK lists help with heating costs, and a free printable...",
+   "description": "Winter 2026-27 runs from 1 December to 28 February by the Met Office's dates. The shortest day is Monday 21 December 2026. Sunrise and sunset for London, Cardiff, Belfast and Edinburgh, when the clocks go forward, and a free printable planner.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-11-24",
+   "checked": "2026-11-24"
+  },
+  {
+   "id": "tool:mtd-practice-onboarding-pack",
+   "type": "free_tool",
+   "title": "MTD for Income Tax practice onboarding pack",
+   "url": "https://plainfiles.co.uk/mtd-practice-onboarding-pack/",
+   "price_gbp": 0.0,
+   "summary": "For accountants and bookkeepers onboarding Making Tax Digital clients from April 2027. A free MTD start-date checker and a free client triage sheet.",
+   "description": "For accountants and bookkeepers onboarding Making Tax Digital clients from April 2027. A free MTD start-date checker and a free client triage sheet."
+  },
+  {
+   "id": "tool:packaging-epr-small-producer-data-pack",
+   "type": "free_tool",
+   "title": "Packaging EPR for small producers: size checker and file guide",
+   "url": "https://plainfiles.co.uk/packaging-epr-small-producer-data-pack/",
+   "price_gbp": 0.0,
+   "summary": "Small producers must report 2026 packaging data by 1 April 2027. A free size checker and a plain guide to what the file contains.",
+   "description": "Small producers must report 2026 packaging data by 1 April 2027. A free size checker and a plain guide to what the file contains."
+  },
+  {
+   "id": "tool:simpler-recycling-micro-business-checker",
+   "type": "free_tool",
+   "title": "Simpler recycling for small workplaces: free checker",
+   "url": "https://plainfiles.co.uk/simpler-recycling-micro-business-checker/",
+   "price_gbp": 0.0,
+   "summary": "Free checker for England: when do the simpler recycling rules apply to your workplace, which waste must you separate, and what to ask your collector.",
+   "description": "Free checker for England: when do the simpler recycling rules apply to your workplace, which waste must you separate, and what to ask your collector."
+  },
+  {
+   "id": "tool:cis-refund-estimator",
+   "type": "free_tool",
+   "title": "CIS refund estimator for subcontractors: free, nothing stored",
+   "url": "https://plainfiles.co.uk/tools/cis-refund-estimator/",
+   "price_gbp": 0.0,
+   "summary": "Free estimate of your CIS tax refund (or what you still owe) as a sole trader subcontractor in England, Wales or Northern Ireland, for 2025-26 or 2026-27. Nothing you type is sent or stored.",
+   "description": "Free estimate of your CIS tax refund (or what you still owe) as a sole trader subcontractor in England, Wales or Northern Ireland, for 2025-26 or 2026-27. Nothing you type is sent or stored."
+  },
+  {
+   "id": "tool:does-making-tax-digital-apply-to-me",
+   "type": "free_tool",
+   "title": "Does Making Tax Digital apply to me? Free checker for sole traders",
+   "url": "https://plainfiles.co.uk/tools/does-making-tax-digital-apply-to-me/",
+   "price_gbp": 0.0,
+   "summary": "Free checker for sole traders: does Making Tax Digital for Income Tax apply to you from 6 April 2027? Four questions on the £50,000, £30,000 and £20,000 tests.",
+   "description": "Free checker for sole traders: does Making Tax Digital for Income Tax apply to you from 6 April 2027? Four questions on the £50,000, £30,000 and £20,000 tests."
+  },
+  {
+   "id": "tool:making-tax-digital-checker",
+   "type": "free_tool",
+   "title": "Making Tax Digital for Income Tax: free checker",
+   "url": "https://plainfiles.co.uk/tools/making-tax-digital-checker/",
+   "price_gbp": 0.0,
+   "summary": "Free checker: do you have to use Making Tax Digital for Income Tax, and from when? Answer three questions on the £50,000, £30,000 and £20,000 thresholds.",
+   "description": "Free checker: do you have to use Making Tax Digital for Income Tax, and from when? Answer three questions on the £50,000, £30,000 and £20,000 thresholds."
+  },
+  {
+   "id": "tool:martyns-law-checker",
+   "type": "free_tool",
+   "title": "Does Martyn’s Law apply to my premises? Free checker",
+   "url": "https://plainfiles.co.uk/tools/martyns-law-checker/",
+   "price_gbp": 0.0,
+   "summary": "Free checker: are your premises in Martyn’s Law’s standard tier (200 to 799 people), the enhanced tier (800 or more) or outside the Act? Not yet in force.",
+   "description": "Free checker: are your premises in Martyn’s Law’s standard tier (200 to 799 people), the enhanced tier (800 or more) or outside the Act? Not yet in force."
+  },
+  {
+   "id": "tool:online-seller-sales-to-profit",
+   "type": "free_tool",
+   "title": "Online seller sales to profit calculator",
+   "url": "https://plainfiles.co.uk/tools/online-seller-sales-to-profit/",
+   "price_gbp": 0.0,
+   "summary": "Free for Vinted, eBay, Etsy and Depop sellers: drop in your sales files, see sales, fees, postage and profit against the £1,000 allowance. Nothing is uploaded.",
+   "description": "Free for Vinted, eBay, Etsy and Depop sellers: drop in your sales files, see sales, fees, postage and profit against the £1,000 allowance. Nothing is uploaded."
+  },
+  {
+   "id": "tool:free-downloads",
+   "type": "free_tool",
+   "title": "Free printable pages (PDF)",
+   "url": "https://plainfiles.co.uk/free-downloads/",
+   "price_gbp": 0.0,
+   "summary": "Free PDFs to print: a St Andrew’s Day pack, a darts checkout chart, a run-walk to 5K chart, a Hanukkah family pack, and pages from our kits and logbooks.",
+   "description": "Free PDFs to print: a St Andrew’s Day pack, a darts checkout chart, a run-walk to 5K chart, a Hanukkah family pack, and pages from our kits and logbooks."
+  },
+  {
+   "id": "book:uk-beekeeper-logbook",
+   "type": "paperback_logbook",
+   "title": "The UK Beekeeper's Hive Inspection & Apiary Record Book",
+   "url": "https://www.amazon.co.uk/dp/B0HP2H56FS",
+   "price_gbp": null,
+   "summary": "Apiary and hive registers, varroa monitoring, bee medicine records, feeding, harvest and swarm logs",
+   "description": "Every page is a ready-made form built around how UK beekeepers work: hive-side inspections, varroa counts, bee medicine records and the apiary details you need when the bee inspector calls.",
+   "audience": "UK beekeepers",
+   "includes": [
+    "Apiary profiles, a hive register and a queen register",
+    "46 full inspection pages with a frame-by-frame map, and 8 quick-log pages",
+    "Varroa count log with a chart for the year",
+    "Bee medicine records laid out around the details GOV.UK says to keep: purchase, use and disposal",
+    "Feeding, swarm, split and queen-rearing logs, and a honey harvest log",
+    "Pest and disease incident log, bee inspector visits, season planner and annual review"
+   ],
+   "not": [
+    "A reference page summarises in plain words what GOV.UK says about keeping bee medicine records, notifiable pests and BeeBase. It is a record book, not a guide to keeping bees."
+   ]
+  },
+  {
+   "id": "book:landlord-legionella-logbook",
+   "type": "paperback_logbook",
+   "title": "Legionella & Water Hygiene Log Book for UK Landlords",
+   "url": "https://www.amazon.co.uk/dp/B0HP2CK6DS",
+   "price_gbp": null,
+   "summary": "Property records, risk assessment summaries, temperature checks, flushing, showerhead cleaning and tenant information logs",
+   "description": "One book to keep your landlord legionella and water hygiene records in order, written around the guidance for landlords from the Health and Safety Executive (HSE), for up to six properties.",
+   "audience": "Landlords in Great Britain",
+   "includes": [
+    "Plain-language reference pages summarising HSE's landlord guidance and key figures from HSG274 Part 2",
+    "A property register and a two-page file for each property, including a risk assessment summary",
+    "Hot and cold temperature check logs, with pass or fail columns",
+    "Showerhead cleaning log and a weekly flushing log for empty properties",
+    "Between-tenancies checklist, annual tank and cylinder checks, remedial action log",
+    "A photocopiable information sheet for tenants and a tenant information log"
+   ],
+   "not": [
+    "It is not a legionella risk assessment and not legal advice. HSE guidance covers Great Britain; Northern Ireland has its own regulator."
+   ]
+  }
+ ]
+}

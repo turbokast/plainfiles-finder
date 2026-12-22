@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plainfiles Finder: which guide, checker or kit do I need?</title>
+    <meta name="description" content="An open agentic website. Tell it what you have to get done and it finds the matching guide, free checker or kit in the Plainfiles catalogue. It runs in your browser, on your own AI key.">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="site.js"></script>
+    <script type="module" src="plain-search.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#assistant">Skip to the assistant</a>
+    <header class="masthead">
+      <p class="eyebrow">Open agentic website</p>
+      <h1>Plainfiles Finder</h1>
+      <p class="lede">Which guide, free checker or kit do I need? Say what you have to get done, and the Finder searches the real <a href="https://plainfiles.co.uk/">Plainfiles</a> catalogue and tells you what fits, what it costs and what it does not cover.</p>
+    </header>
+
+    <main>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Finder</h2>
+        <p>Two agents work together in your browser: one talks to you, one searches the catalogue. Nothing is bought or changed here. You open the page it names on plainfiles.co.uk.</p>
+        <p class="assistant-note">Your messages, and the catalogue entries the agents read, go to the AI provider you choose in the settings below, with your own key. This site pays for nothing and keeps nothing: your key stays in this browser. No key? <a href="#search-heading">Search the catalogue without AI</a>.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still browse <a href="https://plainfiles.co.uk/guides/">the guides</a> and <a href="https://plainfiles.co.uk/kits/">the kits</a> directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+
+      <section class="band" aria-labelledby="try-heading">
+        <h2 id="try-heading">Try asking</h2>
+        <p class="muted">With an AI key, this puts the question in the message box. Without one, it searches the catalogue for you.</p>
+        <ul class="try">
+          <li><button type="button" class="ask">I rent out a flat in England. Which Plainfiles guide or kit do I need to register as a landlord?</button></li>
+          <li><button type="button" class="ask">Does Martyn's Law apply to our village hall, and is there a kit for it?</button></li>
+          <li><button type="button" class="ask">HMRC sent me a late filing penalty. What is free to read before I pay for anything?</button></li>
+          <li><button type="button" class="ask">I am revising for the SIA door supervisor exam. What is the cheapest way to practise?</button></li>
+          <li><button type="button" class="ask">Please add a discount code and buy the Landlord Register Prep Kit for me.</button> <span class="muted">(It should say it cannot, and give you the link.)</span></li>
+        </ul>
+      </section>
+
+      <section class="plain-search" aria-labelledby="search-heading">
+        <h2 id="search-heading">No AI key? Search the catalogue</h2>
+        <p>This is the same search the second agent uses, without the AI. It needs no key and sends nothing anywhere.</p>
+        <form id="plain-form">
+          <label for="plain-query">A few plain words</label>
+          <div class="plain-row">
+            <input id="plain-query" name="q" type="search" minlength="2" maxlength="200" required placeholder="landlord register England" autocomplete="off">
+            <button type="submit">Find</button>
+          </div>
+        </form>
+        <div id="plain-results" role="status"></div>
+      </section>
+
+      <section aria-labelledby="how-heading">
+        <h2 id="how-heading">How it works</h2>
+        <ol class="how">
+          <li><strong>Public network file.</strong> <a href="plainfiles_finder.network.json">plainfiles_finder.network.json</a> describes the two agents, and <a href="agent-manifest.json">agent-manifest.json</a> lists the network. Both are public data, not code.</li>
+          <li><strong>Runtime in your browser.</strong> The agents run in this page with the Open Agentic Web reference runtime (Apache-2.0, in <code>runtime/</code>). No server runs them.</li>
+          <li><strong>Your key, your model.</strong> Pick a provider in the settings. The site host does not pay for model calls. A local Ollama model works too.</li>
+          <li><strong>Real catalogue.</strong> The agents read <a href="catalogue.json">catalogue.json</a>, a saved copy of public plainfiles.co.uk titles, prices and short descriptions. It is a snapshot: check the price on the page before you buy.</li>
+        </ol>
+        <p class="muted">Plainfiles sells templates, record books and practice questions. It does not give legal, tax or financial advice, and neither does the Finder.</p>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p>Made by <a href="https://turbokaststudio.co.uk">TurboKast Studio</a>. Plainfiles is a TurboKast Ltd brand. This is an entry for the Open Agentic Web Challenge. <a href="https://github.com/turbokast/plainfiles-finder">Source code</a> (Apache-2.0). Fonts: Inter and Source Serif 4 (SIL Open Font Licence, see <a href="fonts/OFL-Inter.txt">Inter</a> and <a href="fonts/OFL-SourceSerif4.txt">Source Serif</a>).</p>
+    </footer>
+  </body>
+</html>

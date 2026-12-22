@@ -1,0 +1,18 @@
+{
+  "name": "plainfiles-finder",
+  "version": "0.1.0",
+  "description": "Plainfiles Finder: an open agentic website that answers 'which guide, checker or kit do I need?' from the public Plainfiles catalogue. Entry for the Open Agentic Web Challenge.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node vendor/agentify-website/scripts/build_network.mjs site/plainfiles_finder.hocon --manifest site/agent-manifest.json",
+    "check": "node vendor/agentify-website/scripts/build_network.mjs site/plainfiles_finder.hocon --manifest site/agent-manifest.json --check",
+    "test": "node --test \"site/tests/*.test.mjs\"",
+    "verify": "npm run check && npm test",
+    "preview": "node vendor/agentify-website/scripts/serve_site.mjs site --port 8080 --open-as 127.0.0.1",
+    "validate-self": "node vendor/agentify-website/scripts/check_partner.mjs http://127.0.0.1:8080/plainfiles_finder",
+    "ollama-smoke": "node tools/ollama_smoke.mjs"
+  }
+}

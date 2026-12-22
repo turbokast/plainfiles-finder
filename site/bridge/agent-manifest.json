@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "plainfiles_finder"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

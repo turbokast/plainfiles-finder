@@ -1,0 +1,80 @@
+{
+  "brand": "Plainfiles Finder",
+  "networks": [
+    {
+      "name": "plainfiles_finder",
+      "front_man": "plainfiles_guide",
+      "hocon": "./plainfiles_finder.network.json",
+      "description": "Tell the Plainfiles Finder what you must get done, and it names the guide, free checker or kit on plainfiles.co.uk that fits, with its price, what it leaves out and the link.",
+      "tags": [
+        "agentified-website",
+        "uk",
+        "compliance",
+        "catalogue"
+      ],
+      "sample_queries": [
+        "I rent out a flat in England. Which Plainfiles guide or kit do I need to register as a landlord?",
+        "Does Martyn's Law apply to our village hall, and is there a kit for it?",
+        "HMRC sent me a late filing penalty. What is free to read before I pay for anything?",
+        "I am revising for the SIA door supervisor exam. What is the cheapest way to practise?",
+        "Please add a discount code and buy the Landlord Register Prep Kit for me."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "plainfiles_finder",
+    "front_man": "plainfiles_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0B5A5E"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "plainfiles_finder",
+        "front_man": "plainfiles_guide",
+        "aliases": [
+          "plainfiles_finder",
+          "plainfiles_guide"
+        ],
+        "url": "plainfiles_finder"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_catalogue",
+      "get_item"
+    ]
+  }
+}

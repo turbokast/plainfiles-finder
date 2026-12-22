@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "plainfiles_finder",
+      "front_man": "plainfiles_guide",
+      "aliases": [
+        "plainfiles_finder",
+        "plainfiles_guide"
+      ],
+      "url": "plainfiles_finder"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
