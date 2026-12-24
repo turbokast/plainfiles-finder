@@ -1,11 +1,11 @@
 {
  "source": "https://plainfiles.co.uk/",
- "fetchedAt": "2026-12-22",
- "sourceCommit": "e806d1b",
+ "fetchedAt": "2026-12-24",
+ "sourceCommit": "1a62336",
  "note": "Public catalogue facts only (titles, prices in GBP, URLs, short descriptions) from the built plainfiles.co.uk site. Prices and availability may have changed since fetchedAt.",
  "counts": {
-  "kit": 34,
-  "guide": 89,
+  "kit": 44,
+  "guide": 91,
   "free_tool": 9,
   "paperback_logbook": 2
  },
@@ -325,7 +325,7 @@
    "title": "HMRC Self Assessment Penalty Appeal Pack (UK)",
    "url": "https://plainfiles.co.uk/kits/hmrc-penalty-appeal-pack/",
    "price_gbp": 9.0,
-   "summary": "A decision checklist, evidence checklist, timeline worksheet, seven appeal letter templates and a tracker for appealing an HMRC late filing or late payment penalty on a Self Assessment return.",
+   "summary": "A decision checklist, evidence checklist, timeline worksheet, ten letter templates and a tracker for appealing an HMRC late filing or late payment penalty on a Self Assessment return.",
    "description": "HMRC Self Assessment penalty appeal pack (UK): reasonable excuse checklist, evidence checklist, timeline, appeal letter templates and a tracker.",
    "formats": "PDF and Word files, plus an Excel tracker. Works in Word, Google Docs, Excel, Google Sheets, Numbers and LibreOffice. No macros.",
    "includes": [
@@ -349,7 +349,7 @@
     "guide:hmrc-daily-penalties-6-month-12-month-late-filing-explained"
    ],
    "bundle_of": [],
-   "checked": "2026-10-27",
+   "checked": "2026-12-22",
    "guides": [
     "guide:appeal-hmrc-late-filing-penalty-online-or-form-sa370",
     "guide:appeal-hmrc-self-assessment-penalty-reasonable-excuse",
@@ -456,7 +456,7 @@
     "guide:probation-period-six-month-rule-dates-employers-2027"
    ],
    "bundle_of": [],
-   "checked": "2026-10-28",
+   "checked": "2026-12-22",
    "guides": [
     "guide:probation-period-six-month-rule-dates-employers-2027",
     "guide:unfair-dismissal-six-month-qualifying-period-1-january-2027-employers"
@@ -478,6 +478,7 @@
     "Software Choice Checklist",
     "Income and Expenses Records",
     "Category Totals Check",
+    "Linking to Filing Software",
     "Quarter Dates 2027 to 2029",
     "Quarterly Update Tracker",
     "First-Year Timeline"
@@ -493,7 +494,9 @@
    "bundle_of": [],
    "checked": "2026-11-07",
    "guides": [
+    "guide:bank-statement-csv-making-tax-digital-records",
     "guide:making-tax-digital-sole-traders-30000-test-6-april-2027",
+    "guide:making-tax-digital-spreadsheet-bridging-software-sole-traders",
     "guide:mtd-quarterly-update-dates-2027-2028-sole-traders"
    ]
   },
@@ -1013,6 +1016,257 @@
    "guides": []
   },
   {
+   "id": "kit:lunar-new-year-craft-kit",
+   "type": "kit",
+   "title": "Lunar New Year Craft Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/lunar-new-year-craft-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 16-page printable kit for the Year of the Goat: five gift packets to cut and fold, wish cards, a 15-day wall chart, a four-panel lantern, a zodiac wheel that turns, riddles, a colouring page, planners and place cards.",
+   "description": "Lunar New Year 2027 printables for the Year of the Goat: red packets, wish cards, a 15-day chart, a paper lantern, a turning zodiac wheel and more.",
+   "formats": "A 16-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Five gift packets",
+    "Eight wish cards",
+    "The 15-day wall chart",
+    "A four-panel lantern",
+    "A zodiac wheel that turns",
+    "Eight riddles and a colouring page",
+    "Two planners",
+    "Six place cards"
+   ],
+   "not": [
+    "It is for 2027, the Year of the Goat. The red packets, the chart and the place cards carry the year.",
+    "The customs described are Chinese New Year customs, and families keep them differently. Korean Seollal and Vietnamese Tết are their own festivals with their own customs, and this kit does not cover them.",
+    "There are no Chinese characters in it. The greetings are in roman letters and in English."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:tax-year-end-folder-kit",
+   "type": "kit",
+   "title": "Tax Year End Folder Kit 2026-27",
+   "url": "https://plainfiles.co.uk/kits/tax-year-end-folder-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 26-page printable kit and an Excel workbook for the UK tax year ending 5 April 2027: a six-week planner, checklists, logs for ISAs, pensions, Gift Aid and more, and a folder front, dividers and spine.",
+   "description": "Tax year end 5 April 2027: printable planner, checklist, ISA, pension and Gift Aid logs, folder dividers and spine labels, plus an Excel workbook. UK.",
+   "formats": "A 26-page PDF to print (A4) and an Excel workbook, tested in LibreOffice and made for Excel and Google Sheets. No macros.",
+   "includes": [
+    "Six-week planner",
+    "Dates to January 2028",
+    "Checklist",
+    "Paper hunt",
+    "ISA and pension logs",
+    "Interest, dividends and Gift Aid",
+    "Family gifts, job costs, things sold",
+    "Year-end sheet",
+    "Questions to ask",
+    "Keep or shred",
+    "Folder front, eight dividers, spine and labels",
+    "Excel workbook"
+   ],
+   "not": [
+    "It is not tax or financial advice. It does not work out your tax, say what you qualify for, or say where to save or invest.",
+    "It is not from HMRC or GOV.UK and is not endorsed by them. You still deal with HMRC yourself.",
+    "It is for the tax year 6 April 2026 to 5 April 2027. For the tax return due on 31 January 2027, see our Self Assessment Records Kit 2025-26."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:winter-rugby-watch-party-kit",
+   "type": "kit",
+   "title": "Winter Rugby Watch Party Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/winter-rugby-watch-party-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 25-page printable kit for the men's 2027 winter rugby championship: a big two-sheet wall chart, a host's planner, a sheet for each team, prediction slips and a league, six bingo cards, a one-page guide, a match report for children, bunting, a poster, a quiz, certificates and a table to work out.",
+   "description": "Winter rugby 2027 printables: a big wall chart, prediction slips and league, match bingo, team sheets, bunting, a poster and a quiz. UK kick-off times.",
+   "formats": "A 25-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Big wall chart",
+    "Host's planner",
+    "Six team sheets",
+    "Prediction slips",
+    "Prediction league",
+    "Match bingo",
+    "Rugby on one page",
+    "Match reporter",
+    "Bunting",
+    "Poster",
+    "Quiz",
+    "Working table",
+    "Two certificates"
+   ],
+   "not": [
+    "It is an independent fan printable. It is not connected with, or approved by, the organisers, any rugby union, team or broadcaster, and it has no official logos or badges.",
+    "It is the 2027 edition. Kick-off times are the ones announced in March 2026 and can change, so check before you travel or invite people. TV channels are left for you to fill in.",
+    "It is not for betting. The prediction game has points, not money."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:pancake-race-and-party-kit",
+   "type": "kit",
+   "title": "Pancake Race and Party Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/pancake-race-and-party-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 19-page printable kit for Pancake Day: an organiser's plan, a course and rules, race numbers 1 to 18, start and finish signs, heats and a final, four certificates, a poster, a flip challenge, a pancake café, topping flags and a quiz.",
+   "description": "Pancake race printables for Pancake Day 2027: race numbers, start and finish signs, heat sheets, certificates, a poster, a pancake café and a quiz.",
+   "formats": "A 19-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Organiser's plan",
+    "Course and rules",
+    "Entries, heats and final",
+    "Race numbers",
+    "Signs and a poster",
+    "Four certificates",
+    "Flip challenge",
+    "Pancake café",
+    "Topping flags",
+    "Quiz",
+    "Batter for any number"
+   ],
+   "not": [
+    "It is not safety or legal advice. Follow the rules of your school, club, landowner or council, and do your own risk assessment.",
+    "It is the 2027 edition: the poster and the certificates carry the year.",
+    "It is a file to print, not a parcel. You need a printer, scissors and safety pins. Paper of 120 to 160 gsm is best for numbers, signs and certificates."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:holi-party-kit",
+   "type": "kit",
+   "title": "Holi Party Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/holi-party-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 16-page printable kit for Holi, the festival of colours: four invitations, a poster, two cards, Happy Holi bunting, table signs, bowl labels, treat bag toppers, colour games for children and a host's planner.",
+   "description": "Holi 2027 printables: invitations, poster, cards, Happy Holi bunting, table signs, bowl labels, bag toppers, a colour wheel and hunt cards for children.",
+   "formats": "A 16-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Four invitations",
+    "A party poster",
+    "Two folding cards",
+    "Happy Holi bunting",
+    "Four table signs",
+    "Twelve bowl labels",
+    "Four treat bag toppers",
+    "Two painting sheets",
+    "Twelve colour hunt cards",
+    "A colouring page and a host's planner"
+   ],
+   "not": [
+    "It is not a religious guide. It names Holika Dahan and leaves the prayers and the story to your family or temple.",
+    "It has only brief reminders about using coloured powder. Please follow the instructions on the packet you buy.",
+    "It is a file to print, not a parcel, and it has no coloured powder in it. You need a printer, scissors, glue, tape, string and a stapler, and paints and a brush for the painting sheets. Paper bags and envelopes are not included. Paper of..."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:st-davids-day-kit",
+   "type": "kit",
+   "title": "St David’s Day Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/st-davids-day-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 19-page printable kit for St David’s Day on 1 March: a poster, Dydd Gŵyl Dewi bunting, cards, table signs, paper daffodils to wear, badges, a cawl recipe, a Welsh word game, a quiz and more.",
+   "description": "St David’s Day 2027 printables for schools and offices: bunting, poster, paper daffodils, badges, a Welsh word game, a cawl recipe and a quiz with answers.",
+   "formats": "A 19-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "An event poster",
+    "Dydd Gŵyl Dewi bunting",
+    "Two folding cards",
+    "Four table signs",
+    "Paper daffodils",
+    "Nine badges",
+    "A cawl recipe",
+    "Eight bake sale labels",
+    "Welsh word pairs",
+    "Twelve little things cards",
+    "Colour by number, in Welsh",
+    "A quiz with answers",
+    "An organiser’s page"
+   ],
+   "not": [
+    "It is not a Welsh course. It has a small number of words, each checked against a published dictionary.",
+    "It is not a religious guide or a full history. It tells the traditional stories as stories.",
+    "It is a file to print, not a parcel. You need a printer, scissors, glue, string and safety pins or tape. Paper of 120 to 160 gsm folds best."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-23",
+   "guides": []
+  },
+  {
+   "id": "kit:ramadan-and-eid-craft-kit",
+   "type": "kit",
+   "title": "Ramadan and Eid Craft Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/ramadan-and-eid-craft-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 16-page printable kit for Ramadan and Eid: four Eid envelopes, two folding cards, a four-window lantern, Eid Mubarak bunting, a thirty-lantern wall chart, kindness cards, a colouring page and two planners.",
+   "description": "Ramadan and Eid 2027 printables: Eid money envelopes, cards, a paper lantern, Eid Mubarak bunting, a 30-day wall chart, kindness cards and planners.",
+   "formats": "A 16-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Four Eid envelopes",
+    "Two Eid cards",
+    "A four-window lantern",
+    "Eid Mubarak bunting",
+    "The thirty-lantern wall chart",
+    "Thirty kindness cards",
+    "A colouring page",
+    "Two planners"
+   ],
+   "not": [
+    "It has no prayer times, fasting times or timetable. Please use your mosque's.",
+    "It has no scripture, no Arabic writing and no religious teaching. It is for crafts and planning.",
+    "It is a file to print, not a parcel. You need a printer, scissors, glue and string. Paper of 120 to 160 gsm folds best."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:eid-party-kit",
+   "type": "kit",
+   "title": "Eid Party Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/eid-party-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 16-page printable kit for Eid al-Fitr: invitations, four folding cards, gift tags, coin wallets, a treat box, place cards, food labels, cake toppers, a crown and games.",
+   "description": "Eid al-Fitr 2027 party printables: invitations, Eid cards, gift tags, coin wallets, a treat box, place cards, cake toppers, a crown, a spotting game and matching pairs.",
+   "formats": "A 16-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Two invitations",
+    "Four Eid cards",
+    "Twelve gift tags",
+    "Two coin wallets and a treat box",
+    "For the table",
+    "An Eid crown",
+    "Games",
+    "A page to keep"
+   ],
+   "not": [
+    "It has no prayer times. Please use your mosque's.",
+    "It has no scripture, no Arabic writing and no religious teaching. It is for a party.",
+    "It is a file to print, not a parcel. You need a printer, scissors, glue and string. Paper of 160 gsm or more suits the box, crown and place cards."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
    "id": "kit:january-fresh-start-kit",
    "type": "kit",
    "title": "January Fresh Start Kit 2027",
@@ -1042,7 +1296,9 @@
    "more_guides": [],
    "bundle_of": [],
    "checked": "2026-12-21",
-   "guides": []
+   "guides": [
+    "guide:january-2027-31-day-challenge-habit-tracker-alcohol-free-days-free-planner"
+   ]
   },
   {
    "id": "kit:winter-home-kit",
@@ -1069,6 +1325,73 @@
     "It is the winter 2026-27 edition: the meter reading page is dated 28 December 2026 to 22 March 2027. The jobs and alarm logs run to March and April; the rest work at any time.",
     "It is a set of records, not advice. It gives no repair, health or safety instructions. For gas work use a Gas Safe registered engineer; for electrical work, a qualified electrician.",
     "The tracker is built for a single-rate electricity meter. With a two-rate meter, such as Economy 7, its electricity costs are only a rough guide."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": []
+  },
+  {
+   "id": "kit:spring-marathon-training-kit",
+   "type": "kit",
+   "title": "Spring Marathon Training Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/spring-marathon-training-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 16-page printable kit and an Excel plan for a spring 2027 marathon: a 16-week plan with a distance for every run, training, long-run and fuelling logs, pace bands with every mile, a race-week plan and certificates.",
+   "description": "Spring marathon 2027 training kit: a printable 16-week plan day by day, long-run and fuelling logs and pace bands, plus an Excel plan that follows your race date.",
+   "formats": "A 16-page PDF to print (A4) and an Excel workbook, tested in a formula engine and made for Excel and Google Sheets. No macros.",
+   "includes": [
+    "My marathon",
+    "The plan, day by day",
+    "Training log",
+    "Long-run log",
+    "Fuelling practice log",
+    "Weekly reviews and the mile wall",
+    "Shoes and race-kit test",
+    "Pace bands with every mile",
+    "Race week and race day",
+    "Six certificates",
+    "Excel plan and log"
+   ],
+   "not": [
+    "The printed plan is dated for a race on 24 or 25 April 2027. For another date use the blank plan or the workbook, which is laid out for a Saturday or Sunday race.",
+    "It suits people who can already run about 6 miles at an easy pace: that is the long run in week 1. If you are newer to running, start with our free run-walk to 5K guide.",
+    "It is a planner, not medical, nutrition or coaching advice, and it makes no promise about a finish time. If you have a health condition or are unsure whether marathon training is right for you, check with your GP first."
+   ],
+   "more_guides": [],
+   "bundle_of": [],
+   "checked": "2026-12-22",
+   "guides": [
+    "guide:spring-marathon-2027-16-week-training-plan-pace-table-free-planner"
+   ]
+  },
+  {
+   "id": "kit:mothering-sunday-card-and-keepsake-kit",
+   "type": "kit",
+   "title": "Mothering Sunday Card and Keepsake Kit 2027",
+   "url": "https://plainfiles.co.uk/kits/mothering-sunday-card-and-keepsake-kit/",
+   "price_gbp": 4.0,
+   "summary": "A 20-page printable kit for Mothering Sunday, 7 March 2027: six cards to fold and two to colour, an envelope, two fold-up booklets, paper daffodils and tulips, sixteen questions to ask her, a breakfast menu and door sign, coupons, gift tags and a letter to keep.",
+   "description": "Mothering Sunday printables for 7 March 2027: cards to fold, fold-up booklets, paper flowers, questions to ask her, coupons, gift tags and a breakfast menu.",
+   "formats": "A 20-page PDF to print (A4). No software needed beyond a PDF reader.",
+   "includes": [
+    "Six cards to fold",
+    "Two cards to colour",
+    "An envelope",
+    "What to write",
+    "Two fold-up booklets",
+    "Tell me your story",
+    "Paper flowers",
+    "Breakfast in bed",
+    "Coupons and gift tags",
+    "A letter to keep",
+    "Remembering",
+    "Plan and colouring page"
+   ],
+   "not": [
+    "It is for the UK and Irish date, Sunday 7 March 2027, not the American one in May. The date is printed on the cover, the plan and the back of one booklet.",
+    "It is a file to print, not a parcel. You need a printer, scissors and glue, and straws or thin sticks if you make the flowers. Card of 160 to 250 gsm is best for the cards, tags and flowers.",
+    "The cards are blank inside, for you to write in. The PDF cannot be edited."
    ],
    "more_guides": [],
    "bundle_of": [],
@@ -1107,12 +1430,12 @@
    "title": "Appeal an HMRC late filing penalty: online, on form SA370 or by letter",
    "url": "https://plainfiles.co.uk/guides/appeal-hmrc-late-filing-penalty-online-or-form-sa370/",
    "price_gbp": 0.0,
-   "summary": "There are three ways to appeal a late filing penalty: online, by post on form SA370 (HM Revenue and Customs' paper appeal form), or by letter. Which one GOV.UK offers depends on your answers, and the 30-day clock runs from when the notice was issued, not the day it arrives. Here is how to choose, what to send and what...",
-   "description": "How to appeal an HMRC Self Assessment late filing penalty online, on form SA370 or by letter, which route GOV.UK offers, the 30-day clock and what comes next.",
+   "summary": "There are three ways to appeal a late filing penalty: online, by post on form SA370 (HM Revenue and Customs' paper appeal form), or by letter. GOV.UK linked to a new online service on 22 December 2026. The 30-day clock runs from when the notice was issued, not the day it arrives. Here is how to choose, what to send...",
+   "description": "How to appeal an HMRC Self Assessment late filing penalty online, on form SA370 or by letter, who must appeal by post, the 30-day clock and what comes next.",
    "topic": "Self Assessment",
    "kit": "kit:hmrc-penalty-appeal-pack",
-   "updated": "2026-10-27",
-   "checked": "2026-10-27"
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
   },
   {
    "id": "guide:appeal-hmrc-self-assessment-penalty-reasonable-excuse",
@@ -1124,8 +1447,21 @@
    "description": "HMRC late filing or late payment penalty? The amounts, what counts as a reasonable excuse, the 30-day appeal window, how to appeal and what if HMRC says no.",
    "topic": "Self Assessment",
    "kit": "kit:hmrc-penalty-appeal-pack",
-   "updated": "2026-10-23",
-   "checked": "2026-10-23"
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "guide:bank-statement-csv-making-tax-digital-records",
+   "type": "guide",
+   "title": "Can your bank statement become your Making Tax Digital records? Bank CSV files and spreadsheets explained",
+   "url": "https://plainfiles.co.uk/guides/bank-statement-csv-making-tax-digital-records/",
+   "price_gbp": 0.0,
+   "summary": "A bank statement file is the easiest place to start your Making Tax Digital records, but it is not the finished records. Here is what GOV.UK says each record must hold, what a bank CSV leaves out, and how to get from one to the other in a spreadsheet.",
+   "description": "What Making Tax Digital for Income Tax needs from your records, what a bank CSV file leaves out, and how to turn one into spreadsheet records.",
+   "topic": "Making Tax Digital",
+   "kit": "kit:mtd-sole-trader-kit",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
   },
   {
    "id": "guide:christmas-2026-uk-bank-holidays-week-by-week-plan",
@@ -1344,7 +1680,7 @@
    "summary": "January 2027 starts on Friday 1 January and ends on Sunday 31 January, so a 31-day challenge has five weekends in it and only four full Monday-to-Sunday weeks. Whether your challenge is alcohol-free days, a daily walk or ten minutes of reading, here is how to plan it, how to track it so a missed day does not end it...",
    "description": "Plan a 31-day January challenge for 2027, from alcohol-free days to a daily walk: the dates, habits you can tick, if-then plans, a help line and a free planner.",
    "topic": "Seasonal printables",
-   "kit": null,
+   "kit": "kit:january-fresh-start-kit",
    "updated": "2026-12-21",
    "checked": "2026-12-21"
   },
@@ -1488,8 +1824,21 @@
    "description": "Sole traders with 2025 to 2026 qualifying income (before expenses) over £30,000 must use Making Tax Digital for Income Tax from 6 April 2027 unless exempt. The test, what to do, penalties.",
    "topic": "Making Tax Digital",
    "kit": "kit:mtd-sole-trader-kit",
-   "updated": "2026-11-23",
-   "checked": "2026-11-23"
+   "updated": "2026-12-24",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "guide:making-tax-digital-spreadsheet-bridging-software-sole-traders",
+   "type": "guide",
+   "title": "Making Tax Digital with a spreadsheet: bridging software explained for sole traders",
+   "url": "https://plainfiles.co.uk/guides/making-tax-digital-spreadsheet-bridging-software-sole-traders/",
+   "price_gbp": 0.0,
+   "summary": "You can carry on using your spreadsheet under Making Tax Digital for Income Tax, but it needs a partner, because a spreadsheet cannot send anything to HMRC. That partner is bridging software. Here is how the two fit together, how to lay out the sheet, and what to check before you choose a product.",
+   "description": "Sole traders can keep Making Tax Digital records in a spreadsheet if bridging software sends them. Categories, a sheet layout, a worked example and checks.",
+   "topic": "Making Tax Digital",
+   "kit": "kit:mtd-sole-trader-kit",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
   },
   {
    "id": "guide:martyns-law-standard-tier-village-hall-church-club",
@@ -2072,9 +2421,9 @@
    "summary": "For a marathon on the weekend of 24 and 25 April 2027, a 16-week plan starts on Monday 4 January. Here is our plan week by week, with a beginner and an intermediate column, how to move it if your race is on another date, even-pace splits from 3:30 to 6:00, and a free 3-page planner with cut-out pace bands and a...",
    "description": "A 16-week marathon plan for a race on 24 or 25 April 2027, from Monday 4 January: four runs a week, a pace table and free pace bands.",
    "topic": "Seasonal printables",
-   "kit": null,
-   "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "kit": "kit:spring-marathon-training-kit",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24"
   },
   {
    "id": "guide:st-andrews-day-2026-date-bank-holiday-ceilidh-assembly-ideas",
@@ -2310,8 +2659,8 @@
    "title": "Free printable pages (PDF)",
    "url": "https://plainfiles.co.uk/free-downloads/",
    "price_gbp": 0.0,
-   "summary": "Free PDFs to print: a St Andrew’s Day pack, a darts checkout chart, a run-walk to 5K chart, a Hanukkah family pack, and pages from our kits and logbooks.",
-   "description": "Free PDFs to print: a St Andrew’s Day pack, a darts checkout chart, a run-walk to 5K chart, a Hanukkah family pack, and pages from our kits and logbooks."
+   "summary": "Free PDFs to print: a Lunar New Year family pack, a Burns Supper host pack, a January planner, a darts checkout chart, and pages from our kits and logbooks.",
+   "description": "Free PDFs to print: a Lunar New Year family pack, a Burns Supper host pack, a January planner, a darts checkout chart, and pages from our kits and logbooks."
   },
   {
    "id": "book:uk-beekeeper-logbook",

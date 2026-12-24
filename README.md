@@ -44,7 +44,7 @@ npm run ollama-smoke       # LIVE: 4 questions through the real runtime on a loc
 node tools/page_check.mjs http://127.0.0.1:8080/   # the page in Chrome, phone and desktop (needs Playwright)
 ```
 
-The challenge's own Stage 1 check gives PASS on the public site (22 Dec 2026; no provider key, so its one real model request was skipped). To run it, in a clone of the challenge repository:
+The challenge's own Stage 1 check gives PASS on the public site (24 Dec 2026; no provider key, so its one real model request was skipped). To run it, in a clone of the challenge repository:
 `node conformance/check_site.mjs https://plainfiles-finder.pages.dev/`, or on a local copy:
 `node conformance/check_site.mjs --local-site http://127.0.0.1:8080/`.
 
