@@ -126,7 +126,10 @@ if (option("--ask")) {
   await page.waitForTimeout(1500);
   const answer = await page.locator("#ns-msgs .ns-msg.bot").last().innerText();
   check("chat answers", answer.length > 40, `${Math.round((Date.now() - before) / 1000)}s\n${answer}`);
-  check("both agents show", /Matcher/i.test(await page.locator('[data-ns-slot="agents"]').innerText()));
+  // The visitor's panel lists the front agent only, so read the run's own log: did the
+  // second agent run, and did it search?
+  const log = await page.locator("#ns-log").evaluate((node) => node.textContent);
+  check("the second agent ran and searched", /AGENT\s*catalogue_matcher/i.test(log) && /website_(search_catalogue|get_item)/.test(log));
   if (shots) await page.screenshot({ path: `${shots}/chat.png` });
 }
 await browser.close();

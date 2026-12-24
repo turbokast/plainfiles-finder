@@ -73,6 +73,10 @@ def clip(text, limit=MAX_TEXT):
     text = plain(text)
     if len(text) <= limit:
         return text
+    # End on a whole sentence where one fits, so a limit or disclaimer never stops half-way.
+    sentence = max(text[:limit].rfind(mark) for mark in (". ", "! ", "? "))
+    if sentence >= limit // 3:
+        return text[:sentence + 1]
     cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:")
     return cut + "..."
 
@@ -114,7 +118,7 @@ def kit_records(repo, dist):
             "description": clip(kit.get("meta_description", ""), 420),
             "formats": clip(kit.get("formats", ""), 200),
             "includes": includes,
-            "not": [clip(n, 240) for n in kit.get("not", [])[:3]],
+            "not": [clip(n, 600) for n in kit.get("not", [])[:3]],
             "free_guide": kit.get("guide") or None,
             "more_guides": [g for g in (kit.get("also_guides") or kit.get("more_guides") or [])],
             "bundle_of": kit.get("bundle_of") or [],
@@ -127,7 +131,7 @@ def guide_records(repo, dist, kit_ids):
     records = []
     for md in sorted((repo / "content/guides").glob("*.md")):
         meta = front_matter(md)
-        if meta.get("draft"):
+        if str(meta.get("draft", "")).lower() == "true":  # front matter is text: "false" is not a draft
             continue
         slug = meta.get("slug") or md.stem
         page = dist / "guides" / slug / "index.html"
@@ -193,7 +197,7 @@ def logbook_records(repo):
             "description": clip(book.get("blurb", ""), 420),
             "audience": plain(book.get("audience", "")),
             "includes": [clip(x, 140) for x in book.get("inside", [])[:8]],
-            "not": [clip(book["note"], 240)] if book.get("note") else [],
+            "not": [clip(book["note"], 600)] if book.get("note") else [],
         })
     return records
 

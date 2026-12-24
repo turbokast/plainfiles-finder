@@ -59,6 +59,7 @@ Ollama cuts a conversation at 4,096 tokens unless told otherwise, and these agen
 ```shell
 git -C <plainfiles-site-repo> archive HEAD | tar -x -C /tmp/pf && (cd /tmp/pf && python3 build.py)
 python3 tools/build_catalogue.py --site-repo /tmp/pf --dist /tmp/pf/dist --commit <short sha>
+python3 tools/check_catalogue_live.py --prune   # same as the live shop? drops pages not live yet
 npm run verify
 ```
 

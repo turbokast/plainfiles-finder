@@ -1,11 +1,11 @@
 {
  "source": "https://plainfiles.co.uk/",
  "fetchedAt": "2026-12-24",
- "sourceCommit": "1a62336",
+ "sourceCommit": "4abe65b",
  "note": "Public catalogue facts only (titles, prices in GBP, URLs, short descriptions) from the built plainfiles.co.uk site. Prices and availability may have changed since fetchedAt.",
  "counts": {
   "kit": 44,
-  "guide": 91,
+  "guide": 94,
   "free_tool": 9,
   "paperback_logbook": 2
  },
@@ -111,7 +111,7 @@
    "not": [
     "It is a set of templates to adapt and check against the statutory Code of Practice. It is not legal advice, and not tax or payroll advice either.",
     "It does not advise on tax or National Insurance on tips, or on setting up a tronc: speak to your accountant.",
-    "The duty to consult staff on your policy (Employment Rights Act 2025) is not in force yet. On 17 November 2026 the government laid a draft revised Code before Parliament and, subject to Parliament's approval, expects the Code and the duty..."
+    "The duty to consult staff on your policy (Employment Rights Act 2025) is not in force yet. On 17 November 2026 the government laid a draft revised Code before Parliament and, subject to Parliament's approval, expects the Code and the duty to start on 1 January 2027. The kit, checked on 20 October 2026, flags the duty but does not include a consultation module."
    ],
    "more_guides": [],
    "bundle_of": [],
@@ -147,7 +147,7 @@
    "not": [
     "It does not register you. You register yourself on the government service with a GOV.UK One Login (or a paper application if you cannot go online), and you pay the fee there.",
     "It covers England only. Scotland has its own separate landlord registration, and the kit does not cover Wales or Northern Ireland.",
-    "It is not legal advice and is not issued or endorsed by any government body. The Regulations were made on 24 November 2026 (S.I. 2026/1246) with the same text as the draft the kit follows. The penalties have been in force since 15 December..."
+    "It is not legal advice and is not issued or endorsed by any government body. The Regulations were made on 24 November 2026 (S.I. 2026/1246) with the same text as the draft the kit follows. The penalties have been in force since 15 December 2026, and the duty to register starts in each region on the day after its register-by date (S.I. 2026/1231). Confirm every date and fee on GOV.UK."
    ],
    "more_guides": [
     "guide:landlord-register-england-what-you-need-checklist",
@@ -449,7 +449,7 @@
    ],
    "not": [
     "It does not make a dismissal fair. A genuine reason and a fair process decide that, and the date a person qualifies does not change it. It does not guarantee the outcome of a tribunal claim.",
-    "The dates use a cautious count for planning, because the court decision on counting months (the period ends the day before the anniversary) is a Scottish appeal decision. Where a decision turns on a single day, get advice from Acas or an...",
+    "The dates use a cautious count for planning, because the court decision on counting months (the period ends the day before the anniversary) is a Scottish appeal decision. Where a decision turns on a single day, get advice from Acas or an employment adviser.",
     "It is not legal advice and is not issued or endorsed by Acas or any government body. It covers Great Britain, not Northern Ireland, and only the unfair dismissal qualifying period and probation, not other employment law."
    ],
    "more_guides": [
@@ -470,7 +470,7 @@
    "price_gbp": 15.0,
    "summary": "An Am I In calculator, quarter dates, a software checklist, a records template and a first-year timeline for sole traders, ahead of Making Tax Digital for Income Tax on 6 April 2027 if your 2025 to 2026 qualifying income was over £30,000.",
    "description": "Making Tax Digital for sole traders: £30,000 test calculator, quarter dates 2027 to 2029, software checklist, records template and timeline. Starts 6 April 2027 unless exempt.",
-   "formats": "PDF and Word files, plus an Excel workbook with the calculator, records, totals check, quarter dates and tracker. The calculated columns use ordinary formulas that work in Excel, Google Sheets and...",
+   "formats": "PDF and Word files, plus an Excel workbook with the calculator, records, totals check, quarter dates and tracker.",
    "includes": [
     "Facts Sheet: MTD at 30,000 pounds",
     "Am I In Calculator",
@@ -484,7 +484,7 @@
     "First-Year Timeline"
    ],
    "not": [
-    "It does not send anything to HMRC and is not Making Tax Digital software. You need software that works with Making Tax Digital for Income Tax to keep your digital records, send quarterly updates and submit your return. Many bridging...",
+    "It does not send anything to HMRC and is not Making Tax Digital software. You need software that works with Making Tax Digital for Income Tax to keep your digital records, send quarterly updates and submit your return. Many bridging products read spreadsheets only in their own layout, so check yours before relying on our spreadsheets as your digital records.",
     "It is not tax advice and is not issued or endorsed by HMRC or any government body. The Am I In Calculator is a planning check: HMRC decides who must use the service, and a figure close to the limit is worth checking with an adviser.",
     "It covers the United Kingdom's sole traders. It does not cover partnerships (no start date has been given) or companies, and the property detail is in the separate Landlord MTD Starter Kit."
    ],
@@ -508,7 +508,7 @@
    "price_gbp": 19.0,
    "summary": "A Scottish short-term let renewal pack: type your licence expiry date and the workbook works out your last day to lodge, with a document checklist, a safety evidence list, site notice steps, a what-if-I-miss-it sheet and the published renewal rules of eight councils.",
    "description": "Scotland short-term let licence renewal pack: renewal calendar, document checklist, safety evidence list, site notice steps and eight councils' published rules.",
-   "formats": "PDF and Word files, plus an Excel workbook with the renewal calendar, safety certificate tracker and site notice log. Date columns use formulas (EDATE) that work in Excel, Google Sheets, Numbers and...",
+   "formats": "PDF and Word files, plus an Excel workbook with the renewal calendar, safety certificate tracker and site notice log.",
    "includes": [
     "How Renewal Works: Law Facts Sheet",
     "Renewal Timeline: Month by Month",
@@ -527,7 +527,7 @@
    ],
    "not": [
     "It does not make an application succeed. Your council decides every application and its own forms and rules come first. It does not guarantee a licence is granted or renewed.",
-    "It reports what each council published on 28 October 2026. Councils change fees and forms, many on 1 April, and several publish no renewal rules, which the pack says rather than guessing. Fife's website blocked our automated check, so the...",
+    "It reports what each council published on 28 October 2026. Councils change fees and forms, many on 1 April, and several publish no renewal rules, which the pack says rather than guessing. Fife's website blocked our automated check, so the pack prints no Fife fee figures.",
     "It is not legal advice and is not issued or endorsed by any council or the Scottish Government. It covers Scottish short-term let licences only, not planning permission, HMO licences or tax."
    ],
    "more_guides": [
@@ -548,7 +548,7 @@
    "price_gbp": 99.0,
    "summary": "A renewal tracker for managers of Scottish short-term let licences: one workbook with room for 200 licences, a renewal calendar, certificate tracker, site notice log, portfolio counts by status and by council, and the published renewal rules of eight councils.",
    "description": "Scotland short-term let licence renewal tracker for letting managers: 200-licence workbook, renewal calendar, certificate tracker, site notice log and council rules.",
-   "formats": "PDF and Word guides, plus an Excel workbook with room for 200 licences and portfolio counts. Date columns use formulas (EDATE, COUNTIFS) that work in Excel, Google Sheets, Numbers and LibreOffice. No...",
+   "formats": "PDF and Word guides, plus an Excel workbook with room for 200 licences and portfolio counts. Date columns use formulas (EDATE, COUNTIFS) that work in Excel, Google Sheets, Numbers and LibreOffice.",
    "includes": [
     "How Renewal Works: Law Facts Sheet",
     "Renewal Timeline: Month by Month",
@@ -567,7 +567,7 @@
    ],
    "not": [
     "It does not make an application succeed. Your council decides every application and its own forms and rules come first. It does not guarantee a licence is granted or renewed.",
-    "It reports what each council published on 28 October 2026. Councils change fees and forms, many on 1 April, and several publish no renewal rules, which the pack says rather than guessing. Fife's website blocked our automated check, so the...",
+    "It reports what each council published on 28 October 2026. Councils change fees and forms, many on 1 April, and several publish no renewal rules, which the pack says rather than guessing. Fife's website blocked our automated check, so the pack prints no Fife fee figures.",
     "It is not legal advice and is not issued or endorsed by any council or the Scottish Government. It covers Scottish short-term let licences only, not planning permission, HMO licences or tax."
    ],
    "more_guides": [
@@ -734,7 +734,7 @@
     "Self-marking quiz (HTML file)"
    ],
    "not": [
-    "These are original practice questions, not the real test. DVSA has not endorsed or checked them, they are not DVSA material, and they contain no questions from any real test, past paper, book or app. Passing these questions does not...",
+    "These are original practice questions, not the real test. DVSA has not endorsed or checked them, they are not DVSA material, and they contain no questions from any real test, past paper, book or app. Passing these questions does not guarantee a pass.",
     "It does not cover hazard perception, the video part of the ADI Part 1 test. You must practise that part some other way.",
     "Its publications and instructional techniques category is written only from free sources, so it may not cover everything the real test asks."
    ],
@@ -760,7 +760,7 @@
     "Self-marking quiz (HTML file)"
    ],
    "not": [
-    "These are original practice questions, not the real assessment. TfL has not endorsed or checked them, they are not TfL material, and they contain no questions from TfL's online guide, any real test, past paper, app or course. Passing these...",
+    "These are original practice questions, not the real assessment. TfL has not endorsed or checked them, they are not TfL material, and they contain no questions from TfL's online guide, any real test, past paper, app or course. Passing these questions does not guarantee a pass.",
     "TfL does not publish the number of questions, time or pass mark for the PHV SERU assessment. The mock follows what operators report; check your booking confirmation.",
     "It does not cover the English speaking and listening test or the topographical skills assessment, which are separate."
    ],
@@ -786,7 +786,7 @@
     "Self-marking quiz (HTML file)"
    ],
    "not": [
-    "These are original practice questions, not the real test. They are not from the Home Office, TSO (the publisher of the handbook) or any official test provider, are not endorsed or checked by them, and contain no question from the real...",
+    "These are original practice questions, not the real test. They are not from the Home Office, TSO (the publisher of the handbook) or any official test provider, are not endorsed or checked by them, and contain no question from the real test, the official practice app, any past test or any other provider's set. Passing these questions does not guarantee a pass.",
     "They are not written from the official handbook, which is Crown copyright, so they may not match what your test asks. The handbook is the study text: read it too. Where a public source and the handbook could differ, we left the fact out.",
     "Every question has four options and one correct answer. The real test may be laid out differently: check GOV.UK before you book."
    ],
@@ -812,9 +812,9 @@
     "Self-marking quiz (HTML file)"
    ],
    "not": [
-    "These are original practice questions, not the real assessment. They are not produced or endorsed by the Immigration Advice Authority, they are not IAA material, and they contain no questions from any IAA assessment, resource book, course...",
-    "The mock follows the multiple-choice section as it was before the 2026 changes (20 questions, 37 minutes, pass mark 12). It is not a copy of the revised assessment: the sample paper the IAA published on 30 November 2026 has 20 technical...",
-    "It is exam practice only, not immigration advice or legal advice. It gives no advice about anyone's own immigration case. Giving immigration advice or services without IAA approval is a criminal offence, and passing the assessment does not..."
+    "These are original practice questions, not the real assessment. They are not produced or endorsed by the Immigration Advice Authority, they are not IAA material, and they contain no questions from any IAA assessment, resource book, course or app. Passing these questions does not guarantee a pass.",
+    "The mock follows the multiple-choice section as it was before the 2026 changes (20 questions, 37 minutes, pass mark 12). It is not a copy of the revised assessment: the sample paper the IAA published on 30 November 2026 has 20 technical multiple-choice questions, a written scenario question and 20 multiple-choice questions on ethics and the Code of Standards. The IAA's sample paper and news stories give no pass marks for the revised assessment (checked 11 December 2026).",
+    "It is exam practice only, not immigration advice or legal advice. It gives no advice about anyone's own immigration case. Giving immigration advice or services without IAA approval is a criminal offence, and passing the assessment does not by itself authorise anyone to give them."
    ],
    "more_guides": [],
    "bundle_of": [],
@@ -842,8 +842,8 @@
     "Annual and Change Diary"
    ],
    "not": [
-    "It does not reproduce the statement and does not replace it. The statement must be in the form set out in the Schedule to the regulations (GOV.UK publishes it as a document you can copy), and nothing may be added or changed except the...",
-    "The regulations are the Statement of Trade Union Rights Regulations 2026 (S.I. 2026/1193), made on 12 November 2026 and in force from 1 January 2027. The duty itself starts on 1 January 2027: section 58 of the Act, which creates it, comes...",
+    "It does not reproduce the statement and does not replace it. The statement must be in the form set out in the Schedule to the regulations (GOV.UK publishes it as a document you can copy), and nothing may be added or changed except the union and Certification Officer details the regulations call for. Use that statement.",
+    "The regulations are the Statement of Trade Union Rights Regulations 2026 (S.I. 2026/1193), made on 12 November 2026 and in force from 1 January 2027. The duty itself starts on 1 January 2027: section 58 of the Act, which creates it, comes fully into force on that day under commencement regulations made on 8 December 2026 (S.I. 2026/1293, regulation 4(b)). If the regulations or the government's guidance change, follow them over this kit.",
     "It is not legal advice and is not issued or endorsed by any government body. It covers Great Britain, not Northern Ireland."
    ],
    "more_guides": [
@@ -1109,7 +1109,9 @@
    "more_guides": [],
    "bundle_of": [],
    "checked": "2026-12-22",
-   "guides": []
+   "guides": [
+    "guide:winter-rugby-2027-fixtures-kick-off-times-free-wall-chart"
+   ]
   },
   {
    "id": "kit:pancake-race-and-party-kit",
@@ -1167,7 +1169,7 @@
    "not": [
     "It is not a religious guide. It names Holika Dahan and leaves the prayers and the story to your family or temple.",
     "It has only brief reminders about using coloured powder. Please follow the instructions on the packet you buy.",
-    "It is a file to print, not a parcel, and it has no coloured powder in it. You need a printer, scissors, glue, tape, string and a stapler, and paints and a brush for the painting sheets. Paper bags and envelopes are not included. Paper of..."
+    "It is a file to print, not a parcel, and it has no coloured powder in it. You need a printer, scissors, glue, tape, string and a stapler, and paints and a brush for the painting sheets. Paper bags and envelopes are not included. Paper of 120 to 160 gsm folds best."
    ],
    "more_guides": [],
    "bundle_of": [],
@@ -1430,7 +1432,7 @@
    "title": "Appeal an HMRC late filing penalty: online, on form SA370 or by letter",
    "url": "https://plainfiles.co.uk/guides/appeal-hmrc-late-filing-penalty-online-or-form-sa370/",
    "price_gbp": 0.0,
-   "summary": "There are three ways to appeal a late filing penalty: online, by post on form SA370 (HM Revenue and Customs' paper appeal form), or by letter. GOV.UK linked to a new online service on 22 December 2026. The 30-day clock runs from when the notice was issued, not the day it arrives. Here is how to choose, what to send...",
+   "summary": "There are three ways to appeal a late filing penalty: online, by post on form SA370 (HM Revenue and Customs' paper appeal form), or by letter. GOV.UK linked to a new online service on 22 December 2026. The 30-day clock runs from when the notice was issued, not the day it arrives.",
    "description": "How to appeal an HMRC Self Assessment late filing penalty online, on form SA370 or by letter, who must appeal by post, the 30-day clock and what comes next.",
    "topic": "Self Assessment",
    "kit": "kit:hmrc-penalty-appeal-pack",
@@ -1568,12 +1570,25 @@
    "checked": "2026-12-06"
   },
   {
+   "id": "guide:eyfs-changes-1-september-2026-banned-dogs-safer-sleep-screen-use",
+   "type": "guide",
+   "title": "What changed in the EYFS from 1 September 2026: banned dogs, safer sleep and screen use",
+   "url": "https://plainfiles.co.uk/guides/eyfs-changes-1-september-2026-banned-dogs-safer-sleep-screen-use/",
+   "price_gbp": 0.0,
+   "summary": "New versions of both EYFS statutory frameworks, for childminders and for group and school-based providers, came into force in England on 1 September 2026. Here is what the Department for Education says changed, in the frameworks' own words, with the paragraph to look up.",
+   "description": "The EYFS frameworks that came into force on 1 September 2026 ban XL Bully and other banned dog types from the premises, set safer sleep rules for under-2s and add screen use guidance.",
+   "topic": "Childcare",
+   "kit": null,
+   "updated": "2026-12-03",
+   "checked": "2026-12-03"
+  },
+  {
    "id": "guide:hanukkah-2026-dates-hanukkiah-night-by-night-dreidel-game",
    "type": "guide",
    "title": "Hanukkah 2026: the dates, the hanukkiah night by night and a free printable dreidel game",
    "url": "https://plainfiles.co.uk/guides/hanukkah-2026-dates-hanukkiah-night-by-night-dreidel-game/",
    "price_gbp": 0.0,
-   "summary": "Hanukkah, also spelt Chanukah, begins at sundown on Friday 4 December 2026 and ends at nightfall on Saturday 12 December 2026. Here are the dates from Hebcal, how many candles are lit on each of the eight nights, what the nine branches of a hanukkiah are for, and the rules of the dreidel game, with a free printable...",
+   "summary": "Hanukkah, also spelt Chanukah, begins at sundown on Friday 4 December 2026 and ends at nightfall on Saturday 12 December 2026.",
    "description": "Hanukkah (Chanukah) 2026 runs from sundown on Friday 4 December to nightfall on Saturday 12 December. Candles night by night and dreidel game rules.",
    "topic": "Seasonal printables",
    "kit": null,
@@ -1633,6 +1648,19 @@
    "checked": "2026-11-07"
   },
   {
+   "id": "guide:how-to-play-501-darts-at-home-rules-checkouts-scoreboard",
+   "type": "guide",
+   "title": "How to play 501 darts at home: the rules, finishing on a double, and a free checkout chart",
+   "url": "https://plainfiles.co.uk/guides/how-to-play-501-darts-at-home-rules-checkouts-scoreboard/",
+   "price_gbp": 0.0,
+   "summary": "The darts world title fortnight runs from 11 December 2026 to 3 January 2027, and a lot of boards come out of cupboards over Christmas. Here is how 501 works, what \"bust\" means, how to finish on a double, how high to hang the board and where to stand, with a free printable checkout chart and scoreboard.",
+   "description": "How to play 501 darts at home: the rules, what bust means, finishing on a double, board height and throwing distance, with a free printable checkout chart.",
+   "topic": "Seasonal printables",
+   "kit": null,
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
    "id": "guide:how-to-register-as-a-landlord-england-step-by-step",
    "type": "guide",
    "title": "How to register as a landlord in England, step by step: the process from 15 December 2026",
@@ -1677,7 +1705,7 @@
    "title": "January 2027 31-day challenge: how to plan it, track it and keep going, with a free printable planner",
    "url": "https://plainfiles.co.uk/guides/january-2027-31-day-challenge-habit-tracker-alcohol-free-days-free-planner/",
    "price_gbp": 0.0,
-   "summary": "January 2027 starts on Friday 1 January and ends on Sunday 31 January, so a 31-day challenge has five weekends in it and only four full Monday-to-Sunday weeks. Whether your challenge is alcohol-free days, a daily walk or ten minutes of reading, here is how to plan it, how to track it so a missed day does not end it...",
+   "summary": "January 2027 starts on Friday 1 January and ends on Sunday 31 January, so a 31-day challenge has five weekends in it and only four full Monday-to-Sunday weeks.",
    "description": "Plan a 31-day January challenge for 2027, from alcohol-free days to a daily walk: the dates, habits you can tick, if-then plans, a help line and a free planner.",
    "topic": "Seasonal printables",
    "kit": "kit:january-fresh-start-kit",
@@ -1820,7 +1848,7 @@
    "title": "Making Tax Digital for sole traders: the £30,000 test and what starts on 6 April 2027",
    "url": "https://plainfiles.co.uk/guides/making-tax-digital-sole-traders-30000-test-6-april-2027/",
    "price_gbp": 0.0,
-   "summary": "If your income from self-employment and property, before expenses, was over £30,000 in the 2025 to 2026 tax year, you must use Making Tax Digital for Income Tax from 6 April 2027 unless you are exempt. The return that decides it is due on 31 January 2027. Here is how the test works, what you will have to do and what...",
+   "summary": "If your income from self-employment and property, before expenses, was over £30,000 in the 2025 to 2026 tax year, you must use Making Tax Digital for Income Tax from 6 April 2027 unless you are exempt. The return that decides it is due on 31 January 2027.",
    "description": "Sole traders with 2025 to 2026 qualifying income (before expenses) over £30,000 must use Making Tax Digital for Income Tax from 6 April 2027 unless exempt. The test, what to do, penalties.",
    "topic": "Making Tax Digital",
    "kit": "kit:mtd-sole-trader-kit",
@@ -1911,7 +1939,7 @@
    "title": "Probation periods and the six-month rule: how to work out the dates before 1 January 2027",
    "url": "https://plainfiles.co.uk/guides/probation-period-six-month-rule-dates-employers-2027/",
    "price_gbp": 0.0,
-   "summary": "From 1 January 2027 an employee needs six months' service to claim ordinary unfair dismissal, and the date that counts is when the job ends, which can be later than the day you decide. Here is how to count the dates on a cautious basis, with worked examples, why a six-month probation may now end after protection has...",
+   "summary": "From 1 January 2027 an employee needs six months' service to claim ordinary unfair dismissal, and the date that counts is when the job ends, which can be later than the day you decide.",
    "description": "How to work out when each employee can claim unfair dismissal from 1 January 2027, why a six-month probation may end too late, worked examples, and how to run reviews fairly.",
    "topic": "Employing staff",
    "kit": "kit:unfair-dismissal-probation-kit",
@@ -1937,7 +1965,7 @@
    "title": "Run-walk to 5K in 9 weeks: a beginner plan for January 2027, with a free printable wall chart",
    "url": "https://plainfiles.co.uk/guides/run-walk-to-5k-9-week-beginner-plan-free-printable-chart/",
    "price_gbp": 0.0,
-   "summary": "New Year's Day 2027 is a Friday, so the first full week of the year starts on Monday 4 January. If you want to start running this January, here is our 9-week run-walk plan week by week, the dates it finishes for each Monday start, what to have ready, and a free wall chart to print and pin up. Walking counts, and there...",
+   "summary": "New Year's Day 2027 is a Friday, so the first full week of the year starts on Monday 4 January. If you want to start running this January, here is our 9-week run-walk plan week by week, the dates it finishes for each Monday start, what to have ready, and a free wall chart to print and pin up.",
    "description": "A 9-week beginner 5K plan built on run-walk intervals, three sessions a week, with January 2027 start dates and a free printable wall chart and habit tracker.",
    "topic": "Seasonal printables",
    "kit": null,
@@ -2028,7 +2056,7 @@
    "title": "Scottish personal licence mock exam (SCPLH): 25 free questions with answers",
    "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-practice-quiz-scplh/",
    "price_gbp": 0.0,
-   "summary": "Try the free Scottish personal licence mock exam below: 25 original SCPLH questions, one at a time, each with the answer and the section of the Licensing (Scotland) Act 2005 behind it. The real exam is one 40-question paper and you need 28 right (70 per cent). Already hold a licence and due a refresher? Use the...",
+   "summary": "Try the free Scottish personal licence mock exam below: 25 original SCPLH questions, one at a time, each with the answer and the section of the Licensing (Scotland) Act 2005 behind it. The real exam is one 40-question paper and you need 28 right (70 per cent). Already hold a licence and due a refresher?",
    "description": "Free Scottish personal licence mock exam: 25 original SCPLH questions, each with the answer and its Licensing (Scotland) Act 2005 section. Not the real exam.",
    "topic": "Exam practice",
    "kit": "kit:personal-licence-question-bank-scplh-scotland",
@@ -2067,7 +2095,7 @@
    "title": "Scottish personal licence refresher course: do you need one, and by when?",
    "url": "https://plainfiles.co.uk/guides/scottish-personal-licence-refresher-training-five-year-rule/",
    "price_gbp": 0.0,
-   "summary": "If you hold a Scottish personal licence, you must pass the accredited refresher course once in each 5-year period and give the certificate to your Licensing Board within 3 months after the period ends. Miss it and the Board must revoke the licence. Here is how the deadline works, where to find the course, what to send...",
+   "summary": "If you hold a Scottish personal licence, you must pass the accredited refresher course once in each 5-year period and give the certificate to your Licensing Board within 3 months after the period ends. Miss it and the Board must revoke the licence.",
    "description": "Do you need a Scottish personal licence refresher course? Yes, once every 5 years. Where to find the course, what to send your Board and what happens if you miss it.",
    "topic": "Alcohol licensing",
    "kit": "kit:scottish-personal-licence-refresher",
@@ -2093,7 +2121,7 @@
    "title": "Selling on Vinted, eBay, Etsy or Depop: what platforms tell HMRC and the £1,000 allowance",
    "url": "https://plainfiles.co.uk/guides/selling-on-vinted-ebay-etsy-depop-hmrc-reporting-1000-allowance/",
    "price_gbp": 0.0,
-   "summary": "Platforms such as Vinted, eBay, Etsy and Depop now send HMRC details of what their sellers earn. Here is what GOV.UK says is reported, what the £1,000 trading allowance is, how HMRC describes selling your own belongings compared with trading, and the dates for the 2025 to 2026 tax year. It tells you what HMRC says. It...",
+   "summary": "Platforms such as Vinted, eBay, Etsy and Depop now send HMRC details of what their sellers earn. Here is what GOV.UK says is reported, what the £1,000 trading allowance is, how HMRC describes selling your own belongings compared with trading, and the dates for the 2025 to 2026 tax year. It tells you what HMRC says.",
    "description": "What Vinted, eBay, Etsy and Depop report to HMRC, what the £1,000 trading allowance is, and how HMRC describes selling your own things or trading.",
    "topic": "Self Assessment",
    "kit": null,
@@ -2106,7 +2134,7 @@
    "title": "Preventing sexual harassment at work: the 'all reasonable steps' duty from 30 October 2026",
    "url": "https://plainfiles.co.uk/guides/sexual-harassment-employer-duty-all-reasonable-steps-30-october-2026/",
    "price_gbp": 0.0,
-   "summary": "From 30 October 2026 an employer in England, Scotland or Wales has to take all reasonable steps, not just reasonable steps, to prevent sexual harassment of its staff, and can be liable when customers or other third parties harass them. The law gives no list of steps. Here is what it says, what Acas expects, and a...",
+   "summary": "From 30 October 2026 an employer in England, Scotland or Wales has to take all reasonable steps, not just reasonable steps, to prevent sexual harassment of its staff, and can be liable when customers or other third parties harass them. The law gives no list of steps.",
    "description": "From 30 October 2026 UK employers must take all reasonable steps to prevent sexual harassment, including by customers. What changes, what to do in 30 days, and what the law does not say.",
    "topic": "Harassment at work",
    "kit": "kit:sexual-harassment-prevention-kit",
@@ -2314,7 +2342,7 @@
    "title": "SIA licence changes in 2027: what the SIA has proposed, what is confirmed and what is not published yet",
    "url": "https://plainfiles.co.uk/guides/sia-licence-changes-2027-what-changes/",
    "price_gbp": 0.0,
-   "summary": "The Security Industry Authority plans new licence-linked qualifications in 2027 and consulted on draft specifications until 23 October 2026. The final specifications, the start date and the rules for people who already hold a licence have not been published. Here is what the SIA has said, what it has only proposed...",
+   "summary": "The Security Industry Authority plans new licence-linked qualifications in 2027 and consulted on draft specifications until 23 October 2026. The final specifications, the start date and the rules for people who already hold a licence have not been published.",
    "description": "The SIA is resetting the qualifications for its licences in 2027. What is confirmed, what is only proposed, and what is still not published, for each licence type.",
    "topic": "SIA licensing",
    "kit": null,
@@ -2431,7 +2459,7 @@
    "title": "St Andrew's Day 2026: the date, the bank holiday and ideas for an assembly or a ceilidh",
    "url": "https://plainfiles.co.uk/guides/st-andrews-day-2026-date-bank-holiday-ceilidh-assembly-ideas/",
    "price_gbp": 0.0,
-   "summary": "St Andrew's Day falls on Monday 30 November 2026. It is a bank holiday in Scotland, though that does not mean everyone has the day off. Here is what the official pages say, a few plain facts about St Andrew and the Saltire, and simple ideas for a school assembly, a workplace or a family ceilidh, with a free printable...",
+   "summary": "St Andrew's Day falls on Monday 30 November 2026. It is a bank holiday in Scotland, though that does not mean everyone has the day off.",
    "description": "St Andrew's Day is Monday 30 November 2026 and a bank holiday in Scotland. What that means for work and banks, the Saltire, and ideas for an assembly or a ceilidh.",
    "topic": "Seasonal printables",
    "kit": null,
@@ -2457,7 +2485,7 @@
    "title": "Customers harassing your staff: the employer duty from 30 October 2026",
    "url": "https://plainfiles.co.uk/guides/third-party-harassment-customers-employer-duty-30-october-2026/",
    "price_gbp": 0.0,
-   "summary": "Until now the Equality Act has had no rule that lets an employee claim against a shop, pub, salon or clinic owner because a customer harassed them. (For sexual harassment, the existing duty to take reasonable steps already covers customers, but only the EHRC can enforce it.) From 30 October 2026 an employer must not...",
+   "summary": "Until now the Equality Act has had no rule that lets an employee claim against a shop, pub, salon or clinic owner because a customer harassed them.",
    "description": "From 30 October 2026 an employer can be liable when a customer, client or supplier harasses its staff unless it took all reasonable steps. What counts, and what a small business should do.",
    "topic": "Harassment at work",
    "kit": "kit:sexual-harassment-prevention-kit",
@@ -2496,7 +2524,7 @@
    "title": "The trade union statement employers must give workers: what the Act and the regulations say",
    "url": "https://plainfiles.co.uk/guides/trade-union-statement-employer-duty-right-to-join-a-union/",
    "price_gbp": 0.0,
-   "summary": "The Employment Rights Act 2025 says employers must give each worker a written statement that they have the right to join a trade union. The Statement of Trade Union Rights Regulations 2026 now set out the statement's wording, when it is due and how it must be given. This guide explains them and the points they leave...",
+   "summary": "The Employment Rights Act 2025 says employers must give each worker a written statement that they have the right to join a trade union. The Statement of Trade Union Rights Regulations 2026 now set out the statement's wording, when it is due and how it must be given.",
    "description": "Employers must give every worker the statement of trade union rights in the 2026 regulations: what it says, when it is due, how to give it, what is still open.",
    "topic": "Employing staff",
    "kit": "kit:union-statement-kit",
@@ -2535,7 +2563,7 @@
    "title": "Unfair dismissal after six months, not two years: what employers need to know before 1 January 2027",
    "url": "https://plainfiles.co.uk/guides/unfair-dismissal-six-month-qualifying-period-1-january-2027-employers/",
    "price_gbp": 0.0,
-   "summary": "For dismissals that take effect on or after 1 January 2027, an employee in England, Scotland or Wales will need six months' service, not two years, to claim ordinary unfair dismissal, and the cap on the compensatory award will no longer apply. Here is what the law says, which dismissals it covers, what does not...",
+   "summary": "For dismissals that take effect on or after 1 January 2027, an employee in England, Scotland or Wales will need six months' service, not two years, to claim ordinary unfair dismissal, and the cap on the compensatory award will no longer apply.",
    "description": "From 1 January 2027 an employee needs six months' service, not two years, to claim unfair dismissal, and the compensation cap goes. What changes, which dismissals it covers and what to do now.",
    "topic": "Employing staff",
    "kit": "kit:unfair-dismissal-probation-kit",
@@ -2548,7 +2576,7 @@
    "title": "Waste carrier registration becomes a permit in England from 22 July 2027: what changes and what is known about the competence test",
    "url": "https://plainfiles.co.uk/guides/waste-carrier-licence-permit-england-22-july-2027-competence/",
    "price_gbp": 0.0,
-   "summary": "The law that ends waste carrier, broker and dealer registration in England was made on 22 July 2026, and the new permit system starts 12 months later. A competence requirement is planned, but its rules, syllabus and fees have not been published. Here is what the law says, what the government plans, and what nobody...",
+   "summary": "The law that ends waste carrier, broker and dealer registration in England was made on 22 July 2026, and the new permit system starts 12 months later. A competence requirement is planned, but its rules, syllabus and fees have not been published.",
    "description": "From 22 July 2027 England replaces waste carrier registration with permits. When you move across, and what is known about the planned competence test.",
    "topic": "Waste carriers",
    "kit": null,
@@ -2574,12 +2602,25 @@
    "title": "Winter 2026-27 in the UK: the dates, the shortest day and sunrise and sunset times",
    "url": "https://plainfiles.co.uk/guides/winter-2026-27-uk-dates-shortest-day-sunrise-sunset-times/",
    "price_gbp": 0.0,
-   "summary": "By the Met Office's season dates, winter 2026-27 starts on Tuesday 1 December 2026 and ends on Sunday 28 February 2027. The shortest day is Monday 21 December. Here are the dates, sunrise and sunset times for four UK cities, when the clocks go forward, where GOV.UK lists help with heating costs, and a free printable...",
+   "summary": "By the Met Office's season dates, winter 2026-27 starts on Tuesday 1 December 2026 and ends on Sunday 28 February 2027. The shortest day is Monday 21 December.",
    "description": "Winter 2026-27 runs from 1 December to 28 February by the Met Office's dates. The shortest day is Monday 21 December 2026. Sunrise and sunset for London, Cardiff, Belfast and Edinburgh, when the clocks go forward, and a free printable planner.",
    "topic": "Seasonal printables",
    "kit": null,
-   "updated": "2026-11-24",
-   "checked": "2026-11-24"
+   "updated": "2026-12-24",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "guide:winter-rugby-2027-fixtures-kick-off-times-free-wall-chart",
+   "type": "guide",
+   "title": "Winter rugby 2027: all fifteen championship fixtures, UK kick-off times and a free printable wall chart",
+   "url": "https://plainfiles.co.uk/guides/winter-rugby-2027-fixtures-kick-off-times-free-wall-chart/",
+   "price_gbp": 0.0,
+   "summary": "England, France, Ireland, Italy, Scotland and Wales play fifteen matches between Friday 5 February and Saturday 13 March 2027. Here is every fixture with its UK kick-off time, each team's five matches, how the table is worked out, and a free 4-page wall chart to print and fill in.",
+   "description": "Every fixture in the men's 2027 winter rugby championship, 5 February to 13 March, with UK kick-off times, how the table works and a free wall chart.",
+   "topic": "Seasonal printables",
+   "kit": "kit:winter-rugby-watch-party-kit",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24"
   },
   {
    "id": "tool:mtd-practice-onboarding-pack",

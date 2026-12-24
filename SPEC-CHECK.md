@@ -1,8 +1,8 @@
 # Spec check: Open Agentic Web, mapped to our files
 
-First written 8 Dec 2026, updated 22 Dec 2026. Spec: <https://github.com/cognizant-ai-labs/agentic-web>, repo head `a54a1e4` (read 22 Dec). The normative text, `docs/worldwide_agentic_web_mvp_spec.md`, had only wording fixes between the challenge start and `7fe6586` (checked 8 Dec).
+First written 8 Dec 2026, updated 24 Dec 2026. Spec: <https://github.com/cognizant-ai-labs/agentic-web>, repo head `183e406` (read 24 Dec; the checking script and starter code are unchanged since `a54a1e4`). The normative text, `docs/worldwide_agentic_web_mvp_spec.md`, had only wording fixes between the challenge start and `7fe6586` (checked 8 Dec).
 
-**The check that counts:** the organisers have since published `conformance/check_site.mjs`, the Stage 1 script they run on every submission. Ours gives **PASS** in a full run, files and page, on the public address <https://plainfiles-finder.pages.dev/> (22 Dec 2026, Chrome 158, script at `a54a1e4`). Not covered: the one real model request, which needs a provider key.
+**The check that counts:** the organisers have since published `conformance/check_site.mjs`, the Stage 1 script they run on every submission. Ours gives **PASS** in a full run, files and page, on the public address <https://plainfiles-finder.pages.dev/> (24 Dec 2026, Chrome 158, script at `183e406`). Not covered: the one real model request, which needs a provider key.
 
 Status key: **MET** = a file in this repo does it and a test or check shows it. **RUNTIME** = the reference runtime does it, our copy is byte-identical to upstream (`diff -r site/runtime vendor/agentify-website/runtime` is empty; upstream's own tests cover it), and we did not re-test it here. **PARTLY**, **NOT MET**, **N/A**.
 
@@ -103,5 +103,5 @@ Status key: **MET** = a file in this repo does it and a test or check shows it. 
 | G2 | Public open-source repo | MET: <https://github.com/turbokast/plainfiles-finder>, Apache-2.0 |
 | G3 | Newly created, or significantly updated after 11 Nov 2026, and explained | MET: everything except `site/runtime/` and `vendor/` is new; both are the challenge's own starter code, copied unchanged, and the README says so |
 | G4 | Video under 2 minutes, with the Entrant explaining, not AI voice | To do |
-| G5 | Screenshots | Taken 22 Dec for the hand-in; not uploaded yet |
+| G5 | Screenshots | Taken 22 and 24 Dec for the hand-in; not uploaded yet |
 | G6 | Devpost registration and submission | To do |
